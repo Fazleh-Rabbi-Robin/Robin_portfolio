@@ -48,7 +48,8 @@ async function grab(pathname) {
       fs.writeFileSync(path.join(OUT, local), body);
     } catch {}
   });
-  await page.goto(BASE + pathname, { waitUntil: 'networkidle', timeout: 60000 });
+  await page.goto(BASE + pathname, { waitUntil: 'load', timeout: 90000 });
+  await page.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
   // scroll for lazy assets / appear effects
   for (let y = 0; y < 12000; y += 700) { await page.mouse.wheel(0, 700); await page.waitForTimeout(150); }
   await page.waitForTimeout(1500);
@@ -66,7 +67,9 @@ while (queue.length) {
   if (seen.has(p)) continue; seen.add(p);
   if (SKIP.some((re) => re.test(p))) continue;
   console.log('page', p);
-  const { html, links } = await grab(p);
+  let res = { html: null, links: [] };
+  for (let t = 0; t < 3 && !res.html; t++) { try { res = await grab(p); } catch (e) { console.log('  retry', p, e.message.split('\n')[0]); } }
+  const { html, links } = res;
   if (!html) { console.log('  no html for', p); continue; }
   urlMap.set(p, html);
   for (const l of links) {
