@@ -8,20 +8,52 @@ page /projects/praxix-academy-mobile-app-design
 page /projects/ezipizy-digital-product-selling-website-ui-ux-design
 page /projects/tottho-samoyeki-mobile-app
 page /projects/praxix-academy-logo-branding
-node:internal/modules/run_main:123
-    triggerUncaughtException(
-    ^
-
-page.goto: Timeout 60000ms exceeded.
-Call log:
-  - navigating to "https://snow-ice-531919.framer.app/projects/praxix-academy-logo-branding", waiting until "networkidle"
-
-    at grab (/home/runner/work/Robin_portfolio/Robin_portfolio/scripts/mirror-framer.mjs:51:14)
-    at async file:///home/runner/work/Robin_portfolio/Robin_portfolio/scripts/mirror-framer.mjs:69:27 {
-  log: [
-    '  - navigating to "https://snow-ice-531919.framer.app/projects/praxix-academy-logo-branding", waiting until "networkidle"'
-  ],
-  name: 'TimeoutError'
-}
-
-Node.js v22.23.5
+page /projects/praxix-academy-dashboard-design
+page /projects/photo-retoucher-professional-photo-editing-service-branding-design
+page /projects/ables-travel-blog-website-case-study
+page /projects/praxix-academy-google-play-store-screenshot-design
+page /projects/landing-page-design-for-praxix-academy
+page /projects/photoretoucher-professional-photo-editing-service-website
+page /projects/the-unique-network-brand-identity-for-a-digital-marketplace
+page /projects/ezipizy-seller-dashboard
+page /projects/dhaka-pharmacy-app-ui-ux-design
+page /projects/hbp-saas-platform-website-case-study
+page /projects/e-learning-mobile-app-ui-ux-design
+page /projects/neta-bd-car-importer-website-ui-ux-design
+page /projects/prime-resolution-website-case-study
+page /projects/medica-healthcare-doctor-s-clinic-website-design
+page /projects/jitcar-social-media-carousel-ads
+page /projects/organic-zen-logo
+page /projects/gamers-verse-logo-design
+page /projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor
+page /projects/green-room-restaurant-website-ui-ux-design
+page /projects/dhaka-pharmacy-website
+page /projects/about
+page /projects/projects
+page /projects/templates
+page /projects/services
+page /projects/contact
+page /ezipizy-digital-product-selling-website-ui-ux-design
+page /tottho-samoyeki-mobile-app
+page /praxix-academy-logo-branding
+page /praxix-academy-mobile-app-design
+page /praxix-academy-dashboard-design
+page /photo-retoucher-professional-photo-editing-service-branding-design
+page /ables-travel-blog-website-case-study
+page /praxix-academy-google-play-store-screenshot-design
+page /landing-page-design-for-praxix-academy
+page /photoretoucher-professional-photo-editing-service-website
+page /the-unique-network-brand-identity-for-a-digital-marketplace
+page /ezipizy-seller-dashboard
+page /dhaka-pharmacy-app-ui-ux-design
+page /hbp-saas-platform-website-case-study
+page /e-learning-mobile-app-ui-ux-design
+page /neta-bd-car-importer-website-ui-ux-design
+page /prime-resolution-website-case-study
+page /medica-healthcare-doctor-s-clinic-website-design
+page /jitcar-social-media-carousel-ads
+page /ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor
+page /dhaka-pharmacy-website
+page /projects/404
+page /404
+pages: /, /about, /projects, /templates, /services, /contact, /projects/praxix-academy-mobile-app-design, /projects/ezipizy-digital-product-selling-website-ui-ux-design, /projects/tottho-samoyeki-mobile-app, /projects/praxix-academy-logo-branding, /projects/praxix-academy-dashboard-design, /projects/photo-retoucher-professional-photo-editing-service-branding-design, /projects/ables-travel-blog-website-case-study, /projects/praxix-academy-google-play-store-screenshot-design, /projects/landing-page-design-for-praxix-academy, /projects/photoretoucher-professional-photo-editing-service-website, /projects/the-unique-network-brand-identity-for-a-digital-marketplace, /projects/ezipizy-seller-dashboard, /projects/dhaka-pharmacy-app-ui-ux-design, /projects/hbp-saas-platform-website-case-study, /projects/e-learning-mobile-app-ui-ux-design, /projects/neta-bd-car-importer-website-ui-ux-design, /projects/prime-resolution-website-case-study, /projects/medica-healthcare-doctor-s-clinic-website-design, /projects/jitcar-social-media-carousel-ads, /projects/organic-zen-logo, /projects/gamers-verse-logo-design, /projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor, /projects/green-room-restaurant-website-ui-ux-design, /projects/dhaka-pharmacy-website, /projects/about, /projects/projects, /projects/templates, /projects/services, /projects/contact, /ezipizy-digital-product-selling-website-ui-ux-design, /tottho-samoyeki-mobile-app, /praxix-academy-logo-branding, /praxix-academy-mobile-app-design, /praxix-academy-dashboard-design, /photo-retoucher-professional-photo-editing-service-branding-design, /ables-travel-blog-website-case-study, /praxix-academy-google-play-store-screenshot-design, /landing-page-design-for-praxix-academy, /photoretoucher-professional-photo-editing-service-website, /the-unique-network-brand-identity-for-a-digital-marketplace, /ezipizy-seller-dashboard, /dhaka-pharmacy-app-ui-ux-design, /hbp-saas-platform-website-case-study, /e-learning-mobile-app-ui-ux-design, /neta-bd-car-importer-website-ui-ux-design, /prime-resolution-website-case-study, /medica-healthcare-doctor-s-clinic-website-design, /jitcar-social-media-carousel-ads, /ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor, /dhaka-pharmacy-website, /projects/404, /404 | assets: 381
