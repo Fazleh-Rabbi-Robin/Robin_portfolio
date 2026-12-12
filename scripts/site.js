@@ -31,3 +31,27 @@
   };
   tick(); setInterval(tick, 30000);
 })();
+
+// Mobile menu: Framer er "closed" <-> "open" variant toggle
+(() => {
+  const icons = document.querySelectorAll('[data-framer-name="Menu Icon"]');
+  icons.forEach((icon) => {
+    let root = icon.parentElement;
+    while (root && !/framer-v-[a-z0-9]+/.test(root.className)) root = root.parentElement;
+    if (!root) return;
+    const closedCls = (root.className.match(/framer-v-[a-z0-9]+/) || [])[0];
+    const OPEN = 'framer-v-1vfevig';
+    const top = icon.querySelector('[data-framer-name="Top"]');
+    const bottom = icon.querySelector('[data-framer-name="Bottom"]');
+    icon.style.cursor = 'pointer';
+    const set = (open) => {
+      root.classList.toggle(OPEN, open);
+      root.classList.toggle(closedCls, !open);
+      if (top) top.style.transform = open ? 'rotate(45deg)' : 'none';
+      if (bottom) bottom.style.transform = open ? 'rotate(-45deg)' : 'none';
+      root.dataset.open = open ? '1' : '';
+    };
+    icon.addEventListener('click', (e) => { e.stopPropagation(); set(!root.dataset.open); });
+    root.querySelectorAll('a[href]').forEach((a) => a.addEventListener('click', () => set(false)));
+  });
+})();
