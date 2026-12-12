@@ -108,6 +108,7 @@ export function render(file, ov = {}, siteJs = '/site.js') {
     if (h.startsWith('./')) h = '/' + h.slice(2);
     { const m = h.match(/^\/([a-z0-9-]+)$/); if (m && PROJECTS.has(m[1])) h = '/projects/' + m[1]; }
     if (/^\/(projects\/)?:/.test(h)) h = '#';
+    if (/^\/404(#.*)?$/.test(h)) h = '#top';
     a.setAttribute('href', h);
   });
   // Framer er client-side icon (card arrow) SSR e khali thake -> arrow boshai
