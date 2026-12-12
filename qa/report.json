@@ -2,7 +2,7 @@
  {
   "page": "/",
   "view": "desktop",
-  "diffPct": 2.16,
+  "diffPct": 1.74,
   "framerH": 13196,
   "copyH": 13196,
   "heightDiff": 0,
@@ -20,7 +20,7 @@
  {
   "page": "/projects/praxix-academy-mobile-app-design",
   "view": "desktop",
-  "diffPct": 0.49,
+  "diffPct": 0.51,
   "framerH": 5616,
   "copyH": 5616,
   "heightDiff": 0,
@@ -29,7 +29,7 @@
  {
   "page": "/projects/praxix-academy-mobile-app-design",
   "view": "mobile",
-  "diffPct": 1.11,
+  "diffPct": 1.14,
   "framerH": 4466,
   "copyH": 4466,
   "heightDiff": 0,
@@ -47,7 +47,7 @@
  {
   "page": "/projects/ezipizy-digital-product-selling-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.12,
+  "diffPct": 1.1,
   "framerH": 8529,
   "copyH": 8529,
   "heightDiff": 0,
@@ -65,7 +65,7 @@
  {
   "page": "/projects/tottho-samoyeki-mobile-app",
   "view": "mobile",
-  "diffPct": 1.25,
+  "diffPct": 1.23,
   "framerH": 9200,
   "copyH": 9200,
   "heightDiff": 0,
@@ -83,7 +83,7 @@
  {
   "page": "/projects/praxix-academy-logo-branding",
   "view": "mobile",
-  "diffPct": 3.68,
+  "diffPct": 4.39,
   "framerH": 7410,
   "copyH": 7410,
   "heightDiff": 0,
@@ -92,7 +92,7 @@
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "desktop",
-  "diffPct": 0.49,
+  "diffPct": 0.51,
   "framerH": 5339,
   "copyH": 5339,
   "heightDiff": 0,
@@ -101,7 +101,7 @@
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "mobile",
-  "diffPct": 1.21,
+  "diffPct": 1.14,
   "framerH": 4441,
   "copyH": 4441,
   "heightDiff": 0,
@@ -119,7 +119,7 @@
  {
   "page": "/projects/photo-retoucher-professional-photo-editing-service-branding-design",
   "view": "mobile",
-  "diffPct": 0.95,
+  "diffPct": 0.92,
   "framerH": 7073,
   "copyH": 7073,
   "heightDiff": 0,
@@ -128,7 +128,7 @@
  {
   "page": "/projects/ables-travel-blog-website-case-study",
   "view": "desktop",
-  "diffPct": 0.82,
+  "diffPct": 0.81,
   "framerH": 8199,
   "copyH": 8199,
   "heightDiff": 0,
@@ -137,7 +137,7 @@
  {
   "page": "/projects/ables-travel-blog-website-case-study",
   "view": "mobile",
-  "diffPct": 1.2,
+  "diffPct": 1.16,
   "framerH": 8254,
   "copyH": 8254,
   "heightDiff": 0,
@@ -146,7 +146,7 @@
  {
   "page": "/projects/praxix-academy-google-play-store-screenshot-design",
   "view": "desktop",
-  "diffPct": 0.8,
+  "diffPct": 0.79,
   "framerH": 7196,
   "copyH": 7196,
   "heightDiff": 0,
@@ -155,7 +155,7 @@
  {
   "page": "/projects/praxix-academy-google-play-store-screenshot-design",
   "view": "mobile",
-  "diffPct": 1.2,
+  "diffPct": 1.17,
   "framerH": 7111,
   "copyH": 7111,
   "heightDiff": 0,
@@ -164,7 +164,7 @@
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "desktop",
-  "diffPct": 0.47,
+  "diffPct": 0.45,
   "framerH": 5400,
   "copyH": 5400,
   "heightDiff": 0,
@@ -173,7 +173,7 @@
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "mobile",
-  "diffPct": 1.31,
+  "diffPct": 1.33,
   "framerH": 4428,
   "copyH": 4428,
   "heightDiff": 0,
@@ -191,7 +191,7 @@
  {
   "page": "/projects/photoretoucher-professional-photo-editing-service-website",
   "view": "mobile",
-  "diffPct": 1.22,
+  "diffPct": 1.2,
   "framerH": 8085,
   "copyH": 8085,
   "heightDiff": 0,
@@ -200,7 +200,7 @@
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "desktop",
-  "diffPct": 0.37,
+  "diffPct": 0.39,
   "framerH": 7077,
   "copyH": 7077,
   "heightDiff": 0,
@@ -209,7 +209,7 @@
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "mobile",
-  "diffPct": 1.03,
+  "diffPct": 1.02,
   "framerH": 7301,
   "copyH": 7301,
   "heightDiff": 0,
@@ -218,7 +218,7 @@
  {
   "page": "/projects/ezipizy-seller-dashboard",
   "view": "desktop",
-  "diffPct": 0.62,
+  "diffPct": 0.63,
   "framerH": 8007,
   "copyH": 8007,
   "heightDiff": 0,
@@ -227,7 +227,7 @@
  {
   "page": "/projects/ezipizy-seller-dashboard",
   "view": "mobile",
-  "diffPct": 1.2,
+  "diffPct": 1.16,
   "framerH": 7759,
   "copyH": 7759,
   "heightDiff": 0,
@@ -245,7 +245,7 @@
  {
   "page": "/projects/dhaka-pharmacy-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.01,
+  "diffPct": 0.98,
   "framerH": 7976,
   "copyH": 7976,
   "heightDiff": 0,
@@ -263,7 +263,7 @@
  {
   "page": "/projects/hbp-saas-platform-website-case-study",
   "view": "mobile",
-  "diffPct": 1.34,
+  "diffPct": 1.33,
   "framerH": 10045,
   "copyH": 10045,
   "heightDiff": 0,
@@ -272,7 +272,7 @@
  {
   "page": "/projects/e-learning-mobile-app-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.42,
+  "diffPct": 0.43,
   "framerH": 3765,
   "copyH": 3765,
   "heightDiff": 0,
@@ -281,7 +281,7 @@
  {
   "page": "/projects/e-learning-mobile-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.55,
+  "diffPct": 1.51,
   "framerH": 3319,
   "copyH": 3319,
   "heightDiff": 0,
@@ -290,7 +290,7 @@
  {
   "page": "/projects/neta-bd-car-importer-website-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.31,
+  "diffPct": 0.3,
   "framerH": 8311,
   "copyH": 8311,
   "heightDiff": 0,
@@ -299,7 +299,7 @@
  {
   "page": "/projects/neta-bd-car-importer-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.11,
+  "diffPct": 0.78,
   "framerH": 7764,
   "copyH": 7764,
   "heightDiff": 0,
@@ -308,7 +308,7 @@
  {
   "page": "/projects/prime-resolution-website-case-study",
   "view": "desktop",
-  "diffPct": 0.07,
+  "diffPct": 0.08,
   "framerH": 12426,
   "copyH": 12426,
   "heightDiff": 0,
@@ -317,7 +317,7 @@
  {
   "page": "/projects/prime-resolution-website-case-study",
   "view": "mobile",
-  "diffPct": 0.69,
+  "diffPct": 0.71,
   "framerH": 11158,
   "copyH": 11158,
   "heightDiff": 0,
@@ -335,7 +335,7 @@
  {
   "page": "/projects/medica-healthcare-doctor-s-clinic-website-design",
   "view": "mobile",
-  "diffPct": 0.92,
+  "diffPct": 0.91,
   "framerH": 7703,
   "copyH": 7703,
   "heightDiff": 0,
@@ -344,24 +344,20 @@
  {
   "page": "/projects/jitcar-social-media-carousel-ads",
   "view": "desktop",
-  "diffPct": 0.66,
+  "diffPct": 0.74,
   "framerH": 5786,
   "copyH": 5786,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/jitcar-social-media-carousel-ads",
   "view": "mobile",
-  "diffPct": 1.95,
+  "diffPct": 1.9,
   "framerH": 6528,
   "copyH": 6528,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/the-unique-network-e-commerce-platform-branding",
@@ -371,13 +367,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -388,13 +378,7 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -404,9 +388,7 @@
   "framerH": 6286,
   "copyH": 6286,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/organic-zen-logo",
@@ -415,9 +397,7 @@
   "framerH": 6891,
   "copyH": 6891,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/centroid-solutions-is-a-fintech-website-case-study",
@@ -427,13 +407,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -444,19 +418,13 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
   "page": "/projects/gamers-verse-logo-design",
   "view": "desktop",
-  "diffPct": 0.26,
+  "diffPct": 0.25,
   "framerH": 7649,
   "copyH": 7649,
   "heightDiff": 0,
@@ -465,7 +433,7 @@
  {
   "page": "/projects/gamers-verse-logo-design",
   "view": "mobile",
-  "diffPct": 0.96,
+  "diffPct": 0.95,
   "framerH": 7465,
   "copyH": 7465,
   "heightDiff": 0,
@@ -478,9 +446,7 @@
   "framerH": 14437,
   "copyH": 14437,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor",
@@ -489,9 +455,7 @@
   "framerH": 6927,
   "copyH": 6927,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/customizable-dark-mode-switches-landing-page",
@@ -501,13 +465,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -518,13 +476,7 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -535,13 +487,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -552,19 +498,13 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
   "page": "/projects/green-room-restaurant-website-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.56,
+  "diffPct": 0.6,
   "framerH": 15939,
   "copyH": 15939,
   "heightDiff": 0,
@@ -573,7 +513,7 @@
  {
   "page": "/projects/green-room-restaurant-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.93,
+  "diffPct": 0.96,
   "framerH": 7482,
   "copyH": 7482,
   "heightDiff": 0,
@@ -586,9 +526,7 @@
   "framerH": 2623,
   "copyH": 2623,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/dhaka-pharmacy-website",
@@ -597,9 +535,7 @@
   "framerH": 2814,
   "copyH": 2814,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/travel-discovery-app",
@@ -609,13 +545,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -626,13 +556,7 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -643,13 +567,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -660,13 +578,7 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -677,13 +589,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -694,13 +600,7 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -711,13 +611,7 @@
   "copyH": 1457,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -728,13 +622,7 @@
   "copyH": 1435,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects/",
-   "BROKEN LINK http://localhost:8123/projects/about",
-   "BROKEN LINK http://localhost:8123/projects/projects",
-   "BROKEN LINK http://localhost:8123/projects/templates",
-   "BROKEN LINK http://localhost:8123/projects/services",
-   "BROKEN LINK http://localhost:8123/projects/contact",
-   "BROKEN LINK http://localhost:8123/projects/404#top"
+   "BROKEN LINK http://localhost:8123/404#top"
   ]
  },
  {
@@ -758,7 +646,7 @@
  {
   "page": "/projects",
   "view": "desktop",
-  "diffPct": 7.46,
+  "diffPct": 5.65,
   "framerH": 6953,
   "copyH": 6953,
   "heightDiff": 0,
@@ -767,7 +655,7 @@
  {
   "page": "/projects",
   "view": "mobile",
-  "diffPct": 2.97,
+  "diffPct": 2.95,
   "framerH": 7801,
   "copyH": 7801,
   "heightDiff": 0,
@@ -794,7 +682,7 @@
  {
   "page": "/services",
   "view": "desktop",
-  "diffPct": 0.43,
+  "diffPct": 0.42,
   "framerH": 4863,
   "copyH": 4863,
   "heightDiff": 0,
@@ -803,7 +691,7 @@
  {
   "page": "/services",
   "view": "mobile",
-  "diffPct": 0.74,
+  "diffPct": 0.8,
   "framerH": 6858,
   "copyH": 6858,
   "heightDiff": 0,
@@ -812,7 +700,7 @@
  {
   "page": "/contact",
   "view": "desktop",
-  "diffPct": 0.15,
+  "diffPct": 0.14,
   "framerH": 1711,
   "copyH": 1711,
   "heightDiff": 0,
