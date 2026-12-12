@@ -1,7 +1,7 @@
 // astro build er por: Framer-copy page gulo e admin er change boshiye dist/ e likhe.
 import fs from 'node:fs';
 import path from 'node:path';
-import { render } from './lib/pages.mjs';
+import { render, FEATURED } from './lib/pages.mjs';
 if (!fs.existsSync('mirror')) { console.log('no mirror/, skip'); process.exit(0); }
 const ov = fs.existsSync('data/overrides.json') ? JSON.parse(fs.readFileSync('data/overrides.json', 'utf8')) : { pages: {} };
 const pages = fs.readFileSync('mirror/_pages.txt', 'utf8').split('\n').filter(Boolean);
@@ -10,6 +10,7 @@ const cp = (s, d) => { for (const e of fs.readdirSync(s, { withFileTypes: true }
 cp('mirror/_fr', 'dist/_fr');
 fs.copyFileSync('scripts/site.js', 'dist/site.js');
 for (const p of pages) {
+  if (FEATURED && p.startsWith('/projects/') && !FEATURED.has(p.slice(10))) continue;
   const name = p === '/' ? 'index' : p.slice(1);
   const key = name.replace(/\//g, '--');
   fs.mkdirSync(path.dirname(`dist/${name}.html`), { recursive: true });

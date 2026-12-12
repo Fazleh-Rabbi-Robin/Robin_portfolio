@@ -3,6 +3,7 @@ import crypto from 'node:crypto';
 import { parse, NodeType } from 'node-html-parser';
 
 const PROJECTS = new Set(fs.existsSync('mirror/projects') ? fs.readdirSync('mirror/projects').map((f) => f.replace(/\.html$/, '')) : []);
+export const FEATURED = fs.existsSync('data/featured.json') ? new Set(JSON.parse(fs.readFileSync('data/featured.json', 'utf8'))) : null;
 export const sid = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const imgKey = (src) => (src.match(/images\/([A-Za-z0-9]+)\.[a-z]+/) || [])[1];
@@ -115,6 +116,17 @@ export function render(file, ov = {}, siteJs = '/site.js') {
     const first = ic.querySelector('div[class$="-container"] > div');
     if (first && !first.innerHTML.trim()) first.set_content(ARROW);
   });
+  // featured chhara project er card gulo shoriye dei
+  if (FEATURED) {
+    const hrefs = (n) => new Set(n.querySelectorAll('a[href]').map((a) => a.getAttribute('href')).filter((h) => /^\/projects\/[^/]+$/.test(h)));
+    for (const a of root.querySelectorAll('a[href]')) {
+      const m = (a.getAttribute('href') || '').match(/^\/projects\/([^/#?]+)$/);
+      if (!m || FEATURED.has(m[1]) || !a.parentNode) continue;
+      let node = a;
+      while (node.parentNode && node.parentNode.rawTagName !== 'body' && hrefs(node.parentNode).size === 1) node = node.parentNode;
+      node.remove();
+    }
+  }
   root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());
   const tt = root.querySelector('title'); if (tt && ov.title) tt.set_content(esc(ov.title));
   if (ov.description) root.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => m.setAttribute('content', ov.description));
