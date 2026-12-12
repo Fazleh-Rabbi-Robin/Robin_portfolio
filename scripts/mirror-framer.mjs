@@ -8,13 +8,13 @@ const BASE = (process.env.FRAMER_URL || 'https://snow-ice-531919.framer.app').re
 const OUT = 'mirror';
 const SKIP = [/^\/projects(\/|$)/, /^\/work(\/|$)/];       // dynamic: Astro/Sanity banabe
 const KEEP_HOSTS = ['framerusercontent.com', 'fonts.gstatic.com', 'fonts.googleapis.com'];
+const bare = new Set();
 const assets = new Map(); // url -> {local, type}
 
 const localFor = (u) => {
   const x = new URL(u);
   const p = (x.pathname.endsWith('/') ? x.pathname + 'index' : x.pathname).replace(/^\//, '');
-  const q = x.search ? '_' + Buffer.from(x.search).toString('hex').slice(0, 24) : '';
-  return `_fr/${x.host}/${p}${q}`;
+  return `_fr/${x.host}/${p}`;
 };
 const rewriteText = (s) => {
   for (const h of KEEP_HOSTS) s = s.split(`https://${h}`).join(`/_fr/${h}`);
@@ -40,6 +40,7 @@ async function grab(pathname) {
       }
       if (!KEEP_HOSTS.some((h) => host.endsWith(h)) || !r.ok()) return;
       if (assets.has(u)) return;
+      if (new URL(u).search && /\/images\//.test(u)) { bare.add(u); }
       const body = await r.body();
       const local = localFor(u);
       assets.set(u, { local, ct: r.headers()['content-type'] || '' });
@@ -78,6 +79,18 @@ while (queue.length) {
     q = q.replace(/\/$/, '') || '/';
     if (!seen.has(q)) queue.push(q);
   }
+}
+// query wale image er full-size (bare) version download
+for (const u of bare) {
+  try {
+    const x = new URL(u); const b = x.origin + x.pathname;
+    const r = await ctx.request.get(b);
+    if (!r.ok()) continue;
+    const local = localFor(b);
+    fs.mkdirSync(path.dirname(path.join(OUT, local)), { recursive: true });
+    fs.writeFileSync(path.join(OUT, local), await r.body());
+    assets.set(b, { local, ct: r.headers()['content-type'] || '' });
+  } catch {}
 }
 await browser.close();
 
