@@ -69,10 +69,11 @@ while (queue.length) {
   if (!html) { console.log('  no html for', p); continue; }
   urlMap.set(p, html);
   for (const l of links) {
-    if (!l) continue;
-    let q = l.split('#')[0].split('?')[0];
-    if (q.startsWith(BASE)) q = q.slice(BASE.length);
-    if (!q.startsWith('/') || q.startsWith('//')) continue;
+    if (!l || l.startsWith('mailto:') || l.startsWith('tel:') || l.startsWith('#')) continue;
+    let u; try { u = new URL(l, BASE + (p === '/' ? '/' : p + '/')); } catch { continue; }
+    if (u.origin !== BASE) continue;
+    let q = u.pathname;
+    if (p !== '/' && l.startsWith('./')) q = new URL(l, BASE + '/').pathname; // framer links are root-relative
     if (/\.(png|jpe?g|svg|pdf|zip|webp|ico)$/i.test(q)) continue;
     q = q.replace(/\/$/, '') || '/';
     if (!seen.has(q)) queue.push(q);
