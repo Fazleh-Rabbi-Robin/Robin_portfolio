@@ -109,6 +109,12 @@ export function render(file, ov = {}, siteJs = '/site.js') {
     if (/^\/(projects\/)?:/.test(h)) h = '#';
     a.setAttribute('href', h);
   });
+  // Framer er client-side icon (card arrow) SSR e khali thake -> arrow boshai
+  const ARROW = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="100%" height="100%" fill="#fff" style="display:block;padding:0"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"/></svg>';
+  root.querySelectorAll('a[data-framer-name="Primary"] [data-framer-name="Icon"]').forEach((ic) => {
+    const first = ic.querySelector('div[class$="-container"] > div');
+    if (first && !first.innerHTML.trim()) first.set_content(ARROW);
+  });
   root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());
   const tt = root.querySelector('title'); if (tt && ov.title) tt.set_content(esc(ov.title));
   if (ov.description) root.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => m.setAttribute('content', ov.description));
