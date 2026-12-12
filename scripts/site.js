@@ -55,3 +55,9 @@
     root.querySelectorAll('a[href]').forEach((a) => a.addEventListener('click', () => set(false)));
   });
 })();
+
+// Framer er nested link (span[href]) gulo clickable kori
+document.addEventListener('click', (e) => {
+  const el = e.target.closest && e.target.closest('[data-nested-link][href]');
+  if (el && !e.target.closest('a[href]')) { e.preventDefault(); location.href = el.getAttribute('href'); }
+});

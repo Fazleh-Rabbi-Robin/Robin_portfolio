@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { parse, NodeType } from 'node-html-parser';
 
+const PROJECTS = new Set(fs.existsSync('mirror/projects') ? fs.readdirSync('mirror/projects').map((f) => f.replace(/\.html$/, '')) : []);
 export const sid = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export const imgKey = (src) => (src.match(/images\/([A-Za-z0-9]+)\.[a-z]+/) || [])[1];
@@ -99,6 +100,16 @@ export function render(file, ov = {}, siteJs = '/site.js') {
     const h = a.getAttribute('href'); const rep = L[sid('href:' + h)];
     if (rep && rep !== h) a.setAttribute('href', rep);
   });
+  // relative links (./x) project page e (/projects/slug) bhul jaygay jay -> root-relative kore dei
+  root.querySelectorAll('a[href]').forEach((a) => {
+    let h = a.getAttribute('href');
+    if (/^https:\/\/snow-ice-531919\.framer\.app/.test(h)) h = h.replace(/^https:\/\/snow-ice-531919\.framer\.app/, '') || '/';
+    if (h.startsWith('./')) h = '/' + h.slice(2);
+    { const m = h.match(/^\/([a-z0-9-]+)$/); if (m && PROJECTS.has(m[1])) h = '/projects/' + m[1]; }
+    if (/^\/(projects\/)?:/.test(h)) h = '#';
+    a.setAttribute('href', h);
+  });
+  root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());
   const tt = root.querySelector('title'); if (tt && ov.title) tt.set_content(esc(ov.title));
   if (ov.description) root.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => m.setAttribute('content', ov.description));
   const body = root.querySelector('body');
