@@ -2,7 +2,7 @@
  {
   "page": "/",
   "view": "desktop",
-  "diffPct": 1.74,
+  "diffPct": 1.47,
   "framerH": 13196,
   "copyH": 13196,
   "heightDiff": 0,
@@ -29,7 +29,7 @@
  {
   "page": "/projects/praxix-academy-mobile-app-design",
   "view": "mobile",
-  "diffPct": 1.14,
+  "diffPct": 1.18,
   "framerH": 4466,
   "copyH": 4466,
   "heightDiff": 0,
@@ -56,7 +56,7 @@
  {
   "page": "/projects/tottho-samoyeki-mobile-app",
   "view": "desktop",
-  "diffPct": 0.5,
+  "diffPct": 0.51,
   "framerH": 11053,
   "copyH": 11053,
   "heightDiff": 0,
@@ -74,7 +74,7 @@
  {
   "page": "/projects/praxix-academy-logo-branding",
   "view": "desktop",
-  "diffPct": 1.4,
+  "diffPct": 1.39,
   "framerH": 7451,
   "copyH": 7451,
   "heightDiff": 0,
@@ -83,7 +83,7 @@
  {
   "page": "/projects/praxix-academy-logo-branding",
   "view": "mobile",
-  "diffPct": 4.39,
+  "diffPct": 4.37,
   "framerH": 7410,
   "copyH": 7410,
   "heightDiff": 0,
@@ -92,43 +92,47 @@
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "desktop",
-  "diffPct": 0.51,
+  "diffPct": 20,
   "framerH": 5339,
-  "copyH": 5339,
-  "heightDiff": 0,
+  "copyH": 4290,
+  "heightDiff": -1049,
   "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "mobile",
-  "diffPct": 1.14,
+  "diffPct": 30.34,
   "framerH": 4441,
-  "copyH": 4441,
-  "heightDiff": 0,
+  "copyH": 3932,
+  "heightDiff": -509,
   "copyBad": []
  },
  {
   "page": "/projects/photo-retoucher-professional-photo-editing-service-branding-design",
   "view": "desktop",
-  "diffPct": 0.41,
+  "diffPct": 5.28,
   "framerH": 7181,
-  "copyH": 7181,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 900,
+  "heightDiff": -6281,
+  "copyBad": [
+   "404 http://localhost:8123/projects/photo-retoucher-professional-photo-editing-service-branding-design"
+  ]
  },
  {
   "page": "/projects/photo-retoucher-professional-photo-editing-service-branding-design",
   "view": "mobile",
-  "diffPct": 0.92,
+  "diffPct": 9.58,
   "framerH": 7073,
-  "copyH": 7073,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 800,
+  "heightDiff": -6273,
+  "copyBad": [
+   "404 http://localhost:8123/projects/photo-retoucher-professional-photo-editing-service-branding-design"
+  ]
  },
  {
   "page": "/projects/ables-travel-blog-website-case-study",
   "view": "desktop",
-  "diffPct": 0.81,
+  "diffPct": 0.82,
   "framerH": 8199,
   "copyH": 8199,
   "heightDiff": 0,
@@ -164,43 +168,47 @@
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "desktop",
-  "diffPct": 0.45,
+  "diffPct": 18.49,
   "framerH": 5400,
-  "copyH": 5400,
-  "heightDiff": 0,
+  "copyH": 4271,
+  "heightDiff": -1129,
   "copyBad": []
  },
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "mobile",
-  "diffPct": 1.33,
+  "diffPct": 32.38,
   "framerH": 4428,
-  "copyH": 4428,
-  "heightDiff": 0,
+  "copyH": 3927,
+  "heightDiff": -501,
   "copyBad": []
  },
  {
   "page": "/projects/photoretoucher-professional-photo-editing-service-website",
   "view": "desktop",
-  "diffPct": 0.43,
+  "diffPct": 24.91,
   "framerH": 8423,
-  "copyH": 8423,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 900,
+  "heightDiff": -7523,
+  "copyBad": [
+   "404 http://localhost:8123/projects/photoretoucher-professional-photo-editing-service-website"
+  ]
  },
  {
   "page": "/projects/photoretoucher-professional-photo-editing-service-website",
   "view": "mobile",
-  "diffPct": 1.2,
+  "diffPct": 11.17,
   "framerH": 8085,
-  "copyH": 8085,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 800,
+  "heightDiff": -7285,
+  "copyBad": [
+   "404 http://localhost:8123/projects/photoretoucher-professional-photo-editing-service-website"
+  ]
  },
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "desktop",
-  "diffPct": 0.39,
+  "diffPct": 0.37,
   "framerH": 7077,
   "copyH": 7077,
   "heightDiff": 0,
@@ -209,7 +217,7 @@
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "mobile",
-  "diffPct": 1.02,
+  "diffPct": 1.03,
   "framerH": 7301,
   "copyH": 7301,
   "heightDiff": 0,
@@ -245,7 +253,7 @@
  {
   "page": "/projects/dhaka-pharmacy-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.98,
+  "diffPct": 1,
   "framerH": 7976,
   "copyH": 7976,
   "heightDiff": 0,
@@ -272,7 +280,7 @@
  {
   "page": "/projects/e-learning-mobile-app-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.43,
+  "diffPct": 0.42,
   "framerH": 3765,
   "copyH": 3765,
   "heightDiff": 0,
@@ -281,7 +289,7 @@
  {
   "page": "/projects/e-learning-mobile-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.51,
+  "diffPct": 1.55,
   "framerH": 3319,
   "copyH": 3319,
   "heightDiff": 0,
@@ -290,38 +298,42 @@
  {
   "page": "/projects/neta-bd-car-importer-website-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.3,
+  "diffPct": 12.6,
   "framerH": 8311,
-  "copyH": 8311,
-  "heightDiff": 0,
+  "copyH": 7130,
+  "heightDiff": -1181,
   "copyBad": []
  },
  {
   "page": "/projects/neta-bd-car-importer-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.78,
+  "diffPct": 17.57,
   "framerH": 7764,
-  "copyH": 7764,
-  "heightDiff": 0,
+  "copyH": 7277,
+  "heightDiff": -487,
   "copyBad": []
  },
  {
   "page": "/projects/prime-resolution-website-case-study",
   "view": "desktop",
-  "diffPct": 0.08,
+  "diffPct": 9.16,
   "framerH": 12426,
-  "copyH": 12426,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 900,
+  "heightDiff": -11526,
+  "copyBad": [
+   "404 http://localhost:8123/projects/prime-resolution-website-case-study"
+  ]
  },
  {
   "page": "/projects/prime-resolution-website-case-study",
   "view": "mobile",
-  "diffPct": 0.71,
+  "diffPct": 8.19,
   "framerH": 11158,
-  "copyH": 11158,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 800,
+  "heightDiff": -10358,
+  "copyBad": [
+   "404 http://localhost:8123/projects/prime-resolution-website-case-study"
+  ]
  },
  {
   "page": "/projects/medica-healthcare-doctor-s-clinic-website-design",
@@ -362,23 +374,23 @@
  {
   "page": "/projects/the-unique-network-e-commerce-platform-branding",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/the-unique-network-e-commerce-platform-branding"
   ]
  },
  {
   "page": "/projects/the-unique-network-e-commerce-platform-branding",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/the-unique-network-e-commerce-platform-branding"
   ]
  },
  {
@@ -402,23 +414,23 @@
  {
   "page": "/projects/centroid-solutions-is-a-fintech-website-case-study",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/centroid-solutions-is-a-fintech-website-case-study"
   ]
  },
  {
   "page": "/projects/centroid-solutions-is-a-fintech-website-case-study",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/centroid-solutions-is-a-fintech-website-case-study"
   ]
  },
  {
@@ -442,7 +454,7 @@
  {
   "page": "/projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor",
   "view": "desktop",
-  "diffPct": 0.52,
+  "diffPct": 0.55,
   "framerH": 14437,
   "copyH": 14437,
   "heightDiff": 0,
@@ -460,64 +472,68 @@
  {
   "page": "/projects/customizable-dark-mode-switches-landing-page",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/customizable-dark-mode-switches-landing-page"
   ]
  },
  {
   "page": "/projects/customizable-dark-mode-switches-landing-page",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/customizable-dark-mode-switches-landing-page"
   ]
  },
  {
   "page": "/projects/waltonpay-money-transfer-website-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/waltonpay-money-transfer-website-ui-ux-design"
   ]
  },
  {
   "page": "/projects/waltonpay-money-transfer-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/waltonpay-money-transfer-website-ui-ux-design"
   ]
  },
  {
   "page": "/projects/green-room-restaurant-website-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.6,
+  "diffPct": 28.27,
   "framerH": 15939,
-  "copyH": 15939,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 900,
+  "heightDiff": -15039,
+  "copyBad": [
+   "404 http://localhost:8123/projects/green-room-restaurant-website-ui-ux-design"
+  ]
  },
  {
   "page": "/projects/green-room-restaurant-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.96,
+  "diffPct": 11.52,
   "framerH": 7482,
-  "copyH": 7482,
-  "heightDiff": 0,
-  "copyBad": []
+  "copyH": 800,
+  "heightDiff": -6682,
+  "copyBad": [
+   "404 http://localhost:8123/projects/green-room-restaurant-website-ui-ux-design"
+  ]
  },
  {
   "page": "/projects/dhaka-pharmacy-website",
@@ -531,7 +547,7 @@
  {
   "page": "/projects/dhaka-pharmacy-website",
   "view": "mobile",
-  "diffPct": 1.38,
+  "diffPct": 1.29,
   "framerH": 2814,
   "copyH": 2814,
   "heightDiff": 0,
@@ -540,89 +556,89 @@
  {
   "page": "/projects/travel-discovery-app",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/travel-discovery-app"
   ]
  },
  {
   "page": "/projects/travel-discovery-app",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/travel-discovery-app"
   ]
  },
  {
   "page": "/projects/dhaka-pharmacy-admin-panel",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/dhaka-pharmacy-admin-panel"
   ]
  },
  {
   "page": "/projects/dhaka-pharmacy-admin-panel",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/dhaka-pharmacy-admin-panel"
   ]
  },
  {
   "page": "/projects/eravend-crm",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/eravend-crm"
   ]
  },
  {
   "page": "/projects/eravend-crm",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/eravend-crm"
   ]
  },
  {
   "page": "/projects/restaurant-order-app-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.24,
+  "diffPct": 43.6,
   "framerH": 1457,
-  "copyH": 1457,
-  "heightDiff": 0,
+  "copyH": 900,
+  "heightDiff": -557,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/restaurant-order-app-ui-ux-design"
   ]
  },
  {
   "page": "/projects/restaurant-order-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.89,
+  "diffPct": 49.68,
   "framerH": 1435,
-  "copyH": 1435,
-  "heightDiff": 0,
+  "copyH": 800,
+  "heightDiff": -635,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/404#top"
+   "404 http://localhost:8123/projects/restaurant-order-app-ui-ux-design"
   ]
  },
  {
@@ -637,7 +653,7 @@
  {
   "page": "/about",
   "view": "mobile",
-  "diffPct": 1.1,
+  "diffPct": 1.09,
   "framerH": 3745,
   "copyH": 3745,
   "heightDiff": 0,
@@ -646,19 +662,19 @@
  {
   "page": "/projects",
   "view": "desktop",
-  "diffPct": 5.65,
+  "diffPct": 43.95,
   "framerH": 6953,
-  "copyH": 6953,
-  "heightDiff": 0,
+  "copyH": 6097,
+  "heightDiff": -856,
   "copyBad": []
  },
  {
   "page": "/projects",
   "view": "mobile",
-  "diffPct": 2.95,
+  "diffPct": 45.85,
   "framerH": 7801,
-  "copyH": 7801,
-  "heightDiff": 0,
+  "copyH": 6740,
+  "heightDiff": -1061,
   "copyBad": []
  },
  {
@@ -682,7 +698,7 @@
  {
   "page": "/services",
   "view": "desktop",
-  "diffPct": 0.42,
+  "diffPct": 0.41,
   "framerH": 4863,
   "copyH": 4863,
   "heightDiff": 0,
@@ -691,7 +707,7 @@
  {
   "page": "/services",
   "view": "mobile",
-  "diffPct": 0.8,
+  "diffPct": 0.76,
   "framerH": 6858,
   "copyH": 6858,
   "heightDiff": 0,
@@ -709,7 +725,7 @@
  {
   "page": "/contact",
   "view": "mobile",
-  "diffPct": 0.44,
+  "diffPct": 0.45,
   "framerH": 2134,
   "copyH": 2134,
   "heightDiff": 0,
