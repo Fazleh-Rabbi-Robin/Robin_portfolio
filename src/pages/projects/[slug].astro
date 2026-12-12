@@ -9,7 +9,7 @@ const fixImgs = [a[1], a[2], a[3]];
 const gallery = [a[0], a[4], a[5]].filter(Boolean);
 const rows = [['Service', p.service], ['Tools', (p.tools||[]).join(', ')], ['Client', p.client], ['Timeline', p.timeline], ['Platform', p.platform]].filter(r => r[1]).slice(0,4);
 ---
-<Base title={p.title} path={`/work/${p.slug}`} description={p.hook} image={p.img?.cover ? img(p.img.cover) : '/og.png'}>
+<Base title={p.title} path={`/projects/${p.slug}`} description={p.hook} image={p.img?.cover ? img(p.img.cover) : '/og.png'}>
 <section style="padding-bottom:0"><div class="wrap">
   <a class="muted" href="/projects">← All projects</a>
   <h1 style="font-size:clamp(2rem,5vw,3.6rem);margin:16px 0 20px;max-width:960px">{p.title}</h1>
@@ -50,6 +50,6 @@ const rows = [['Service', p.service], ['Tools', (p.tools||[]).join(', ')], ['Cli
 
 <section class="lav"><div class="wrap pager">
   <a class="btn ghost" href="/projects">← All projects</a>
-  <a class="btn" href={`/work/${next.slug}`}>Next: {next.title} →</a>
+  <a class="btn" href={`/projects/${next.slug}`}>Next: {next.title} →</a>
 </div></section>
 </Base>

@@ -2,7 +2,7 @@
 import { img, categoryOf } from './projects.js';
 const { p, cta = false } = Astro.props;
 ---
-<a class="card" href={`/work/${p.slug}`} data-cat={categoryOf(p)}>
+<a class="card" href={`/projects/${p.slug}`} data-cat={categoryOf(p)}>
   <div class="thumb">{p.img?.cover ? <img src={img(p.img.cover)} alt={p.title} loading="lazy" onerror="this.remove()" /> : null}</div>
   <div class="body">
     <span class="tag">{p.service?.split(',')[0]}</span>
