@@ -35,6 +35,14 @@ async function shot(base, p, w, h, tag) {
   await pg.evaluate(() => window.scrollTo(0, 0)); await pg.waitForTimeout(1500);
   // live clock + ticker ko freeze/mask: animation pause
   await pg.addStyleTag({ content: '*{animation-play-state:paused !important;caret-color:transparent !important}' });
+  if (base === LOCAL) {
+    const hrefs = await pg.$$eval('a[href]', (as) => [...new Set(as.map((a) => a.href))]);
+    for (const h of hrefs) {
+      if (!h.startsWith(LOCAL)) continue;
+      const rr = await pg.request.get(h.split('#')[0]).catch(() => null);
+      if (!rr || rr.status() >= 400) bad.push('BROKEN LINK ' + h);
+    }
+  }
   const buf = await pg.screenshot({ fullPage: true });
   await ctx.close();
   return { png: PNG.sync.read(buf), bad };

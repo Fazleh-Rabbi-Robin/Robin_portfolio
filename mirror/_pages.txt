@@ -36,9 +36,3 @@
 /templates
 /services
 /contact
-/projects/about
-/projects/projects
-/projects/templates
-/projects/services
-/projects/contact
-/projects/404

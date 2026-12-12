@@ -1,0 +1,500 @@
+{
+ "title": "Medica Healthcare – Doctor’s Clinic Website Design",
+ "description": "Web Design, Landing Page Design,",
+ "texts": [
+  {
+   "id": "35ecf94c68",
+   "original": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "70f8bb9a8a",
+   "original": "Home",
+   "section": "Links › Home"
+  },
+  {
+   "id": "213edd2539",
+   "original": "→",
+   "section": "Links › Home"
+  },
+  {
+   "id": "e3ba4ef34d",
+   "original": "About me",
+   "section": "Links › About me"
+  },
+  {
+   "id": "57a125343d",
+   "original": "My work",
+   "section": "Links › My work"
+  },
+  {
+   "id": "3ec1ae061c",
+   "original": "Template",
+   "section": "Links › Template"
+  },
+  {
+   "id": "82338454fc",
+   "original": "My services",
+   "section": "Links › My services"
+  },
+  {
+   "id": "c5bfdb102c",
+   "original": "Contact me",
+   "section": "Links › Contact me"
+  },
+  {
+   "id": "889ea8d0e3",
+   "original": "CONTACT ME",
+   "section": "Navigation › Contact CTA"
+  },
+  {
+   "id": "f842b64c98",
+   "original": "← All work",
+   "section": "Hero"
+  },
+  {
+   "id": "1d6f7e7b70",
+   "original": "Web Design, Landing Page Design,",
+   "section": "Hero › Category chip"
+  },
+  {
+   "id": "4293926dbd",
+   "original": "Medica Healthcare – Doctor’s Clinic Website Design",
+   "section": "Hero"
+  },
+  {
+   "id": "3fafa62789",
+   "original": "Medica Healthcare is a patient-focused clinic dedicated to making quality healthcare more accessible and compassionate.",
+   "section": "Hero"
+  },
+  {
+   "id": "c3f104d136",
+   "original": "Role",
+   "section": "Meta strip › Role"
+  },
+  {
+   "id": "a979ef10cc",
+   "original": "+",
+   "section": "Glance"
+  },
+  {
+   "id": "e4f394b3f6",
+   "original": "(At a glance)",
+   "section": "Glance"
+  },
+  {
+   "id": "71c1a2ddcc",
+   "original": "At a",
+   "section": "Glance"
+  },
+  {
+   "id": "217d6e0ce6",
+   "original": "/Glance",
+   "section": "Glance"
+  },
+  {
+   "id": "0ab8318aca",
+   "original": "!",
+   "section": "Challenge › Icon"
+  },
+  {
+   "id": "bb9d653f4e",
+   "original": "Challenge",
+   "section": "Bento › Challenge"
+  },
+  {
+   "id": "88c49ed474",
+   "original": "Patients often experience difficulty finding the right doctor and booking appointments efficiently due to fragmented healthcare systems and complicated booking experiences.",
+   "section": "Bento › Challenge"
+  },
+  {
+   "id": "698a879938",
+   "original": "✓",
+   "section": "Solution › Icon"
+  },
+  {
+   "id": "b4f91bdb0e",
+   "original": "Solution",
+   "section": "Bento › Solution"
+  },
+  {
+   "id": "0fe2bb71e3",
+   "original": "Designed a patient-centered healthcare website that streamlines appointment booking while presenting medical services and doctor information through a clean and trustworthy interface.",
+   "section": "Bento › Solution"
+  },
+  {
+   "id": "6564582d82",
+   "original": "↗",
+   "section": "Impact › Icon"
+  },
+  {
+   "id": "62036a7016",
+   "original": "Impact",
+   "section": "Bento › Impact"
+  },
+  {
+   "id": "9bbdada214",
+   "original": "The final website delivers a professional and accessible healthcare platform that simplifies online appointment booking while improving the overall patient experience. Through intuitive navigation, structured medical information, and modern visual design, the solution enhances trust, streamlines user interactions, and supports greater patient engagement with healthcare services.",
+   "section": "Bento › Impact"
+  },
+  {
+   "id": "51f366776f",
+   "original": "(Challenge to fix)",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "93ef0dd827",
+   "original": "The",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "4173234d16",
+   "original": "/Fix",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "7767844a51",
+   "original": "(001)",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "51a892bfa8",
+   "original": "Complicated Appointment Booking — Users faced lengthy and confusing booking processes that discouraged online appointment scheduling.",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "c58a1d644f",
+   "original": "Simplified Booking Experience — Created an intuitive appointment booking flow with clear forms and easy-to-follow user interactions.",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "60fc6351f3",
+   "original": "(002)",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "4223331544",
+   "original": "Limited Healthcare Information — Patients struggled to quickly find doctor profiles, specialties, available services, and clinic information in one place.",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "b0e8debb46",
+   "original": "Organized Medical Information — Structured doctor profiles, healthcare services, testimonials, and clinic details for quick and effortless access.",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "5533b31a36",
+   "original": "(003)",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "cb72843886",
+   "original": "Low User Trust & Accessibility — Healthcare websites often lacked a professional design, clear information hierarchy, and responsive user experience that builds confidence.",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "a9fad480f1",
+   "original": "Trust-Focused User Experience — Applied a modern visual design, responsive layouts, and professional branding to improve credibility and patient confidence.",
+   "section": "ChallengeFix"
+  },
+  {
+   "id": "4011ccc4d4",
+   "original": "(Gallery)",
+   "section": "Gallery"
+  },
+  {
+   "id": "770d690e6d",
+   "original": "Visual",
+   "section": "Gallery"
+  },
+  {
+   "id": "028a153d67",
+   "original": "/Gallery",
+   "section": "Gallery"
+  },
+  {
+   "id": "d0a992a6eb",
+   "original": "(01)",
+   "section": "Item 1 › Caption"
+  },
+  {
+   "id": "dc9fddafc6",
+   "original": "About Project",
+   "section": "Item 1 › Caption"
+  },
+  {
+   "id": "e5123cdb80",
+   "original": "(02)",
+   "section": "Item 2 › Caption"
+  },
+  {
+   "id": "cfcd852a99",
+   "original": "Design Process",
+   "section": "Item 2 › Caption"
+  },
+  {
+   "id": "1f807ff07d",
+   "original": "Next project →",
+   "section": "Next › Next project"
+  },
+  {
+   "id": "54775cc5d0",
+   "original": "JitCar – Social Media Carousel Ads",
+   "section": "Next › Next project"
+  },
+  {
+   "id": "4bab2d8fe1",
+   "original": "More",
+   "section": "More"
+  },
+  {
+   "id": "e94a76c7c5",
+   "original": "/Work",
+   "section": "More"
+  },
+  {
+   "id": "d83be072c8",
+   "original": "App Design",
+   "section": "List › Card"
+  },
+  {
+   "id": "85ace2d6d1",
+   "original": "Praxix Academy Mobile App Design",
+   "section": "List › Card"
+  },
+  {
+   "id": "5ebd1347ab",
+   "original": "Website Design, Landing Page Design, UI UX Design",
+   "section": "List › Card"
+  },
+  {
+   "id": "2c5c63d129",
+   "original": "Ezipizy – Digital Product Selling Website UI/UX Design",
+   "section": "List › Card"
+  },
+  {
+   "id": "e551288af2",
+   "original": "Tottho Samoyeki Mobile App",
+   "section": "List › Card"
+  },
+  {
+   "id": "59fc35aee5",
+   "original": "Let’s build something clean.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "b9a8229a0c",
+   "original": "Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "2ef1d4e0fc",
+   "original": "Start a new project →",
+   "section": "Footer form › Variant"
+  },
+  {
+   "id": "5d53ff1781",
+   "original": "PAGES",
+   "section": "Footer › Pages"
+  },
+  {
+   "id": "6e288959d3",
+   "original": "CONNECT",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5659a8dc1f",
+   "original": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "2bbf4263ed",
+   "original": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "6b6390a441",
+   "original": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5721bbef40",
+   "original": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "ac6c93b74e",
+   "original": "© Fazleh Rabbi Robin 2026. All rights reserved.",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d9c883a905",
+   "original": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "2f04eb1522",
+   "original": "Next →",
+   "section": "Mobile sticky bar"
+  },
+  {
+   "id": "8ab2df4dfd",
+   "original": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+   "section": "Light"
+  }
+ ],
+ "images": [
+  {
+   "id": "kAVjUpnmZXGQe35QuYvdtPFzQw",
+   "original": "/_fr/framerusercontent.com/images/kAVjUpnmZXGQe35QuYvdtPFzQw.png",
+   "alt": "",
+   "section": "Cover › Cover"
+  },
+  {
+   "id": "1HL3ln1Gj4Ah9LbzyMtz2MQWE",
+   "original": "/_fr/framerusercontent.com/images/1HL3ln1Gj4Ah9LbzyMtz2MQWE.png",
+   "alt": "",
+   "section": "ChallengeFix › Image"
+  },
+  {
+   "id": "G6WJL41FNclIJm7asmyddOPCI",
+   "original": "/_fr/framerusercontent.com/images/G6WJL41FNclIJm7asmyddOPCI.png",
+   "alt": "",
+   "section": "ChallengeFix › Image"
+  },
+  {
+   "id": "VRqUexedeu3G4ePiZ3JHGFlfyIw",
+   "original": "/_fr/framerusercontent.com/images/VRqUexedeu3G4ePiZ3JHGFlfyIw.png",
+   "alt": "",
+   "section": "ChallengeFix › Image"
+  },
+  {
+   "id": "TDucQ0hY8nUJ26SWlqSGoKjFQg",
+   "original": "/_fr/framerusercontent.com/images/TDucQ0hY8nUJ26SWlqSGoKjFQg.png",
+   "alt": "Project gallery image",
+   "section": "Item 1 › Image"
+  },
+  {
+   "id": "fzQ1ie5nMbCFluqeOuOuPubZybw",
+   "original": "/_fr/framerusercontent.com/images/fzQ1ie5nMbCFluqeOuOuPubZybw.png",
+   "alt": "Project gallery image",
+   "section": "Item 2 › Image"
+  },
+  {
+   "id": "pn4yVPydjj1a9sHIdNX8Clnf6pI",
+   "original": "/_fr/framerusercontent.com/images/pn4yVPydjj1a9sHIdNX8Clnf6pI.jpg",
+   "alt": "",
+   "section": "Next project › Next cover"
+  },
+  {
+   "id": "rQBdDsxpvqs5vMLnHJN1wA79Hb0",
+   "original": "/_fr/framerusercontent.com/images/rQBdDsxpvqs5vMLnHJN1wA79Hb0.png",
+   "alt": "",
+   "section": "Card › Thumb"
+  },
+  {
+   "id": "eUu8u3zBq43wCvA3R0niBDjOKY",
+   "original": "/_fr/framerusercontent.com/images/eUu8u3zBq43wCvA3R0niBDjOKY.png",
+   "alt": "",
+   "section": "Card › Thumb"
+  },
+  {
+   "id": "UQL4DwS35iWMsfeuPcAqNykm0",
+   "original": "/_fr/framerusercontent.com/images/UQL4DwS35iWMsfeuPcAqNykm0.png",
+   "alt": "",
+   "section": "Card › Thumb"
+  }
+ ],
+ "links": [
+  {
+   "id": "62bb802d7e",
+   "original": "../",
+   "label": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "6810ecc485",
+   "original": "../about",
+   "label": "About me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "23ec6d89bd",
+   "original": "../projects",
+   "label": "My work→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "b141c18921",
+   "original": "../templates",
+   "label": "Template→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "b300d1878f",
+   "original": "../services",
+   "label": "My services→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "f166e404b0",
+   "original": "../contact",
+   "label": "Contact me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "c8ca5e06d0",
+   "original": "./jitcar-social-media-carousel-ads",
+   "label": "Next project →JitCar – Social Media Caro",
+   "section": "Next"
+  },
+  {
+   "id": "d750dbf2eb",
+   "original": "./praxix-academy-mobile-app-design",
+   "label": "App DesignPraxix Academy Mobile App Desi",
+   "section": "More › List"
+  },
+  {
+   "id": "5cc2db89bd",
+   "original": "./ezipizy-digital-product-selling-website-ui-ux-design",
+   "label": "Website Design, Landing Page Design, UI ",
+   "section": "More › List"
+  },
+  {
+   "id": "511c520a76",
+   "original": "./tottho-samoyeki-mobile-app",
+   "label": "App DesignTottho Samoyeki Mobile App",
+   "section": "More › List"
+  },
+  {
+   "id": "f5e402fc7b",
+   "original": "https://www.behance.net/robinrabbi1",
+   "label": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "97e507d9ca",
+   "original": "https://dribbble.com/robinrabbi1",
+   "label": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1999c78146",
+   "original": "https://www.linkedin.com/in/robinrabbi1",
+   "label": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "4fd3f23f9c",
+   "original": "https://www.instagram.com/robinrabbi1",
+   "label": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "d38cff1bec",
+   "original": "https://www.framer.com",
+   "label": "Create a free website with Framer, the w",
+   "section": ""
+  }
+ ]
+}
