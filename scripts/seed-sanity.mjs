@@ -31,31 +31,3 @@ for (const p of pages) {
   console.log(name, 'ok', n ? `(+${n} new)` : '');
 }
 
-// Projects
-const projects = JSON.parse(fs.readFileSync('data/projects.json', 'utf8'));
-const up = async (hash) => {
-  if (!hash) return undefined;
-  const f = path.join('public/images/projects', hash);
-  if (!fs.existsSync(f)) return undefined;
-  const a = await client.assets.upload('image', fs.createReadStream(f), { filename: hash });
-  return { _type: 'image', asset: { _type: 'reference', _ref: a._id } };
-};
-let order = 0;
-for (const p of projects) {
-  const id = `project-${p.slug}`;
-  order += 1;
-  if (await client.getDocument(id)) { console.log('skip', p.slug); continue; }
-  const a = p.img?.a || [];
-  const doc = {
-    _id: id, _type: 'project', title: p.title, slug: { _type: 'slug', current: p.slug }, order,
-    hook: p.hook, service: p.service, tools: p.tools, client: p.client, timeline: p.timeline, platform: p.platform, link: p.link,
-    about: p.about, challenge: p.challenge, solution: p.solution, impact: p.impact, styleNote: p.styleNote,
-    problems: (p.problems || []).map((pr, i) => ({ _key: 'p' + i, problemTitle: pr[0], problemText: pr[1], fixTitle: p.fixes?.[i]?.[0], fixText: p.fixes?.[i]?.[1] })),
-  };
-  const cover = await up(p.img?.cover); if (cover) doc.cover = cover;
-  const gal = []; for (const h of [a[0], a[4], a[5]]) { const g = await up(h); if (g) gal.push({ _key: h, ...g }); }
-  if (gal.length) doc.gallery = gal;
-  for (let i = 0; i < 3; i++) { const im = await up(a[i + 1]); if (im && doc.problems[i]) doc.problems[i].image = im; }
-  await client.create(doc);
-  console.log('project', p.slug);
-}

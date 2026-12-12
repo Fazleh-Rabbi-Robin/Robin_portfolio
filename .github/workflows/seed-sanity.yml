@@ -1,5 +1,8 @@
 name: Seed Sanity admin
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/seed-sanity.yml']
 jobs:
   seed:
     runs-on: ubuntu-latest
@@ -11,3 +14,4 @@ jobs:
       - run: node scripts/seed-sanity.mjs
         env:
           SANITY_TOKEN: ${{ secrets.SANITY_TOKEN }}
+# run 1797056557
