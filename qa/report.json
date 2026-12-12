@@ -2,13 +2,11 @@
  {
   "page": "/",
   "view": "desktop",
-  "diffPct": 1.03,
+  "diffPct": 2.16,
   "framerH": 13196,
   "copyH": 13196,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/",
@@ -17,31 +15,25 @@
   "framerH": 20062,
   "copyH": 20062,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-mobile-app-design",
   "view": "desktop",
-  "diffPct": 0.51,
+  "diffPct": 0.49,
   "framerH": 5616,
   "copyH": 5616,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-mobile-app-design",
   "view": "mobile",
-  "diffPct": 1.14,
+  "diffPct": 1.11,
   "framerH": 4466,
   "copyH": 4466,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ezipizy-digital-product-selling-website-ui-ux-design",
@@ -50,9 +42,7 @@
   "framerH": 8792,
   "copyH": 8792,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ezipizy-digital-product-selling-website-ui-ux-design",
@@ -61,20 +51,16 @@
   "framerH": 8529,
   "copyH": 8529,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/tottho-samoyeki-mobile-app",
   "view": "desktop",
-  "diffPct": 0.51,
+  "diffPct": 0.5,
   "framerH": 11053,
   "copyH": 11053,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/tottho-samoyeki-mobile-app",
@@ -83,9 +69,7 @@
   "framerH": 9200,
   "copyH": 9200,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-logo-branding",
@@ -94,42 +78,34 @@
   "framerH": 7451,
   "copyH": 7451,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-logo-branding",
   "view": "mobile",
-  "diffPct": 3.69,
+  "diffPct": 3.68,
   "framerH": 7410,
   "copyH": 7410,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "desktop",
-  "diffPct": 0.52,
+  "diffPct": 0.49,
   "framerH": 5339,
   "copyH": 5339,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "mobile",
-  "diffPct": 1.24,
+  "diffPct": 1.21,
   "framerH": 4441,
   "copyH": 4441,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/photo-retoucher-professional-photo-editing-service-branding-design",
@@ -138,9 +114,7 @@
   "framerH": 7181,
   "copyH": 7181,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/photo-retoucher-professional-photo-editing-service-branding-design",
@@ -149,9 +123,7 @@
   "framerH": 7073,
   "copyH": 7073,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ables-travel-blog-website-case-study",
@@ -160,9 +132,7 @@
   "framerH": 8199,
   "copyH": 8199,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ables-travel-blog-website-case-study",
@@ -171,9 +141,7 @@
   "framerH": 8254,
   "copyH": 8254,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-google-play-store-screenshot-design",
@@ -182,9 +150,7 @@
   "framerH": 7196,
   "copyH": 7196,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/praxix-academy-google-play-store-screenshot-design",
@@ -193,31 +159,25 @@
   "framerH": 7111,
   "copyH": 7111,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "desktop",
-  "diffPct": 0.49,
+  "diffPct": 0.47,
   "framerH": 5400,
   "copyH": 5400,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "mobile",
-  "diffPct": 1.41,
+  "diffPct": 1.31,
   "framerH": 4428,
   "copyH": 4428,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/photoretoucher-professional-photo-editing-service-website",
@@ -226,53 +186,43 @@
   "framerH": 8423,
   "copyH": 8423,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/photoretoucher-professional-photo-editing-service-website",
   "view": "mobile",
-  "diffPct": 1.23,
+  "diffPct": 1.22,
   "framerH": 8085,
   "copyH": 8085,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "desktop",
-  "diffPct": 0.38,
+  "diffPct": 0.37,
   "framerH": 7077,
   "copyH": 7077,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "mobile",
-  "diffPct": 1.02,
+  "diffPct": 1.03,
   "framerH": 7301,
   "copyH": 7301,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ezipizy-seller-dashboard",
   "view": "desktop",
-  "diffPct": 0.64,
+  "diffPct": 0.62,
   "framerH": 8007,
   "copyH": 8007,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ezipizy-seller-dashboard",
@@ -281,20 +231,16 @@
   "framerH": 7759,
   "copyH": 7759,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/dhaka-pharmacy-app-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.39,
+  "diffPct": 0.38,
   "framerH": 8975,
   "copyH": 8975,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/dhaka-pharmacy-app-ui-ux-design",
@@ -303,9 +249,7 @@
   "framerH": 7976,
   "copyH": 7976,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/hbp-saas-platform-website-case-study",
@@ -314,9 +258,7 @@
   "framerH": 11381,
   "copyH": 11381,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/hbp-saas-platform-website-case-study",
@@ -325,31 +267,25 @@
   "framerH": 10045,
   "copyH": 10045,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/e-learning-mobile-app-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.43,
+  "diffPct": 0.42,
   "framerH": 3765,
   "copyH": 3765,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/e-learning-mobile-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.49,
+  "diffPct": 1.55,
   "framerH": 3319,
   "copyH": 3319,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/neta-bd-car-importer-website-ui-ux-design",
@@ -358,20 +294,16 @@
   "framerH": 8311,
   "copyH": 8311,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/neta-bd-car-importer-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.1,
+  "diffPct": 1.11,
   "framerH": 7764,
   "copyH": 7764,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/prime-resolution-website-case-study",
@@ -380,9 +312,7 @@
   "framerH": 12426,
   "copyH": 12426,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/prime-resolution-website-case-study",
@@ -391,20 +321,16 @@
   "framerH": 11158,
   "copyH": 11158,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/medica-healthcare-doctor-s-clinic-website-design",
   "view": "desktop",
-  "diffPct": 0.36,
+  "diffPct": 0.35,
   "framerH": 7982,
   "copyH": 7982,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/medica-healthcare-doctor-s-clinic-website-design",
@@ -413,31 +339,27 @@
   "framerH": 7703,
   "copyH": 7703,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/jitcar-social-media-carousel-ads",
   "view": "desktop",
-  "diffPct": 0.75,
+  "diffPct": 0.66,
   "framerH": 5786,
   "copyH": 5786,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
  {
   "page": "/projects/jitcar-social-media-carousel-ads",
   "view": "mobile",
-  "diffPct": 1.97,
+  "diffPct": 1.95,
   "framerH": 6528,
   "copyH": 6528,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
@@ -483,7 +405,6 @@
   "copyH": 6286,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
@@ -495,7 +416,6 @@
   "copyH": 6891,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
@@ -540,9 +460,7 @@
   "framerH": 7649,
   "copyH": 7649,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/gamers-verse-logo-design",
@@ -551,31 +469,27 @@
   "framerH": 7465,
   "copyH": 7465,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor",
   "view": "desktop",
-  "diffPct": 0.55,
+  "diffPct": 0.52,
   "framerH": 14437,
   "copyH": 14437,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
  {
   "page": "/projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor",
   "view": "mobile",
-  "diffPct": 0.92,
+  "diffPct": 0.88,
   "framerH": 6927,
   "copyH": 6927,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
@@ -650,46 +564,40 @@
  {
   "page": "/projects/green-room-restaurant-website-ui-ux-design",
   "view": "desktop",
-  "diffPct": 0.61,
+  "diffPct": 0.56,
   "framerH": 15939,
   "copyH": 15939,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/green-room-restaurant-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 0.96,
+  "diffPct": 0.93,
   "framerH": 7482,
   "copyH": 7482,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects/dhaka-pharmacy-website",
   "view": "desktop",
-  "diffPct": 0.82,
+  "diffPct": 0.81,
   "framerH": 2623,
   "copyH": 2623,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
  {
   "page": "/projects/dhaka-pharmacy-website",
   "view": "mobile",
-  "diffPct": 1.4,
+  "diffPct": 1.38,
   "framerH": 2814,
   "copyH": 2814,
   "heightDiff": 0,
   "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects",
    "BROKEN LINK http://localhost:8123/projects/:sdaVuE614"
   ]
  },
@@ -836,42 +744,34 @@
   "framerH": 3186,
   "copyH": 3186,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/about",
   "view": "mobile",
-  "diffPct": 1.09,
+  "diffPct": 1.1,
   "framerH": 3745,
   "copyH": 3745,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/projects",
   "view": "desktop",
-  "diffPct": 42.73,
+  "diffPct": 7.46,
   "framerH": 6953,
-  "copyH": 900,
-  "heightDiff": -6053,
-  "copyBad": [
-   "404 http://localhost:8123/projects"
-  ]
+  "copyH": 6953,
+  "heightDiff": 0,
+  "copyBad": []
  },
  {
   "page": "/projects",
   "view": "mobile",
-  "diffPct": 34.82,
+  "diffPct": 2.97,
   "framerH": 7801,
-  "copyH": 800,
-  "heightDiff": -7001,
-  "copyBad": [
-   "404 http://localhost:8123/projects"
-  ]
+  "copyH": 7801,
+  "heightDiff": 0,
+  "copyBad": []
  },
  {
   "page": "/templates",
@@ -880,9 +780,7 @@
   "framerH": 3185,
   "copyH": 3185,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/templates",
@@ -891,20 +789,16 @@
   "framerH": 3513,
   "copyH": 3513,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/services",
   "view": "desktop",
-  "diffPct": 0.47,
+  "diffPct": 0.43,
   "framerH": 4863,
   "copyH": 4863,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/services",
@@ -913,20 +807,16 @@
   "framerH": 6858,
   "copyH": 6858,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/contact",
   "view": "desktop",
-  "diffPct": 0.14,
+  "diffPct": 0.15,
   "framerH": 1711,
   "copyH": 1711,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  },
  {
   "page": "/contact",
@@ -935,8 +825,6 @@
   "framerH": 2134,
   "copyH": 2134,
   "heightDiff": 0,
-  "copyBad": [
-   "BROKEN LINK http://localhost:8123/projects"
-  ]
+  "copyBad": []
  }
 ]
