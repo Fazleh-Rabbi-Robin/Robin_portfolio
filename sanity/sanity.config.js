@@ -2,7 +2,7 @@ import React from 'react';
 import { defineConfig } from 'sanity';
 import { structureTool } from 'sanity/structure';
 import { buildLegacyTheme } from 'sanity';
-import { HomeIcon, UserIcon, ComponentIcon, CogIcon, EnvelopeIcon, FolderIcon, DocumentTextIcon } from '@sanity/icons';
+import { ComposeIcon, PackageIcon, HomeIcon, UserIcon, ComponentIcon, CogIcon, EnvelopeIcon, FolderIcon, DocumentTextIcon } from '@sanity/icons';
 import { schemaTypes } from './schemaTypes/index.js';
 
 const theme = buildLegacyTheme({
@@ -61,9 +61,12 @@ export default defineConfig({
                 )
               )
             ),
-            S.listItem().title('Project case studies').icon(FolderIcon).child(
+            S.listItem().title('New case studies (add / edit)').icon(ComposeIcon).child(S.documentTypeList('caseStudy').title('New case studies')),
+            S.listItem().title('Templates (add / edit)').icon(PackageIcon).child(S.documentTypeList('template').title('Templates')),
+            S.divider(),
+            S.listItem().title('Old case studies (edit text/images)').icon(FolderIcon).child(
               S.documentList()
-                .title('Project case studies')
+                .title('Old case studies')
                 .filter('_type == "pageContent" && _id match "page-projects--*"')
                 .defaultOrdering([{ field: 'label', direction: 'asc' }])
             ),
@@ -71,4 +74,5 @@ export default defineConfig({
     }),
   ],
   schema: { types: schemaTypes },
+  document: { newDocumentOptions: (prev) => prev.filter((i) => i.templateId !== 'pageContent') },
 });

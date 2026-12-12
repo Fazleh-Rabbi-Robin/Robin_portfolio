@@ -61,3 +61,30 @@ document.addEventListener('click', (e) => {
   const el = e.target.closest && e.target.closest('[data-nested-link][href]');
   if (el && !e.target.closest('a[href]')) { e.preventDefault(); location.href = el.getAttribute('href'); }
 });
+
+// Card/button jeta data-href ache (admin theke deya link)
+document.addEventListener('click', (e) => {
+  const el = e.target.closest && e.target.closest('[data-href]');
+  if (!el) return;
+  const h = el.getAttribute('data-href');
+  if (/^https?:\/\//.test(h) && !h.startsWith(location.origin)) window.open(h, '_blank', 'noopener');
+  else location.href = h;
+});
+
+// Filter tab (My work / Templates)
+(() => {
+  const tabs = [...document.querySelectorAll('[data-framer-name$=" Filter"]')];
+  const cards = [...document.querySelectorAll('[data-cat]')].filter((e) => !e.hasAttribute('data-framer-name') || e.getAttribute('data-framer-name') === 'Primary');
+  if (!tabs.length || !cards.length) return;
+  const norm = (x) => x.toLowerCase().replace(/website design/g, 'web design').replace(/\s+/g, ' ').trim();
+  const unit = (el) => { const v = el.closest('.ssr-variant'); return v && v.parentElement && v.parentElement.children.length > 3 ? v : el; };
+  const active = (t, on) => {
+    t.style.setProperty('--border-bottom-width', on ? '2px' : '0px'); t.style.setProperty('--border-color', '#6d28d9');
+    const sp = t.querySelector('span'); if (sp) sp.style.color = on ? '#181422' : '#706a82';
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => {
+    const label = norm(t.textContent); const all = label === 'all';
+    tabs.forEach((x) => active(x, x === t));
+    cards.forEach((c) => { const m = all || norm(c.getAttribute('data-cat')).includes(label.replace(/ design$/, '').replace(/^web$/, 'web')); unit(c).style.display = m ? '' : 'none'; });
+  }));
+})();

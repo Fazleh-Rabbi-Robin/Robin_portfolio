@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { parse, NodeType } from 'node-html-parser';
+import { addProjectCards, buildTemplateCards } from './dynamic.mjs';
 
 const PROJECTS = new Set(fs.existsSync('mirror/projects') ? fs.readdirSync('mirror/projects').map((f) => f.replace(/\.html$/, '')) : []);
 export const FEATURED = fs.existsSync('data/featured.json') ? new Set(JSON.parse(fs.readFileSync('data/featured.json', 'utf8'))) : null;
@@ -80,7 +81,7 @@ export function extract(file) {
 }
 
 // ov = { texts:{id:value}, images:{key:url}, links:{id:url}, title, description }
-export function render(file, ov = {}, siteJs = '/site.js') {
+export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
   const root = loadPage(file);
   const T = ov.texts || {}, I = ov.images || {}, L = ov.links || {};
   eachText(root, (node, t) => {
@@ -117,12 +118,25 @@ export function render(file, ov = {}, siteJs = '/site.js') {
     const first = ic.querySelector('div[class$="-container"] > div');
     if (first && !first.innerHTML.trim()) first.set_content(ARROW);
   });
+  // admin theke aasha notun case study / template
+  const dynSlugs = new Set((dyn?.caseStudies || []).map((d) => d.slug));
+  if (dyn && /mirror\/projects\.html$/.test(file)) addProjectCards(root, dyn.caseStudies || []);
+  if (dyn && /mirror\/templates\.html$/.test(file)) buildTemplateCards(root, dyn.templates);
+  // filter tab er jonno: prottek card e category (admin/projects.json er service theke)
+  if (/mirror\/projects\.html$/.test(file) && fs.existsSync('data/projects.json')) {
+    const raw = JSON.parse(fs.readFileSync('data/projects.json', 'utf8')); const list = Array.isArray(raw) ? raw : raw.projects;
+    const cat = Object.fromEntries(list.map((x) => ['/projects/' + x.slug, (x.service || '')]));
+    root.querySelectorAll('a[data-framer-name="Primary"]').forEach((a) => {
+      const h = (a.getAttribute('href') || '').replace(/^\./, ''); const c = cat[h] ?? cat['/' + h.replace(/^\//, '')];
+      if (c && !a.getAttribute('data-cat')) a.setAttribute('data-cat', c);
+    });
+  }
   // featured chhara project er card gulo shoriye dei
   if (FEATURED) {
     const hrefs = (n) => new Set(n.querySelectorAll('a[href]').map((a) => a.getAttribute('href')).filter((h) => /^\/projects\/[^/]+$/.test(h)));
     for (const a of root.querySelectorAll('a[href]')) {
       const m = (a.getAttribute('href') || '').match(/^\/projects\/([^/#?]+)$/);
-      if (!m || FEATURED.has(m[1]) || !a.parentNode) continue;
+      if (!m || FEATURED.has(m[1]) || dynSlugs.has(m[1]) || !a.parentNode) continue;
       let node = a;
       while (node.parentNode && node.parentNode.rawTagName !== 'body' && hrefs(node.parentNode).size === 1) node = node.parentNode;
       node.remove();

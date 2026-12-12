@@ -31,3 +31,14 @@ for (const p of pages) {
   console.log(name, 'ok', n ? `(+${n} new)` : '');
 }
 
+
+// Templates (real 3 ta; placeholder gulo bad)
+const TPL = [
+  ['template-fluxen', 'Fluxen', 'Framer', 'Creative agency website template for Framer, live on the Framer Marketplace.', 1],
+  ['template-novara', 'Novara', 'Framer', 'CMS-powered Framer template with blog and case-study collections.', 2],
+  ['template-blue-agency', 'Blue Agency Template', 'Framer', 'Clean blue-themed agency website template for Framer.', 3],
+];
+for (const [id, name, platform, description, order] of TPL) {
+  await client.createIfNotExists({ _id: id, _type: 'template', name, platform, description, order });
+  console.log('template', name);
+}

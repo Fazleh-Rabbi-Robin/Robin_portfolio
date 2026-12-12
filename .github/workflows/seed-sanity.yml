@@ -14,4 +14,4 @@ jobs:
       - run: node scripts/seed-sanity.mjs
         env:
           SANITY_TOKEN: ${{ secrets.SANITY_TOKEN }}
-# run 1797056881
+# run 1797061005
