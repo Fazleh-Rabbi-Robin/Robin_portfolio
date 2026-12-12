@@ -7,7 +7,6 @@ export default defineConfig({
   title: 'Robin Portfolio Admin',
   projectId: 'hd9cc0x4',
   dataset: 'production',
-  basePath: '/admin',
   plugins: [
     structureTool({
       structure: (S) =>
