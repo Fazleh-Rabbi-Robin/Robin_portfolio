@@ -1,6 +1,27 @@
 page /
 page /about
+page /projects
 page /templates
 page /services
 page /contact
-pages: /, /about, /templates, /services, /contact | assets: 94
+page /projects/praxix-academy-mobile-app-design
+page /projects/ezipizy-digital-product-selling-website-ui-ux-design
+page /projects/tottho-samoyeki-mobile-app
+page /projects/praxix-academy-logo-branding
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://snow-ice-531919.framer.app/projects/praxix-academy-logo-branding", waiting until "networkidle"
+
+    at grab (/home/runner/work/Robin_portfolio/Robin_portfolio/scripts/mirror-framer.mjs:51:14)
+    at async file:///home/runner/work/Robin_portfolio/Robin_portfolio/scripts/mirror-framer.mjs:69:27 {
+  log: [
+    '  - navigating to "https://snow-ice-531919.framer.app/projects/praxix-academy-logo-branding", waiting until "networkidle"'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.23.5
