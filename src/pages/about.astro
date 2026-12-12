@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteInfo } from '../lib/projects.js';
+---
+<Base title="About" path="/about">
+<section><div class="wrap">
+  <span class="eyebrow">About</span>
+  <h1 style="font-size:clamp(2.2rem,5vw,3.6rem);margin:8px 0 24px">{siteInfo.name}</h1>
+  <p class="prose">{siteInfo.intro}</p>
+  <p class="prose" style="margin-top:20px">I focus on clear structure, honest UI and brand systems that stay consistent across every screen.</p>
+  <p style="margin-top:32px"><a class="btn" href="/contact">Work with me →</a></p>
+</div></section>
+</Base>

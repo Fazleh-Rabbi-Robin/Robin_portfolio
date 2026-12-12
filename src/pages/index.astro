@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../lib/Card.astro';
+import { projects, siteInfo } from '../lib/projects.js';
+const featured = projects.filter(p => p.problems && !p.confidential).slice(0, 6);
+---
+<Base path="/">
+<section class="hero lav"><div class="wrap">
+  <span class="eyebrow">{siteInfo.title} · {siteInfo.location}</span>
+  <h1 style="margin-top:16px;max-width:900px">{siteInfo.headline}</h1>
+  <p class="lead">{siteInfo.intro}</p>
+  <div class="actions"><a class="btn" href="/projects">View my work →</a><a class="btn ghost" href="/contact">Get in touch</a></div>
+</div></section>
+<section><div class="wrap">
+  <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:40px">
+    <div><span class="eyebrow">Selected work</span><h2 style="margin-top:8px">Recent case studies</h2></div>
+    <a class="btn ghost sm" href="/projects">All projects →</a>
+  </div>
+  <div class="grid">{featured.map(p => <Card p={p} cta />)}</div>
+</div></section>
+<section class="lav"><div class="wrap">
+  <span class="eyebrow">What I do</span><h2 style="margin:8px 0 32px">Services</h2>
+  <div class="cols3">{siteInfo.services.slice(0,3).map(s => <div class="box"><h3>{s.name}</h3><p class="muted">{s.text}</p></div>)}</div>
+</div></section>
+<section><div class="wrap" style="text-align:center">
+  <h2>Have a project in mind?</h2>
+  <p class="muted" style="margin:16px 0 28px">Tell me what you are building.</p>
+  <a class="btn" href="/contact">Start a conversation →</a>
+</div></section>
+</Base>

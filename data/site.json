@@ -1,0 +1,19 @@
+{
+  "name": "Fazleh Rabbi Robin",
+  "short": "Robin",
+  "title": "Product & Brand Identity Designer",
+  "location": "Dhaka, Bangladesh",
+  "email": "fazlehrabbirobin@gmail.com",
+  "social": [
+    { "label": "Email", "url": "mailto:fazlehrabbirobin@gmail.com" }
+  ],
+  "headline": "I design products and brands that people trust.",
+  "intro": "Product & Brand Identity Designer based in Dhaka. I design apps, websites, dashboards and brand identities, and work as the product designer at Praxix Academy.",
+  "services": [
+    { "name": "App Design", "text": "Mobile app UI/UX, from flows to final screens." },
+    { "name": "Website & Landing Page Design", "text": "Conversion-focused websites and landing pages." },
+    { "name": "Dashboard & SaaS Design", "text": "Admin panels, CRMs and seller dashboards." },
+    { "name": "Brand Identity & Logo", "text": "Logos and visual systems that scale." },
+    { "name": "Social Media Design", "text": "Consistent post, story and carousel creatives." }
+  ]
+}

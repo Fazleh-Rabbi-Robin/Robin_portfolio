@@ -1,0 +1,19 @@
+name: Download images
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/download-images.mjs
+      - name: Save images
+        run: |
+          git config user.name "images-bot"
+          git config user.email "images-bot@users.noreply.github.com"
+          git add public/images image-report.txt 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Add project images"
+          git push

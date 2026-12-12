@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteInfo } from '../lib/projects.js';
+const key = import.meta.env.PUBLIC_WEB3FORMS_KEY || '';
+const ts = import.meta.env.PUBLIC_TURNSTILE_SITEKEY || '';
+---
+<Base title="Contact" path="/contact">
+<section><div class="wrap">
+  <span class="eyebrow">Contact</span><h1 style="font-size:clamp(2.2rem,5vw,3.6rem);margin:8px 0 16px">Let's talk</h1>
+  <p class="muted" style="margin-bottom:32px">Email: <a href={`mailto:${siteInfo.email}`} style="color:var(--purple);font-weight:600">{siteInfo.email}</a></p>
+  {key ? (
+  <form class="contact" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value={key}>
+    <input type="hidden" name="subject" value="New message from portfolio">
+    <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off">
+    <label>Name<input name="name" required maxlength="100"></label>
+    <label>Email<input type="email" name="email" required maxlength="150"></label>
+    <label>Message<textarea name="message" rows="6" required maxlength="3000"></textarea></label>
+    {ts && <div class="cf-turnstile" data-sitekey={ts}></div>}
+    {ts && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
+    <button class="btn" type="submit">Send message →</button>
+  </form>) : <a class="btn" href={`mailto:${siteInfo.email}`}>Email me →</a>}
+</div></section>
+</Base>

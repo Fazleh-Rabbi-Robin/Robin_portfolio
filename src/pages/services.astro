@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { siteInfo } from '../lib/projects.js';
+---
+<Base title="Services" path="/services">
+<section><div class="wrap">
+  <span class="eyebrow">Services</span><h1 style="font-size:clamp(2.2rem,5vw,3.6rem);margin:8px 0 40px">What I can design for you</h1>
+  <div class="list">{siteInfo.services.map(s => <div><h3>{s.name}</h3><p class="muted">{s.text}</p></div>)}</div>
+  <p style="margin-top:40px"><a class="btn" href="/contact">Discuss your project →</a></p>
+</div></section>
+</Base>
