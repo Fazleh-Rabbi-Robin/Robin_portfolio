@@ -1,0 +1,34 @@
+name: QA Framer vs copy
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "comma separated pages e.g. /,/about (empty = all)"
+        required: false
+  push:
+    paths: ['.github/workflows/qa.yml']
+permissions:
+  contents: write
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - run: npm install --no-audit --no-fund playwright pngjs pixelmatch --no-save
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/build-pages.mjs
+      - run: node scripts/qa.mjs 2>&1 | tee qa-log.txt
+        env:
+          ONLY: ${{ github.event.inputs.only }}
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "qa-bot"
+          git config user.email "qa-bot@users.noreply.github.com"
+          git add -A qa qa-log.txt
+          git diff --cached --quiet || git commit -m "QA report"
+          git pull --rebase origin ${GITHUB_REF_NAME} || true
+          git push origin HEAD:${GITHUB_REF_NAME}
