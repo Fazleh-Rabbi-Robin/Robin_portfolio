@@ -1,2 +1,6 @@
 page /
-pages: / | assets: 51
+page /about
+page /templates
+page /services
+page /contact
+pages: /, /about, /templates, /services, /contact | assets: 67
