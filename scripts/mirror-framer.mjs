@@ -6,7 +6,8 @@ import path from 'node:path';
 
 const BASE = (process.env.FRAMER_URL || 'https://snow-ice-531919.framer.app').replace(/\/$/, '');
 const OUT = 'mirror';
-const SKIP = [];
+const SKIP = [/^\/404$/];
+const ALLOW = (p) => ['/', '/about', '/projects', '/templates', '/services', '/contact'].includes(p) || p.startsWith('/projects/');
 const KEEP_HOSTS = ['framerusercontent.com', 'fonts.gstatic.com', 'fonts.googleapis.com'];
 const bare = new Set();
 const assets = new Map(); // url -> {local, type}
@@ -61,11 +62,12 @@ async function grab(pathname) {
   return { html: docHtml, links };
 }
 
-const queue = ['/']; const seen = new Set();
+const seedSlugs = (() => { try { const d = JSON.parse(fs.readFileSync('data/projects.json', 'utf8')); return (Array.isArray(d) ? d : d.projects).map((x) => '/projects/' + x.slug); } catch { return []; } })();
+const queue = ['/', ...seedSlugs]; const seen = new Set();
 while (queue.length) {
   const p = queue.shift();
   if (seen.has(p)) continue; seen.add(p);
-  if (SKIP.some((re) => re.test(p))) continue;
+  if (SKIP.some((re) => re.test(p)) || !ALLOW(p)) continue;
   console.log('page', p);
   let res = { html: null, links: [] };
   for (let t = 0; t < 3 && !res.html; t++) { try { res = await grab(p); } catch (e) { console.log('  retry', p, e.message.split('\n')[0]); } }
