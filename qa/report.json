@@ -2,7 +2,7 @@
  {
   "page": "/",
   "view": "desktop",
-  "diffPct": 1.47,
+  "diffPct": 2.02,
   "framerH": 13196,
   "copyH": 13196,
   "heightDiff": 0,
@@ -29,7 +29,7 @@
  {
   "page": "/projects/praxix-academy-mobile-app-design",
   "view": "mobile",
-  "diffPct": 1.18,
+  "diffPct": 1.14,
   "framerH": 4466,
   "copyH": 4466,
   "heightDiff": 0,
@@ -47,7 +47,7 @@
  {
   "page": "/projects/ezipizy-digital-product-selling-website-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1.1,
+  "diffPct": 1.11,
   "framerH": 8529,
   "copyH": 8529,
   "heightDiff": 0,
@@ -56,7 +56,7 @@
  {
   "page": "/projects/tottho-samoyeki-mobile-app",
   "view": "desktop",
-  "diffPct": 0.51,
+  "diffPct": 0.5,
   "framerH": 11053,
   "copyH": 11053,
   "heightDiff": 0,
@@ -83,7 +83,7 @@
  {
   "page": "/projects/praxix-academy-logo-branding",
   "view": "mobile",
-  "diffPct": 4.37,
+  "diffPct": 4.38,
   "framerH": 7410,
   "copyH": 7410,
   "heightDiff": 0,
@@ -92,7 +92,7 @@
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "desktop",
-  "diffPct": 20,
+  "diffPct": 20.02,
   "framerH": 5339,
   "copyH": 4290,
   "heightDiff": -1049,
@@ -101,7 +101,7 @@
  {
   "page": "/projects/praxix-academy-dashboard-design",
   "view": "mobile",
-  "diffPct": 30.34,
+  "diffPct": 30.4,
   "framerH": 4441,
   "copyH": 3932,
   "heightDiff": -509,
@@ -168,7 +168,7 @@
  {
   "page": "/projects/landing-page-design-for-praxix-academy",
   "view": "desktop",
-  "diffPct": 18.49,
+  "diffPct": 18.5,
   "framerH": 5400,
   "copyH": 4271,
   "heightDiff": -1129,
@@ -208,7 +208,7 @@
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "desktop",
-  "diffPct": 0.37,
+  "diffPct": 0.39,
   "framerH": 7077,
   "copyH": 7077,
   "heightDiff": 0,
@@ -217,7 +217,7 @@
  {
   "page": "/projects/the-unique-network-brand-identity-for-a-digital-marketplace",
   "view": "mobile",
-  "diffPct": 1.03,
+  "diffPct": 1.04,
   "framerH": 7301,
   "copyH": 7301,
   "heightDiff": 0,
@@ -253,7 +253,7 @@
  {
   "page": "/projects/dhaka-pharmacy-app-ui-ux-design",
   "view": "mobile",
-  "diffPct": 1,
+  "diffPct": 0.99,
   "framerH": 7976,
   "copyH": 7976,
   "heightDiff": 0,
@@ -262,7 +262,7 @@
  {
   "page": "/projects/hbp-saas-platform-website-case-study",
   "view": "desktop",
-  "diffPct": 0.46,
+  "diffPct": 0.47,
   "framerH": 11381,
   "copyH": 11381,
   "heightDiff": 0,
@@ -338,7 +338,7 @@
  {
   "page": "/projects/medica-healthcare-doctor-s-clinic-website-design",
   "view": "desktop",
-  "diffPct": 0.35,
+  "diffPct": 0.36,
   "framerH": 7982,
   "copyH": 7982,
   "heightDiff": 0,
@@ -356,7 +356,7 @@
  {
   "page": "/projects/jitcar-social-media-carousel-ads",
   "view": "desktop",
-  "diffPct": 0.74,
+  "diffPct": 0.75,
   "framerH": 5786,
   "copyH": 5786,
   "heightDiff": 0,
@@ -365,7 +365,7 @@
  {
   "page": "/projects/jitcar-social-media-carousel-ads",
   "view": "mobile",
-  "diffPct": 1.9,
+  "diffPct": 1.92,
   "framerH": 6528,
   "copyH": 6528,
   "heightDiff": 0,
@@ -463,7 +463,7 @@
  {
   "page": "/projects/ui-ux-design-for-paradiso-burger-visual-storytelling-meets-flavor",
   "view": "mobile",
-  "diffPct": 0.88,
+  "diffPct": 0.92,
   "framerH": 6927,
   "copyH": 6927,
   "heightDiff": 0,
@@ -662,7 +662,7 @@
  {
   "page": "/projects",
   "view": "desktop",
-  "diffPct": 43.95,
+  "diffPct": 45.85,
   "framerH": 6953,
   "copyH": 6097,
   "heightDiff": -856,
@@ -671,7 +671,7 @@
  {
   "page": "/projects",
   "view": "mobile",
-  "diffPct": 45.85,
+  "diffPct": 45.79,
   "framerH": 7801,
   "copyH": 6740,
   "heightDiff": -1061,
@@ -698,7 +698,7 @@
  {
   "page": "/services",
   "view": "desktop",
-  "diffPct": 0.41,
+  "diffPct": 0.46,
   "framerH": 4863,
   "copyH": 4863,
   "heightDiff": 0,
@@ -716,7 +716,7 @@
  {
   "page": "/contact",
   "view": "desktop",
-  "diffPct": 0.14,
+  "diffPct": 0.15,
   "framerH": 1711,
   "copyH": 1711,
   "heightDiff": 0,
@@ -725,7 +725,7 @@
  {
   "page": "/contact",
   "view": "mobile",
-  "diffPct": 0.45,
+  "diffPct": 0.44,
   "framerH": 2134,
   "copyH": 2134,
   "heightDiff": 0,
