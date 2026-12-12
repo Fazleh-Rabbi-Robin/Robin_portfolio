@@ -1,0 +1,23 @@
+name: Mirror Framer pages
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund playwright --no-save
+      - run: npx playwright install --with-deps chromium
+      - run: node scripts/mirror-framer.mjs
+        env:
+          FRAMER_URL: https://snow-ice-531919.framer.app
+      - name: Save mirror
+        run: |
+          git config user.name "mirror-bot"
+          git config user.email "mirror-bot@users.noreply.github.com"
+          git add -A mirror
+          git diff --cached --quiet || git commit -m "Mirror Framer pages"
+          git push
