@@ -1,0 +1,1273 @@
+{
+ "title": "Fazleh Rabbi Robin | Product & Brand Identity Designer",
+ "description": "UI/UX, brand identity and Framer websites for startups, edtech teams and agencies. See selected work and start a project.",
+ "texts": [
+  {
+   "id": "35ecf94c68",
+   "original": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "70f8bb9a8a",
+   "original": "Home",
+   "section": "Links › Home"
+  },
+  {
+   "id": "213edd2539",
+   "original": "→",
+   "section": "Links › Home"
+  },
+  {
+   "id": "e3ba4ef34d",
+   "original": "About me",
+   "section": "Links › About me"
+  },
+  {
+   "id": "57a125343d",
+   "original": "My work",
+   "section": "Links › My work"
+  },
+  {
+   "id": "3ec1ae061c",
+   "original": "Template",
+   "section": "Links › Template"
+  },
+  {
+   "id": "82338454fc",
+   "original": "My services",
+   "section": "Links › My services"
+  },
+  {
+   "id": "c5bfdb102c",
+   "original": "Contact me",
+   "section": "Links › Contact me"
+  },
+  {
+   "id": "889ea8d0e3",
+   "original": "CONTACT ME",
+   "section": "Navigation › Contact CTA"
+  },
+  {
+   "id": "e7707e6247",
+   "original": "+ × +",
+   "section": "Top row"
+  },
+  {
+   "id": "24ff609556",
+   "original": "- Dhaka, Bangladesh (",
+   "section": "Top row › Location"
+  },
+  {
+   "id": "652e2238f5",
+   "original": "09:09 AM",
+   "section": "Top row › Location"
+  },
+  {
+   "id": "e7064f0b80",
+   "original": ")",
+   "section": "Top row › Location"
+  },
+  {
+   "id": "dd3b86d1ef",
+   "original": "Product",
+   "section": "Headline › Line 1"
+  },
+  {
+   "id": "0738ef5bed",
+   "original": "(©23-26)",
+   "section": "Headline › Line 1"
+  },
+  {
+   "id": "7c4d33785d",
+   "original": "&",
+   "section": "Headline row › Headline"
+  },
+  {
+   "id": "62b4aa574f",
+   "original": "Brand",
+   "section": "Headline row › Headline"
+  },
+  {
+   "id": "7e5a975b6a",
+   "original": "Identity",
+   "section": "Headline row › Headline"
+  },
+  {
+   "id": "5385faae89",
+   "original": "/Designer",
+   "section": "Headline row › Headline"
+  },
+  {
+   "id": "65b665a347",
+   "original": "Crafting product, UI and brand identities for startups, edtech and agencies.",
+   "section": "Headline row › Sidebar"
+  },
+  {
+   "id": "d0b75e46d0",
+   "original": "30+",
+   "section": "Rating › Count"
+  },
+  {
+   "id": "c75585165c",
+   "original": "★★★★★ 4.9 /5",
+   "section": "Sidebar › Rating"
+  },
+  {
+   "id": "94a44d315d",
+   "original": "30+ clients and 50+ projects delivered across web, app and brand.",
+   "section": "Headline row › Sidebar"
+  },
+  {
+   "id": "527bd01c00",
+   "original": "Praxix Academy App",
+   "section": "Hero image › Client strip"
+  },
+  {
+   "id": "dca9eac060",
+   "original": "Ezipizy",
+   "section": "Hero image › Client strip"
+  },
+  {
+   "id": "c8fac46b1b",
+   "original": "Ables Travel",
+   "section": "Hero image › Client strip"
+  },
+  {
+   "id": "146e31581e",
+   "original": "PhotoRetoucher",
+   "section": "Hero image › Client strip"
+  },
+  {
+   "id": "35ec55da73",
+   "original": "The Unique Network",
+   "section": "Hero image › Client strip"
+  },
+  {
+   "id": "78e300d59b",
+   "original": "Tottho Samoyeki",
+   "section": "Hero image › Client strip"
+  },
+  {
+   "id": "a979ef10cc",
+   "original": "+",
+   "section": "Label"
+  },
+  {
+   "id": "35966fc37d",
+   "original": "(Intro)",
+   "section": "Label"
+  },
+  {
+   "id": "279d5b023e",
+   "original": "I’m Robin, a product and brand identity designer helping ambitious teams stand out through clean UI, sharp branding and front-end builds that turn visitors into customers.",
+   "section": "Body"
+  },
+  {
+   "id": "2a8a76d547",
+   "original": "More about me",
+   "section": "Body › Button More about me"
+  },
+  {
+   "id": "7767844a51",
+   "original": "(001)",
+   "section": "Stat 1"
+  },
+  {
+   "id": "7c9c63546d",
+   "original": "3+",
+   "section": "Stat 1"
+  },
+  {
+   "id": "9cac5d44a9",
+   "original": "Years Experience",
+   "section": "Stat 1"
+  },
+  {
+   "id": "a9b01b84c0",
+   "original": "In product design, UI development and brand identity.",
+   "section": "Stat 1"
+  },
+  {
+   "id": "60fc6351f3",
+   "original": "(002)",
+   "section": "Stat 2"
+  },
+  {
+   "id": "db70f80f2d",
+   "original": "Happy Clients",
+   "section": "Stat 2"
+  },
+  {
+   "id": "e0a0062ade",
+   "original": "Startups, agencies and edtech teams across the world.",
+   "section": "Stat 2"
+  },
+  {
+   "id": "5533b31a36",
+   "original": "(003)",
+   "section": "Stat 3"
+  },
+  {
+   "id": "a53653ec06",
+   "original": "50+",
+   "section": "Stat 3"
+  },
+  {
+   "id": "6af695ec8b",
+   "original": "Projects Delivered",
+   "section": "Stat 3"
+  },
+  {
+   "id": "3b07278891",
+   "original": "Websites, apps, dashboards and brand systems shipped.",
+   "section": "Stat 3"
+  },
+  {
+   "id": "d5af759297",
+   "original": "(004)",
+   "section": "Stat 4"
+  },
+  {
+   "id": "da4b9237ba",
+   "original": "2",
+   "section": "Stat 4"
+  },
+  {
+   "id": "db07be1844",
+   "original": "Languages",
+   "section": "Stat 4"
+  },
+  {
+   "id": "dd08055f2e",
+   "original": "Working fluently in Bangla and English.",
+   "section": "Stat 4"
+  },
+  {
+   "id": "908fe66743",
+   "original": "(Featured projects)",
+   "section": "Works header"
+  },
+  {
+   "id": "9a976fc228",
+   "original": "Selected",
+   "section": "Works header"
+  },
+  {
+   "id": "afa0acd34b",
+   "original": "/Works",
+   "section": "Works header"
+  },
+  {
+   "id": "da2fc4dd3b",
+   "original": "View all projects",
+   "section": "Works header › Button View all projects (12)"
+  },
+  {
+   "id": "aee655773d",
+   "original": "2026",
+   "section": "Info › Description row"
+  },
+  {
+   "id": "903bf978b0",
+   "original": "A complete mobile app experience built around intuitive navigation, a clear information hierarchy and effortless interaction.",
+   "section": "Description row › Details"
+  },
+  {
+   "id": "d83be072c8",
+   "original": "App Design",
+   "section": "Tags › App Design"
+  },
+  {
+   "id": "41942c4903",
+   "original": "UI UX",
+   "section": "Tags › UI UX"
+  },
+  {
+   "id": "6f9edb25df",
+   "original": "Edtech",
+   "section": "Tags › Edtech"
+  },
+  {
+   "id": "004be89dd9",
+   "original": "2025",
+   "section": "Info › Description row"
+  },
+  {
+   "id": "a72361795b",
+   "original": "A digital product marketplace where creators set up a store, publish products and manage orders from one clean dashboard.",
+   "section": "Description row › Details"
+  },
+  {
+   "id": "8ac0e588f1",
+   "original": "Web Design",
+   "section": "Tags › Web Design"
+  },
+  {
+   "id": "983095c0ea",
+   "original": "Marketplace",
+   "section": "Tags › Marketplace"
+  },
+  {
+   "id": "d87f47b47e",
+   "original": "Dashboard",
+   "section": "Tags › Dashboard"
+  },
+  {
+   "id": "21e281d01d",
+   "original": "A Bangla-first app turning current affairs into a five-minute daily routine: read, test, apply, repeat.",
+   "section": "Description row › Details"
+  },
+  {
+   "id": "cd39eab7e2",
+   "original": "Mobile App",
+   "section": "Tags › Mobile App"
+  },
+  {
+   "id": "68ea04ad6c",
+   "original": "Bangla",
+   "section": "Tags › Bangla"
+  },
+  {
+   "id": "68073dfc75",
+   "original": "Praxix Academy Brand",
+   "section": "Work 4 – Praxix Academy › Info"
+  },
+  {
+   "id": "bf4b92b51a",
+   "original": "A modern, approachable brand identity with a friendly mascot, built for an edtech platform focused on engaging learning.",
+   "section": "Description row › Details"
+  },
+  {
+   "id": "d17dc3843d",
+   "original": "Branding",
+   "section": "Tags › Branding"
+  },
+  {
+   "id": "83fce83274",
+   "original": "Logo",
+   "section": "Tags › Logo"
+  },
+  {
+   "id": "136f9f59c9",
+   "original": "(What I do)",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "6e92a15d5d",
+   "original": "My",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "2b3f1a4aa0",
+   "original": "/Services",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "70e7938862",
+   "original": "UI/UX & Product Design",
+   "section": "Services section › Service 1"
+  },
+  {
+   "id": "fedd119baf",
+   "original": "App, web and SaaS interfaces designed around real user journeys and clear, conversion-focused flows.",
+   "section": "Services section › Service 1"
+  },
+  {
+   "id": "71678cccaf",
+   "original": "Brand Identity & Logo",
+   "section": "Services section › Service 2"
+  },
+  {
+   "id": "225386179f",
+   "original": "Logos, color systems and visual language that make a young brand look established from day one.",
+   "section": "Services section › Service 2"
+  },
+  {
+   "id": "add56b79d5",
+   "original": "Front-end UI Development",
+   "section": "Services section › Service 3"
+  },
+  {
+   "id": "17f37e692c",
+   "original": "Pixel-accurate Framer builds with motion and responsive layouts, ready to publish.",
+   "section": "Services section › Service 3"
+  },
+  {
+   "id": "bf69d3e8df",
+   "original": "Templates & Websites",
+   "section": "Services section › Service 4"
+  },
+  {
+   "id": "c7040452d9",
+   "original": "Premium Framer templates and custom websites for agencies, startups and personal brands.",
+   "section": "Services section › Service 4"
+  },
+  {
+   "id": "34e067dd05",
+   "original": "(How I work)",
+   "section": "Header › Left"
+  },
+  {
+   "id": "12f4c13a6a",
+   "original": "Process",
+   "section": "Header › Left"
+  },
+  {
+   "id": "8297945550",
+   "original": "/Matters",
+   "section": "Header › Left"
+  },
+  {
+   "id": "92cf51a6a3",
+   "original": "“Great design starts with listening. Every project I take on is built for long-term success.”",
+   "section": "Header"
+  },
+  {
+   "id": "9764fe3752",
+   "original": "Discover & Define",
+   "section": "Discover & Define › Label"
+  },
+  {
+   "id": "4d8c48c6aa",
+   "original": "Clarity before creativity.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "bb76d3f003",
+   "original": "I dig into your goals, audience and market, then define a clear direction that guides everything I design.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "6e958a40db",
+   "original": "Design & Develop",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "052cf38af5",
+   "original": "Turning vision into reality.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "57164167b2",
+   "original": "From wireframes to polished UI and live Framer builds, I craft interfaces that look sharp and work smoothly.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "e599c14bb5",
+   "original": "Deliver & Grow",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "e06188ad75",
+   "original": "Launch is just the beginning.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "30c4747fb8",
+   "original": "I hand over clean files and a launch-ready product, then keep improving based on real results.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "51cd469cdf",
+   "original": "(Industries I work in)",
+   "section": "Header › Left"
+  },
+  {
+   "id": "0c55b41b72",
+   "original": "Industries",
+   "section": "Header › Left"
+  },
+  {
+   "id": "a2e1f00ac3",
+   "original": "/Worked",
+   "section": "Header › Left"
+  },
+  {
+   "id": "e67fa88cf2",
+   "original": "“Different industries, one standard: clear, usable and built to convert.”",
+   "section": "Header"
+  },
+  {
+   "id": "3585d7553d",
+   "original": "Restaurant",
+   "section": "Discover & Define › Label"
+  },
+  {
+   "id": "021724e930",
+   "original": "Savor the Flavors at GreenRoom",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "d4a32b0978",
+   "original": "A restaurant website built around an easy-to-scan menu, simple table booking and appetizing visuals.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "c22635ec93",
+   "original": "10+ pages · 2 Weeks",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "7d04677218",
+   "original": "Health Care",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "4f2b7ee12a",
+   "original": "Stay Healthy with Daily Wellness Tips",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "87328bfd09",
+   "original": "Get expert-backed health tips, wellness advice and daily care routines to help you live a healthier life.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "bf8494d885",
+   "original": "30+ pages · 6 Weeks",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "1739a6a90e",
+   "original": "Travel Blog",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "750e025572",
+   "original": "Ables Travel – Inspiring Journeys Around the World",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "96924743b3",
+   "original": "Ables Travel is your go-to blog for travel inspiration, tips, and hidden gems from around the world. Discover new places, plan smarter, and explore like never before.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "ec87fed7f5",
+   "original": "20+ pages · 4 Weeks",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "a89125c826",
+   "original": "Multi-Currency",
+   "section": "Discover & Define › Label"
+  },
+  {
+   "id": "dd14959407",
+   "original": "My Wallet – Multi-Currency Converter App",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "d497b2d82a",
+   "original": "My Wallet is a fast and reliable currency converter app designed to help users convert over 150 currencies with real-time exchange rates. Perfect for travelers, freelancers, and global shoppers — all in one clean, intuitive interface.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "bd95fe14ae",
+   "original": "(005)",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "d9fa43747d",
+   "original": "Money Transfer",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "8e7e13ffef",
+   "original": "Fast & Secure Transfers with WaltonPay",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "603327e62c",
+   "original": "Send and receive money effortlessly across Bangladesh with WaltonPay—enjoy low fees, real-time tracking, and banking-grade security for all your transactions.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "ed53ca5cde",
+   "original": "10+ pages · 1 Week",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "80f71bb4e0",
+   "original": "(006)",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "77b57f814d",
+   "original": "E-Learning App",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "a3bb195e0d",
+   "original": "E-Learning App – Your Pathway to Academic Excellence",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "03e950f5d0",
+   "original": "SGE E-Learning combines homework, lessons, placement and vocabulary tests with live online classes, helping students learn interactively and track their progress easily.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "7dab8c7598",
+   "original": "20+ pages · 5 Weeks",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "36588bfcfa",
+   "original": "(007)",
+   "section": "Discover & Define › Label"
+  },
+  {
+   "id": "45b68e0b12",
+   "original": "Ezipizy – Your Hub for Quality Digital Products",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "cfdcb4769c",
+   "original": "Ezipizy is a trusted online marketplace where creators and sellers offer a wide variety of digital products — from design templates and software tools to ebooks and online courses. Discover, buy, and sell digital assets with ease and security all in one place.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "00db45ee84",
+   "original": "40+ pages · 8 Weeks",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "f28b70d4cc",
+   "original": "(008)",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "aae59f9dbb",
+   "original": "Fitness",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "4ea373ab38",
+   "original": "FitPro – Personalized Health Companion",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "63368d1bd1",
+   "original": "It offers real-time health tracking, personalized wellness goals, and seamless data sharing with healthcare providers, empowering users to manage their health proactively from the comfort of their home.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "7229ea69f7",
+   "original": "(009)",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "5c278c2e4b",
+   "original": "SaaS",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "5ac0687c71",
+   "original": "EraVend – CRM",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "7c6db7af72",
+   "original": "EraVend combines innovative AI-powered vending technology with powerful tools to manage employees and clients efficiently. Their smart machines, cloud software, and analytics streamline operations, improve customer satisfaction, and enhance workforce management.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "841226f0c7",
+   "original": "(What I offer)",
+   "section": "Pricing section › Header"
+  },
+  {
+   "id": "bcaf5c10eb",
+   "original": "/Pricing",
+   "section": "Pricing section › Header"
+  },
+  {
+   "id": "ceac5f875c",
+   "original": "Choose the plan that fits your brand’s stage — whether you’re just starting out or scaling up.",
+   "section": "Pricing section › Header"
+  },
+  {
+   "id": "73b26d9153",
+   "original": "Basic Package",
+   "section": "Top › Info"
+  },
+  {
+   "id": "e435b06d67",
+   "original": "For startups and small businesses building their digital presence",
+   "section": "Top › Info"
+  },
+  {
+   "id": "fac2189658",
+   "original": "Delivery time",
+   "section": "Top › Delivery"
+  },
+  {
+   "id": "6dd044250a",
+   "original": "3-4 weeks",
+   "section": "Top › Delivery"
+  },
+  {
+   "id": "0ed4590c2a",
+   "original": "From $450",
+   "section": "Basic Package › Price"
+  },
+  {
+   "id": "12c8071d28",
+   "original": "/project",
+   "section": "Basic Package › Price"
+  },
+  {
+   "id": "698a879938",
+   "original": "✓",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "1717264c2f",
+   "original": "Brand identity essentials (logo, color palette)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "12f1a0741d",
+   "original": "3–5 page custom website design (responsive)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "279ed4a80a",
+   "original": "Basic SEO setup for visibility",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "aab6c5610f",
+   "original": "Social media kit (profile & banner design)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "a1123c5469",
+   "original": "1 round of revisions",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "ebc677a197",
+   "original": "Get basic package",
+   "section": "Basic Package › Button"
+  },
+  {
+   "id": "a4d7ddeb79",
+   "original": "Premium Package",
+   "section": "Top › Info"
+  },
+  {
+   "id": "6e3edb54f0",
+   "original": "For growing companies seeking a full-scale digital product and brand.",
+   "section": "Top › Info"
+  },
+  {
+   "id": "9e1bcf5ae6",
+   "original": "5-7 weeks",
+   "section": "Top › Delivery"
+  },
+  {
+   "id": "294c9bca22",
+   "original": "$1,200",
+   "section": "Premium Package › Price"
+  },
+  {
+   "id": "1e5d85a180",
+   "original": "Complete brand identity package (logo system, guidelines)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "f61974c463",
+   "original": "8–12 page website (custom design + CMS integration)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "be89cda8ae",
+   "original": "Advanced SEO optimization & analytics setup",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "972643ede3",
+   "original": "Content creation support (copywriting or blog setup)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "b7081f6a2b",
+   "original": "3 rounds of revisions",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "1207781442",
+   "original": "Priority support for 30 days post-launch",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "4974ee63b1",
+   "original": "Get premium package",
+   "section": "Premium Package › Button"
+  },
+  {
+   "id": "c249660c28",
+   "original": "(FAQs)",
+   "section": "Left"
+  },
+  {
+   "id": "7de90a6524",
+   "original": "Common",
+   "section": "Left"
+  },
+  {
+   "id": "6de031b499",
+   "original": "/Questions",
+   "section": "Left"
+  },
+  {
+   "id": "0f42b80993",
+   "original": "Not sure where to start? These are the questions I hear most before we begin a project together.",
+   "section": "Left"
+  },
+  {
+   "id": "10a8fd63e5",
+   "original": "Ask me",
+   "section": "Left › Button Ask me"
+  },
+  {
+   "id": "be363a149a",
+   "original": "How long does a typical project take?",
+   "section": "Question 1 › Title row"
+  },
+  {
+   "id": "17b40ea521",
+   "original": "A landing page or brand identity usually takes 1–4 weeks. Larger products such as apps and dashboards take longer, and I always share a clear timeline before we start.",
+   "section": "Questions › Question 1"
+  },
+  {
+   "id": "b1c4d20311",
+   "original": "Do you work with fixed-price packages?",
+   "section": "Question 2 › Title row"
+  },
+  {
+   "id": "29a1591f68",
+   "original": "Yes. I offer fixed-price packages for clearly scoped work and custom quotes for bigger projects, so you always know the cost upfront.",
+   "section": "Questions › Question 2"
+  },
+  {
+   "id": "b895e9b750",
+   "original": "Will I be involved in the design process?",
+   "section": "Question 3 › Title row"
+  },
+  {
+   "id": "78ea7a9bd0",
+   "original": "Absolutely. You see work-in-progress at every milestone and can give feedback before anything is finalized.",
+   "section": "Questions › Question 3"
+  },
+  {
+   "id": "ae366732d9",
+   "original": "Do you also build in Framer?",
+   "section": "Question 4 › Title row"
+  },
+  {
+   "id": "b5110caf97",
+   "original": "Yes. I design and build responsive Framer websites with motion, CMS and SEO set up, ready to publish.",
+   "section": "Questions › Question 4"
+  },
+  {
+   "id": "9d68a1ca13",
+   "original": "Do you provide support after delivery?",
+   "section": "Question 5 › Title row"
+  },
+  {
+   "id": "e5f24c9d5b",
+   "original": "Yes. I offer post-launch support for fixes, updates and small improvements so everything keeps running smoothly.",
+   "section": "Questions › Question 5"
+  },
+  {
+   "id": "de9a4aac73",
+   "original": "Have",
+   "section": ""
+  },
+  {
+   "id": "6ee941a8da",
+   "original": "/an",
+   "section": ""
+  },
+  {
+   "id": "fcd0b39a90",
+   "original": "Idea?",
+   "section": ""
+  },
+  {
+   "id": "ecb61d5fba",
+   "original": "Whether you need a new website, a bold brand identity or a polished product UI, I’m here to turn your vision into reality.",
+   "section": ""
+  },
+  {
+   "id": "c49bb4c242",
+   "original": "Get in touch",
+   "section": "Button Get in touch"
+  },
+  {
+   "id": "eea1ccb377",
+   "original": "(Contact)",
+   "section": "Contact block › Contact info"
+  },
+  {
+   "id": "84add5b295",
+   "original": "Email",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "45c92e1c5f",
+   "original": "fazlehrabbirobin@gmail.com",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "d219c68101",
+   "original": "Location",
+   "section": "Contact info › Location"
+  },
+  {
+   "id": "d50e128c15",
+   "original": "Dhaka, Bangladesh",
+   "section": "Contact info › Location"
+  },
+  {
+   "id": "57162c35de",
+   "original": "Name*",
+   "section": "Name row › Name"
+  },
+  {
+   "id": "5cf9f4f256",
+   "original": "Email Address*",
+   "section": "Name row › Email Address"
+  },
+  {
+   "id": "5d864c10b6",
+   "original": "Message*",
+   "section": "Contact form › Message"
+  },
+  {
+   "id": "59fc35aee5",
+   "original": "Let’s build something clean.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "b9a8229a0c",
+   "original": "Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "2ef1d4e0fc",
+   "original": "Start a new project →",
+   "section": "Footer form › Variant"
+  },
+  {
+   "id": "5d53ff1781",
+   "original": "PAGES",
+   "section": "Footer › Pages"
+  },
+  {
+   "id": "6e288959d3",
+   "original": "CONNECT",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5659a8dc1f",
+   "original": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "2bbf4263ed",
+   "original": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "6b6390a441",
+   "original": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5721bbef40",
+   "original": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "ac6c93b74e",
+   "original": "© Fazleh Rabbi Robin 2026. All rights reserved.",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d9c883a905",
+   "original": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "8ab2df4dfd",
+   "original": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+   "section": "Light"
+  }
+ ],
+ "images": [
+  {
+   "id": "PorZt79pwTQ4fZG5oTi6FzCw",
+   "original": "/_fr/framerusercontent.com/images/PorZt79pwTQ4fZG5oTi6FzCw.png",
+   "alt": "",
+   "section": "BG effect"
+  },
+  {
+   "id": "k7o9giD4WKyBnyKMd9kl6Sm60GU",
+   "original": "/_fr/framerusercontent.com/images/k7o9giD4WKyBnyKMd9kl6Sm60GU.jpg",
+   "alt": "",
+   "section": "Rating › Avatar"
+  },
+  {
+   "id": "rQBdDsxpvqs5vMLnHJN1wA79Hb0",
+   "original": "/_fr/framerusercontent.com/images/rQBdDsxpvqs5vMLnHJN1wA79Hb0.png",
+   "alt": "",
+   "section": "Work 1 – Praxix Academy › Background"
+  },
+  {
+   "id": "2Bdw2kPMFEZJYHm3QGua3MQcKHQ",
+   "original": "/_fr/framerusercontent.com/images/2Bdw2kPMFEZJYHm3QGua3MQcKHQ.png",
+   "alt": "",
+   "section": "Work 1 – Praxix Academy › Preview 2"
+  },
+  {
+   "id": "RNSVhxxpXULhmE1YIPCvMU566k",
+   "original": "/_fr/framerusercontent.com/images/RNSVhxxpXULhmE1YIPCvMU566k.jpg",
+   "alt": "",
+   "section": "Work 1 – Praxix Academy › Preview 3"
+  },
+  {
+   "id": "JTedyyevmCh22zMjyuJx5ylOag",
+   "original": "/_fr/framerusercontent.com/images/JTedyyevmCh22zMjyuJx5ylOag.png",
+   "alt": "",
+   "section": "Work 1 – Praxix Academy › Preview 4"
+  },
+  {
+   "id": "eUu8u3zBq43wCvA3R0niBDjOKY",
+   "original": "/_fr/framerusercontent.com/images/eUu8u3zBq43wCvA3R0niBDjOKY.png",
+   "alt": "",
+   "section": "Work 2 – Ezipizy › Background"
+  },
+  {
+   "id": "nlnzFCnleH7262yyeW7qF00Jto0",
+   "original": "/_fr/framerusercontent.com/images/nlnzFCnleH7262yyeW7qF00Jto0.png",
+   "alt": "",
+   "section": "Work 2 – Ezipizy › Preview 2"
+  },
+  {
+   "id": "kzTo3a0ZDI2EmspayHuD8Tt8PcM",
+   "original": "/_fr/framerusercontent.com/images/kzTo3a0ZDI2EmspayHuD8Tt8PcM.png",
+   "alt": "",
+   "section": "Work 2 – Ezipizy › Preview 3"
+  },
+  {
+   "id": "UQL4DwS35iWMsfeuPcAqNykm0",
+   "original": "/_fr/framerusercontent.com/images/UQL4DwS35iWMsfeuPcAqNykm0.png",
+   "alt": "",
+   "section": "Work 3 – Tottho Samoyeki › Background"
+  },
+  {
+   "id": "YUEaafvmwND3zPgG5sAyUi0RJo",
+   "original": "/_fr/framerusercontent.com/images/YUEaafvmwND3zPgG5sAyUi0RJo.png",
+   "alt": "",
+   "section": "Work 3 – Tottho Samoyeki › Preview 2"
+  },
+  {
+   "id": "9J8Kfhv2h9H5WhdrWHR6TsKhXo",
+   "original": "/_fr/framerusercontent.com/images/9J8Kfhv2h9H5WhdrWHR6TsKhXo.png",
+   "alt": "",
+   "section": "Work 3 – Tottho Samoyeki › Preview 3"
+  },
+  {
+   "id": "LmscGfsllNCn9TDkQ7PKKTDmQ",
+   "original": "/_fr/framerusercontent.com/images/LmscGfsllNCn9TDkQ7PKKTDmQ.png",
+   "alt": "",
+   "section": "Work 3 – Tottho Samoyeki › Preview 4"
+  },
+  {
+   "id": "VxvL52XQoNkzSyPOYk1Y9e3xj08",
+   "original": "/_fr/framerusercontent.com/images/VxvL52XQoNkzSyPOYk1Y9e3xj08.png",
+   "alt": "",
+   "section": "Work 4 – Praxix Academy › Background"
+  },
+  {
+   "id": "J9RUo0jzyVvCYZd9fCFM76Gmo",
+   "original": "/_fr/framerusercontent.com/images/J9RUo0jzyVvCYZd9fCFM76Gmo.png",
+   "alt": "",
+   "section": "Work 4 – Praxix Academy › Preview 2"
+  },
+  {
+   "id": "LiKdSgWTrtG45v8VjowsXiT4Jxw",
+   "original": "/_fr/framerusercontent.com/images/LiKdSgWTrtG45v8VjowsXiT4Jxw.png",
+   "alt": "",
+   "section": "Work 4 – Praxix Academy › Preview 3"
+  },
+  {
+   "id": "zP5E2paD0TzeSa07NMqBeecTn2E",
+   "original": "/_fr/framerusercontent.com/images/zP5E2paD0TzeSa07NMqBeecTn2E.png",
+   "alt": "",
+   "section": "Work 4 – Praxix Academy › Preview 4"
+  },
+  {
+   "id": "1p0KXwbxwBvi2uE7D5ffgqrA",
+   "original": "/_fr/framerusercontent.com/images/1p0KXwbxwBvi2uE7D5ffgqrA.jpg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "89OBVWij3v30iAQDpTMwlgtGYbw",
+   "original": "/_fr/framerusercontent.com/images/89OBVWij3v30iAQDpTMwlgtGYbw.jpg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "GjOSqMIoPEsA0fCJKvNHQ3MjoNM",
+   "original": "/_fr/framerusercontent.com/images/GjOSqMIoPEsA0fCJKvNHQ3MjoNM.jpeg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "c9ebmrUk8FgXyqF0p4DVLW47U",
+   "original": "/_fr/framerusercontent.com/images/c9ebmrUk8FgXyqF0p4DVLW47U.jpg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "KQdY26sSM2JDpJsUClXEKJkGFkA",
+   "original": "/_fr/framerusercontent.com/images/KQdY26sSM2JDpJsUClXEKJkGFkA.jpg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "0ttg5pViKxaNFqVcqfFOK5lnn4",
+   "original": "/_fr/framerusercontent.com/images/0ttg5pViKxaNFqVcqfFOK5lnn4.png",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "6kjln20MA9NSvf2SKXc0uJAw",
+   "original": "/_fr/framerusercontent.com/images/6kjln20MA9NSvf2SKXc0uJAw.jpg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "5TJ9znlrPG5mkn4MGouHwCPArRs",
+   "original": "/_fr/framerusercontent.com/images/5TJ9znlrPG5mkn4MGouHwCPArRs.jpeg",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "JczUGMrFSRhukor3YLyefSVXe9g",
+   "original": "/_fr/framerusercontent.com/images/JczUGMrFSRhukor3YLyefSVXe9g.jpeg",
+   "alt": "",
+   "section": "Body › Image"
+  }
+ ],
+ "links": [
+  {
+   "id": "04160e4dda",
+   "original": "./",
+   "label": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "6393cdef1e",
+   "original": "./about",
+   "label": "About me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "ab432d2c0a",
+   "original": "./projects",
+   "label": "My work→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "665af6267b",
+   "original": "./templates",
+   "label": "Template→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "37c8a82f96",
+   "original": "./services",
+   "label": "My services→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "8155460fc2",
+   "original": "./contact",
+   "label": "Contact me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "d1bd2d5034",
+   "original": "./projects/praxix-academy-mobile-app-design",
+   "label": "",
+   "section": "Works list › Work 1 – Praxix Academy"
+  },
+  {
+   "id": "bcf4f87da9",
+   "original": "./projects/ezipizy-digital-product-selling-website-ui-ux-design",
+   "label": "",
+   "section": "Works list › Work 2 – Ezipizy"
+  },
+  {
+   "id": "a1118d0793",
+   "original": "./projects/tottho-samoyeki-mobile-app",
+   "label": "",
+   "section": "Works list › Work 3 – Tottho Samoyeki"
+  },
+  {
+   "id": "8cb187b1c9",
+   "original": "./projects/praxix-academy-logo-branding",
+   "label": "",
+   "section": "Works list › Work 4 – Praxix Academy"
+  },
+  {
+   "id": "e229126c94",
+   "original": "mailto:fazlehrabbirobin@gmail.com",
+   "label": "fazlehrabbirobin@gmail.com",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "f5e402fc7b",
+   "original": "https://www.behance.net/robinrabbi1",
+   "label": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "97e507d9ca",
+   "original": "https://dribbble.com/robinrabbi1",
+   "label": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1999c78146",
+   "original": "https://www.linkedin.com/in/robinrabbi1",
+   "label": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "4fd3f23f9c",
+   "original": "https://www.instagram.com/robinrabbi1",
+   "label": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1a47bce62d",
+   "original": "./#top",
+   "label": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d38cff1bec",
+   "original": "https://www.framer.com",
+   "label": "Create a free website with Framer, the w",
+   "section": ""
+  }
+ ]
+}

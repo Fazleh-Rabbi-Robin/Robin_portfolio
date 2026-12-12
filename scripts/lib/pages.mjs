@@ -1,0 +1,107 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import { parse, NodeType } from 'node-html-parser';
+
+export const sid = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+export const imgKey = (src) => (src.match(/images\/([A-Za-z0-9]+)\.[a-z]+/) || [])[1];
+
+// Framer er letter-by-letter animated text ke ekta text e merge kore (jate admin e ekta field hoy).
+function collapseSplit(root) {
+  const letters = root.querySelectorAll('span[style*="display:inline-block"][style*="opacity:0.001"]');
+  const groups = new Set();
+  for (const l of letters) {
+    if (l.text.length !== 1 && l.text.trim().length !== 1) continue;
+    const word = l.parentNode; const grp = word?.parentNode;
+    if (word?.getAttribute?.('style')?.includes('white-space:nowrap') && grp) groups.add(grp);
+  }
+  for (const g of groups) {
+    if (g.querySelector('br')) continue;
+    const text = g.text.replace(/\s+/g, ' ').trim();
+    if (!text) continue;
+    g.set_content(esc(text));
+    // fade-in on nearest block ancestor
+    let p = g.parentNode; while (p && p.rawTagName === 'span') p = p.parentNode;
+    if (p && p.getAttribute) { const st = p.getAttribute('style') || ''; if (!/opacity/.test(st)) p.setAttribute('style', st + ';opacity:0.001'); }
+  }
+}
+
+export function loadPage(file) {
+  const root = parse(fs.readFileSync(file, 'utf8'), { comment: false, blockTextElements: { script: true, style: true, noscript: true, pre: true } });
+  root.querySelectorAll('script').forEach((n) => n.remove());
+  root.querySelectorAll('link[rel="modulepreload"]').forEach((n) => n.remove());
+  collapseSplit(root);
+  return root;
+}
+
+const sectionOf = (node) => {
+  const names = [];
+  for (let p = node.parentNode; p && names.length < 2; p = p.parentNode) {
+    const n = p.getAttribute?.('data-framer-name');
+    if (n && !/^(Column|Frame|Row|Container|Wrapper|Text|Heading|Content|Inner)/i.test(n)) names.push(n);
+  }
+  return names.reverse().join(' › ');
+};
+
+function eachText(root, fn) {
+  const walk = (n) => {
+    for (const c of n.childNodes) {
+      if (c.nodeType === NodeType.TEXT_NODE) {
+        const tag = n.rawTagName;
+        if (tag === 'style' || tag === 'script' || tag === 'noscript' || tag === 'title') continue;
+        const t = c.text.replace(/\s+/g, ' ').trim();
+        if (t) fn(c, t, n);
+      } else if (c.nodeType === NodeType.ELEMENT_NODE) walk(c);
+    }
+  };
+  walk(root.querySelector('body') || root);
+}
+
+export function extract(file) {
+  const root = loadPage(file);
+  const texts = new Map(), images = new Map(), links = new Map();
+  eachText(root, (node, t, parent) => {
+    if (!texts.has(t)) texts.set(t, { id: sid(t), original: t, section: sectionOf(parent) });
+  });
+  root.querySelectorAll('img').forEach((im) => {
+    const src = im.getAttribute('src') || ''; const k = imgKey(src);
+    if (k && !images.has(k)) images.set(k, { id: k, original: src.split('?')[0], alt: im.getAttribute('alt') || '', section: sectionOf(im) });
+  });
+  root.querySelectorAll('a[href]').forEach((a) => {
+    const h = a.getAttribute('href');
+    if (!h || h.startsWith('#') || h.startsWith('/_fr')) return;
+    if (!links.has(h)) links.set(h, { id: sid('href:' + h), original: h, label: a.text.replace(/\s+/g, ' ').trim().slice(0, 40), section: sectionOf(a) });
+  });
+  const title = root.querySelector('title')?.text || '';
+  const desc = root.querySelector('meta[name="description"]')?.getAttribute('content') || '';
+  return { title, description: desc, texts: [...texts.values()], images: [...images.values()], links: [...links.values()] };
+}
+
+// ov = { texts:{id:value}, images:{key:url}, links:{id:url}, title, description }
+export function render(file, ov = {}, siteJs = '/site.js') {
+  const root = loadPage(file);
+  const T = ov.texts || {}, I = ov.images || {}, L = ov.links || {};
+  eachText(root, (node, t) => {
+    const v = T[sid(t)];
+    if (v != null && v !== t) {
+      const lead = node.rawText.match(/^\s*/)[0], trail = node.rawText.match(/\s*$/)[0];
+      node.rawText = lead + esc(v) + trail;
+    }
+  });
+  root.querySelectorAll('img,source').forEach((im) => {
+    for (const attr of ['src', 'srcset']) {
+      const val = im.getAttribute(attr); if (!val) continue;
+      const k = imgKey(val); const nu = k && I[k];
+      if (nu) im.setAttribute(attr, attr === 'src' ? nu : nu);
+    }
+  });
+  root.querySelectorAll('a[href]').forEach((a) => {
+    const h = a.getAttribute('href'); const rep = L[sid('href:' + h)];
+    if (rep && rep !== h) a.setAttribute('href', rep);
+  });
+  const tt = root.querySelector('title'); if (tt && ov.title) tt.set_content(esc(ov.title));
+  if (ov.description) root.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => m.setAttribute('content', ov.description));
+  const body = root.querySelector('body');
+  body.insertAdjacentHTML('beforeend', `<noscript><style>[style*="opacity:0"]{opacity:1!important;transform:none!important;filter:none!important}</style></noscript><script src="${siteJs}" defer></script>`);
+  return '<!DOCTYPE html>' + root.toString();
+}

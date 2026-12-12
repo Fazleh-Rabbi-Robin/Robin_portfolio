@@ -1,0 +1,556 @@
+{
+ "title": "Services | Fazleh Rabbi Robin",
+ "description": "Product design, brand identity and Framer website design for startups and agencies.",
+ "texts": [
+  {
+   "id": "35ecf94c68",
+   "original": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "70f8bb9a8a",
+   "original": "Home",
+   "section": "Links › Home"
+  },
+  {
+   "id": "213edd2539",
+   "original": "→",
+   "section": "Links › Home"
+  },
+  {
+   "id": "e3ba4ef34d",
+   "original": "About me",
+   "section": "Links › About me"
+  },
+  {
+   "id": "57a125343d",
+   "original": "My work",
+   "section": "Links › My work"
+  },
+  {
+   "id": "3ec1ae061c",
+   "original": "Template",
+   "section": "Links › Template"
+  },
+  {
+   "id": "82338454fc",
+   "original": "My services",
+   "section": "Links › My services"
+  },
+  {
+   "id": "c5bfdb102c",
+   "original": "Contact me",
+   "section": "Links › Contact me"
+  },
+  {
+   "id": "889ea8d0e3",
+   "original": "CONTACT ME",
+   "section": "Navigation › Contact CTA"
+  },
+  {
+   "id": "a979ef10cc",
+   "original": "+",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "136f9f59c9",
+   "original": "(What I do)",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "6e92a15d5d",
+   "original": "My",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "2b3f1a4aa0",
+   "original": "/Services",
+   "section": "Services section › Header"
+  },
+  {
+   "id": "70e7938862",
+   "original": "UI/UX & Product Design",
+   "section": "Services section › Service 1"
+  },
+  {
+   "id": "fedd119baf",
+   "original": "App, web and SaaS interfaces designed around real user journeys and clear, conversion-focused flows.",
+   "section": "Services section › Service 1"
+  },
+  {
+   "id": "7767844a51",
+   "original": "(001)",
+   "section": "Services section › Service 1"
+  },
+  {
+   "id": "71678cccaf",
+   "original": "Brand Identity & Logo",
+   "section": "Services section › Service 2"
+  },
+  {
+   "id": "225386179f",
+   "original": "Logos, color systems and visual language that make a young brand look established from day one.",
+   "section": "Services section › Service 2"
+  },
+  {
+   "id": "60fc6351f3",
+   "original": "(002)",
+   "section": "Services section › Service 2"
+  },
+  {
+   "id": "add56b79d5",
+   "original": "Front-end UI Development",
+   "section": "Services section › Service 3"
+  },
+  {
+   "id": "17f37e692c",
+   "original": "Pixel-accurate Framer builds with motion and responsive layouts, ready to publish.",
+   "section": "Services section › Service 3"
+  },
+  {
+   "id": "5533b31a36",
+   "original": "(003)",
+   "section": "Services section › Service 3"
+  },
+  {
+   "id": "bf69d3e8df",
+   "original": "Templates & Websites",
+   "section": "Services section › Service 4"
+  },
+  {
+   "id": "c7040452d9",
+   "original": "Premium Framer templates and custom websites for agencies, startups and personal brands.",
+   "section": "Services section › Service 4"
+  },
+  {
+   "id": "d5af759297",
+   "original": "(004)",
+   "section": "Services section › Service 4"
+  },
+  {
+   "id": "841226f0c7",
+   "original": "(What I offer)",
+   "section": "Pricing section › Header"
+  },
+  {
+   "id": "bcaf5c10eb",
+   "original": "/Pricing",
+   "section": "Pricing section › Header"
+  },
+  {
+   "id": "ceac5f875c",
+   "original": "Choose the plan that fits your brand’s stage — whether you’re just starting out or scaling up.",
+   "section": "Pricing section › Header"
+  },
+  {
+   "id": "73b26d9153",
+   "original": "Basic Package",
+   "section": "Top › Info"
+  },
+  {
+   "id": "e435b06d67",
+   "original": "For startups and small businesses building their digital presence",
+   "section": "Top › Info"
+  },
+  {
+   "id": "fac2189658",
+   "original": "Delivery time",
+   "section": "Top › Delivery"
+  },
+  {
+   "id": "6dd044250a",
+   "original": "3-4 weeks",
+   "section": "Top › Delivery"
+  },
+  {
+   "id": "0ed4590c2a",
+   "original": "From $450",
+   "section": "Basic Package › Price"
+  },
+  {
+   "id": "12c8071d28",
+   "original": "/project",
+   "section": "Basic Package › Price"
+  },
+  {
+   "id": "698a879938",
+   "original": "✓",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "1717264c2f",
+   "original": "Brand identity essentials (logo, color palette)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "12f1a0741d",
+   "original": "3–5 page custom website design (responsive)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "279ed4a80a",
+   "original": "Basic SEO setup for visibility",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "aab6c5610f",
+   "original": "Social media kit (profile & banner design)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "a1123c5469",
+   "original": "1 round of revisions",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "ebc677a197",
+   "original": "Get basic package",
+   "section": "Basic Package › Button"
+  },
+  {
+   "id": "a4d7ddeb79",
+   "original": "Premium Package",
+   "section": "Top › Info"
+  },
+  {
+   "id": "6e3edb54f0",
+   "original": "For growing companies seeking a full-scale digital product and brand.",
+   "section": "Top › Info"
+  },
+  {
+   "id": "9e1bcf5ae6",
+   "original": "5-7 weeks",
+   "section": "Top › Delivery"
+  },
+  {
+   "id": "294c9bca22",
+   "original": "$1,200",
+   "section": "Premium Package › Price"
+  },
+  {
+   "id": "1e5d85a180",
+   "original": "Complete brand identity package (logo system, guidelines)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "f61974c463",
+   "original": "8–12 page website (custom design + CMS integration)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "be89cda8ae",
+   "original": "Advanced SEO optimization & analytics setup",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "972643ede3",
+   "original": "Content creation support (copywriting or blog setup)",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "b7081f6a2b",
+   "original": "3 rounds of revisions",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "1207781442",
+   "original": "Priority support for 30 days post-launch",
+   "section": "Features › Feature"
+  },
+  {
+   "id": "4974ee63b1",
+   "original": "Get premium package",
+   "section": "Premium Package › Button"
+  },
+  {
+   "id": "34e067dd05",
+   "original": "(How I work)",
+   "section": "Header › Left"
+  },
+  {
+   "id": "12f4c13a6a",
+   "original": "Process",
+   "section": "Header › Left"
+  },
+  {
+   "id": "8297945550",
+   "original": "/Matters",
+   "section": "Header › Left"
+  },
+  {
+   "id": "92cf51a6a3",
+   "original": "“Great design starts with listening. Every project I take on is built for long-term success.”",
+   "section": "Header"
+  },
+  {
+   "id": "9764fe3752",
+   "original": "Discover & Define",
+   "section": "Discover & Define › Label"
+  },
+  {
+   "id": "4d8c48c6aa",
+   "original": "Clarity before creativity.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "bb76d3f003",
+   "original": "I dig into your goals, audience and market, then define a clear direction that guides everything I design.",
+   "section": "Discover & Define › Body"
+  },
+  {
+   "id": "6e958a40db",
+   "original": "Design & Develop",
+   "section": "Design & Develop › Label"
+  },
+  {
+   "id": "052cf38af5",
+   "original": "Turning vision into reality.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "57164167b2",
+   "original": "From wireframes to polished UI and live Framer builds, I craft interfaces that look sharp and work smoothly.",
+   "section": "Design & Develop › Body"
+  },
+  {
+   "id": "e599c14bb5",
+   "original": "Deliver & Grow",
+   "section": "Deliver & Grow › Label"
+  },
+  {
+   "id": "e06188ad75",
+   "original": "Launch is just the beginning.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "30c4747fb8",
+   "original": "I hand over clean files and a launch-ready product, then keep improving based on real results.",
+   "section": "Deliver & Grow › Body"
+  },
+  {
+   "id": "de9a4aac73",
+   "original": "Have",
+   "section": ""
+  },
+  {
+   "id": "6ee941a8da",
+   "original": "/an",
+   "section": ""
+  },
+  {
+   "id": "fcd0b39a90",
+   "original": "Idea?",
+   "section": ""
+  },
+  {
+   "id": "ecb61d5fba",
+   "original": "Whether you need a new website, a bold brand identity or a polished product UI, I’m here to turn your vision into reality.",
+   "section": ""
+  },
+  {
+   "id": "c49bb4c242",
+   "original": "Get in touch",
+   "section": "Button Get in touch"
+  },
+  {
+   "id": "eea1ccb377",
+   "original": "(Contact)",
+   "section": "Contact block › Contact info"
+  },
+  {
+   "id": "84add5b295",
+   "original": "Email",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "45c92e1c5f",
+   "original": "fazlehrabbirobin@gmail.com",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "d219c68101",
+   "original": "Location",
+   "section": "Contact info › Location"
+  },
+  {
+   "id": "d50e128c15",
+   "original": "Dhaka, Bangladesh",
+   "section": "Contact info › Location"
+  },
+  {
+   "id": "57162c35de",
+   "original": "Name*",
+   "section": "Name row › Name"
+  },
+  {
+   "id": "5cf9f4f256",
+   "original": "Email Address*",
+   "section": "Name row › Email Address"
+  },
+  {
+   "id": "5d864c10b6",
+   "original": "Message*",
+   "section": "Contact form › Message"
+  },
+  {
+   "id": "59fc35aee5",
+   "original": "Let’s build something clean.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "b9a8229a0c",
+   "original": "Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "2ef1d4e0fc",
+   "original": "Start a new project →",
+   "section": "Footer form › Variant"
+  },
+  {
+   "id": "5d53ff1781",
+   "original": "PAGES",
+   "section": "Footer › Pages"
+  },
+  {
+   "id": "6e288959d3",
+   "original": "CONNECT",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5659a8dc1f",
+   "original": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "2bbf4263ed",
+   "original": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "6b6390a441",
+   "original": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5721bbef40",
+   "original": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "ac6c93b74e",
+   "original": "© Fazleh Rabbi Robin 2026. All rights reserved.",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d9c883a905",
+   "original": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "8ab2df4dfd",
+   "original": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+   "section": "Light"
+  }
+ ],
+ "images": [
+  {
+   "id": "rQBdDsxpvqs5vMLnHJN1wA79Hb0",
+   "original": "/_fr/framerusercontent.com/images/rQBdDsxpvqs5vMLnHJN1wA79Hb0.png",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "eUu8u3zBq43wCvA3R0niBDjOKY",
+   "original": "/_fr/framerusercontent.com/images/eUu8u3zBq43wCvA3R0niBDjOKY.png",
+   "alt": "",
+   "section": "Body › Image"
+  },
+  {
+   "id": "UQL4DwS35iWMsfeuPcAqNykm0",
+   "original": "/_fr/framerusercontent.com/images/UQL4DwS35iWMsfeuPcAqNykm0.png",
+   "alt": "",
+   "section": "Body › Image"
+  }
+ ],
+ "links": [
+  {
+   "id": "04160e4dda",
+   "original": "./",
+   "label": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "6393cdef1e",
+   "original": "./about",
+   "label": "About me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "ab432d2c0a",
+   "original": "./projects",
+   "label": "My work→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "665af6267b",
+   "original": "./templates",
+   "label": "Template→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "37c8a82f96",
+   "original": "./services",
+   "label": "My services→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "8155460fc2",
+   "original": "./contact",
+   "label": "Contact me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "e229126c94",
+   "original": "mailto:fazlehrabbirobin@gmail.com",
+   "label": "fazlehrabbirobin@gmail.com",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "f5e402fc7b",
+   "original": "https://www.behance.net/robinrabbi1",
+   "label": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "97e507d9ca",
+   "original": "https://dribbble.com/robinrabbi1",
+   "label": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1999c78146",
+   "original": "https://www.linkedin.com/in/robinrabbi1",
+   "label": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "4fd3f23f9c",
+   "original": "https://www.instagram.com/robinrabbi1",
+   "label": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "f9bd9a916b",
+   "original": "./services#top",
+   "label": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d38cff1bec",
+   "original": "https://www.framer.com",
+   "label": "Create a free website with Framer, the w",
+   "section": ""
+  }
+ ]
+}

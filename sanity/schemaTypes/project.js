@@ -1,9 +1,10 @@
-// Sanity schema: Studio te "Project" form eibhabe dekhabe.
-export default {
+export const project = {
   name: 'project', title: 'Project', type: 'document',
+  orderings: [{ title: 'Order', name: 'o', by: [{ field: 'order', direction: 'asc' }] }],
   fields: [
-    { name: 'title', type: 'string', validation: r => r.required() },
-    { name: 'slug', type: 'slug', options: { source: 'title' }, validation: r => r.required() },
+    { name: 'title', type: 'string', validation: (r) => r.required() },
+    { name: 'slug', type: 'slug', options: { source: 'title' }, validation: (r) => r.required() },
+    { name: 'order', title: 'Order (choto number = age dekhabe)', type: 'number' },
     { name: 'cover', title: 'Cover image', type: 'image', options: { hotspot: true } },
     { name: 'hook', title: 'Short teaser (card)', type: 'text', rows: 2 },
     { name: 'service', type: 'string' },
@@ -22,6 +23,6 @@ export default {
       { name: 'image', type: 'image' } ] }] },
     { name: 'styleNote', title: 'Style guide note', type: 'text' },
     { name: 'gallery', type: 'array', of: [{ type: 'image' }] },
-    { name: 'order', title: 'Order (small = first)', type: 'number' },
   ],
+  preview: { select: { title: 'title', subtitle: 'service', media: 'cover' } },
 };

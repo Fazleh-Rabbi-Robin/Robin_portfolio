@@ -1,0 +1,352 @@
+{
+ "title": "About | Fazleh Rabbi Robin",
+ "description": "Product and brand identity designer working on edtech and startup products, based in Dhaka.",
+ "texts": [
+  {
+   "id": "35ecf94c68",
+   "original": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "70f8bb9a8a",
+   "original": "Home",
+   "section": "Links › Home"
+  },
+  {
+   "id": "213edd2539",
+   "original": "→",
+   "section": "Links › Home"
+  },
+  {
+   "id": "e3ba4ef34d",
+   "original": "About me",
+   "section": "Links › About me"
+  },
+  {
+   "id": "57a125343d",
+   "original": "My work",
+   "section": "Links › My work"
+  },
+  {
+   "id": "3ec1ae061c",
+   "original": "Template",
+   "section": "Links › Template"
+  },
+  {
+   "id": "82338454fc",
+   "original": "My services",
+   "section": "Links › My services"
+  },
+  {
+   "id": "c5bfdb102c",
+   "original": "Contact me",
+   "section": "Links › Contact me"
+  },
+  {
+   "id": "889ea8d0e3",
+   "original": "CONTACT ME",
+   "section": "Navigation › Contact CTA"
+  },
+  {
+   "id": "85c74adc20",
+   "original": "Open for new projects · Dhaka",
+   "section": ""
+  },
+  {
+   "id": "6b21fb791a",
+   "original": "About",
+   "section": ""
+  },
+  {
+   "id": "838ff2efcf",
+   "original": "/Me",
+   "section": ""
+  },
+  {
+   "id": "8fdd9a4ade",
+   "original": "I’m Fazleh Rabbi Robin, a product and brand identity designer from Bangladesh. I design and build startup-grade interfaces, brands and Framer templates.",
+   "section": ""
+  },
+  {
+   "id": "da45babf96",
+   "original": "Product & Brand Identity Designer",
+   "section": ""
+  },
+  {
+   "id": "7767844a51",
+   "original": "(001)",
+   "section": ""
+  },
+  {
+   "id": "a3691b7a07",
+   "original": "Product Designer, Praxix Academy",
+   "section": ""
+  },
+  {
+   "id": "60fc6351f3",
+   "original": "(002)",
+   "section": ""
+  },
+  {
+   "id": "770fc33cab",
+   "original": "Framer Template Creator",
+   "section": ""
+  },
+  {
+   "id": "5533b31a36",
+   "original": "(003)",
+   "section": ""
+  },
+  {
+   "id": "b89a22c1be",
+   "original": "Freelance UI Designer",
+   "section": ""
+  },
+  {
+   "id": "d5af759297",
+   "original": "(004)",
+   "section": ""
+  },
+  {
+   "id": "a979ef10cc",
+   "original": "+",
+   "section": "Label"
+  },
+  {
+   "id": "dbb09c7831",
+   "original": "(My story)",
+   "section": "Label"
+  },
+  {
+   "id": "e589315621",
+   "original": "I’m Robin, a product and brand identity designer from Dhaka. I design clean, conversion-focused apps, websites and brands for startups, edtech teams and agencies.",
+   "section": "Body"
+  },
+  {
+   "id": "061922580d",
+   "original": "(Experience)",
+   "section": "Label"
+  },
+  {
+   "id": "56565d4e88",
+   "original": "3+ years as a freelance product and brand designer, 30+ clients across startups, edtech and agencies. Product designer at Praxix Academy, plus Framer templates on the marketplace.",
+   "section": "Body"
+  },
+  {
+   "id": "8ec1aaeb88",
+   "original": "(Tools and skills)",
+   "section": "Label"
+  },
+  {
+   "id": "84642775ad",
+   "original": "Figma · Framer · Photoshop · Illustrator · UI/UX · Brand identity · Design systems · Front-end UI",
+   "section": "Body"
+  },
+  {
+   "id": "de9a4aac73",
+   "original": "Have",
+   "section": ""
+  },
+  {
+   "id": "6ee941a8da",
+   "original": "/an",
+   "section": ""
+  },
+  {
+   "id": "fcd0b39a90",
+   "original": "Idea?",
+   "section": ""
+  },
+  {
+   "id": "ecb61d5fba",
+   "original": "Whether you need a new website, a bold brand identity or a polished product UI, I’m here to turn your vision into reality.",
+   "section": ""
+  },
+  {
+   "id": "c49bb4c242",
+   "original": "Get in touch",
+   "section": "Button Get in touch"
+  },
+  {
+   "id": "eea1ccb377",
+   "original": "(Contact)",
+   "section": "Contact block › Contact info"
+  },
+  {
+   "id": "84add5b295",
+   "original": "Email",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "45c92e1c5f",
+   "original": "fazlehrabbirobin@gmail.com",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "d219c68101",
+   "original": "Location",
+   "section": "Contact info › Location"
+  },
+  {
+   "id": "d50e128c15",
+   "original": "Dhaka, Bangladesh",
+   "section": "Contact info › Location"
+  },
+  {
+   "id": "57162c35de",
+   "original": "Name*",
+   "section": "Name row › Name"
+  },
+  {
+   "id": "5cf9f4f256",
+   "original": "Email Address*",
+   "section": "Name row › Email Address"
+  },
+  {
+   "id": "5d864c10b6",
+   "original": "Message*",
+   "section": "Contact form › Message"
+  },
+  {
+   "id": "59fc35aee5",
+   "original": "Let’s build something clean.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "b9a8229a0c",
+   "original": "Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "2ef1d4e0fc",
+   "original": "Start a new project →",
+   "section": "Footer form › Variant"
+  },
+  {
+   "id": "5d53ff1781",
+   "original": "PAGES",
+   "section": "Footer › Pages"
+  },
+  {
+   "id": "6e288959d3",
+   "original": "CONNECT",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5659a8dc1f",
+   "original": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "2bbf4263ed",
+   "original": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "6b6390a441",
+   "original": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5721bbef40",
+   "original": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "ac6c93b74e",
+   "original": "© Fazleh Rabbi Robin 2026. All rights reserved.",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d9c883a905",
+   "original": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "8ab2df4dfd",
+   "original": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+   "section": "Light"
+  }
+ ],
+ "images": [],
+ "links": [
+  {
+   "id": "04160e4dda",
+   "original": "./",
+   "label": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "6393cdef1e",
+   "original": "./about",
+   "label": "About me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "ab432d2c0a",
+   "original": "./projects",
+   "label": "My work→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "665af6267b",
+   "original": "./templates",
+   "label": "Template→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "37c8a82f96",
+   "original": "./services",
+   "label": "My services→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "8155460fc2",
+   "original": "./contact",
+   "label": "Contact me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "e229126c94",
+   "original": "mailto:fazlehrabbirobin@gmail.com",
+   "label": "fazlehrabbirobin@gmail.com",
+   "section": "Contact info › Email"
+  },
+  {
+   "id": "f5e402fc7b",
+   "original": "https://www.behance.net/robinrabbi1",
+   "label": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "97e507d9ca",
+   "original": "https://dribbble.com/robinrabbi1",
+   "label": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1999c78146",
+   "original": "https://www.linkedin.com/in/robinrabbi1",
+   "label": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "4fd3f23f9c",
+   "original": "https://www.instagram.com/robinrabbi1",
+   "label": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1bd09cc147",
+   "original": "./about#top",
+   "label": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d38cff1bec",
+   "original": "https://www.framer.com",
+   "label": "Create a free website with Framer, the w",
+   "section": ""
+  }
+ ]
+}

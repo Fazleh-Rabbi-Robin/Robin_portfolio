@@ -1,0 +1,13 @@
+name: Seed Sanity admin
+on: workflow_dispatch
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-save --no-audit --no-fund @sanity/client
+      - run: node scripts/seed-sanity.mjs
+        env:
+          SANITY_TOKEN: ${{ secrets.SANITY_TOKEN }}

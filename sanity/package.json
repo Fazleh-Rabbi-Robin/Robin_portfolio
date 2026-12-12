@@ -1,0 +1,12 @@
+{
+  "name": "robin-studio",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "sanity build ../dist/admin -y" },
+  "dependencies": {
+    "sanity": "^3.70.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "styled-components": "^6.1.15"
+  }
+}

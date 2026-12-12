@@ -1,0 +1,283 @@
+{
+ "title": "Framer Templates | Fazleh Rabbi Robin",
+ "description": "Framer website templates designed by Fazleh Rabbi Robin.",
+ "texts": [
+  {
+   "id": "35ecf94c68",
+   "original": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "70f8bb9a8a",
+   "original": "Home",
+   "section": "Links › Home"
+  },
+  {
+   "id": "213edd2539",
+   "original": "→",
+   "section": "Links › Home"
+  },
+  {
+   "id": "e3ba4ef34d",
+   "original": "About me",
+   "section": "Links › About me"
+  },
+  {
+   "id": "57a125343d",
+   "original": "My work",
+   "section": "Links › My work"
+  },
+  {
+   "id": "3ec1ae061c",
+   "original": "Template",
+   "section": "Links › Template"
+  },
+  {
+   "id": "82338454fc",
+   "original": "My services",
+   "section": "Links › My services"
+  },
+  {
+   "id": "c5bfdb102c",
+   "original": "Contact me",
+   "section": "Links › Contact me"
+  },
+  {
+   "id": "889ea8d0e3",
+   "original": "CONTACT ME",
+   "section": "Navigation › Contact CTA"
+  },
+  {
+   "id": "acb2c480f3",
+   "original": "Framer",
+   "section": "Projects section › Header"
+  },
+  {
+   "id": "dea1b945cf",
+   "original": "/Templates",
+   "section": "Projects section › Header"
+  },
+  {
+   "id": "b92dfcf01d",
+   "original": "Premium Templates",
+   "section": "Projects section"
+  },
+  {
+   "id": "8de71e61c9",
+   "original": "Praxix Academy",
+   "section": "Projects section"
+  },
+  {
+   "id": "6a72085653",
+   "original": "All",
+   "section": "Filter Drag Viewport › All Filter"
+  },
+  {
+   "id": "13be65af4d",
+   "original": "Figma",
+   "section": "Filter Drag Viewport › Website Design Filter"
+  },
+  {
+   "id": "cf8eb04605",
+   "original": "Webflow",
+   "section": "Filter Drag Viewport › Social Media Filter"
+  },
+  {
+   "id": "20f376ee0f",
+   "original": "Fluxen",
+   "section": "Projects section"
+  },
+  {
+   "id": "2874ab04b1",
+   "original": "View template",
+   "section": "Projects section"
+  },
+  {
+   "id": "fe56799b6a",
+   "original": "Creative agency website template for Framer, live on the Framer Marketplace.",
+   "section": "Projects section"
+  },
+  {
+   "id": "7c0dd8b663",
+   "original": "Novara",
+   "section": "Projects section"
+  },
+  {
+   "id": "1b7c044c70",
+   "original": "CMS-powered Framer template with blog and case-study collections.",
+   "section": "Projects section"
+  },
+  {
+   "id": "229eb1c26a",
+   "original": "Blue Agency Template",
+   "section": "Projects section"
+  },
+  {
+   "id": "ca58a6e358",
+   "original": "Clean blue-themed agency website template for Framer.",
+   "section": "Projects section"
+  },
+  {
+   "id": "ddba6ab1eb",
+   "original": "Figma UI Kit (placeholder)",
+   "section": "Projects section"
+  },
+  {
+   "id": "c7f10c3abe",
+   "original": "Placeholder: replace with your real Figma template.",
+   "section": "Projects section"
+  },
+  {
+   "id": "ff51fcaa77",
+   "original": "Webflow Template (placeholder)",
+   "section": "Projects section"
+  },
+  {
+   "id": "627eb660cb",
+   "original": "Placeholder: replace with your real Webflow template.",
+   "section": "Projects section"
+  },
+  {
+   "id": "59fc35aee5",
+   "original": "Let’s build something clean.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "b9a8229a0c",
+   "original": "Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.",
+   "section": "Footer › Intro"
+  },
+  {
+   "id": "2ef1d4e0fc",
+   "original": "Start a new project →",
+   "section": "Footer form › Variant"
+  },
+  {
+   "id": "5d53ff1781",
+   "original": "PAGES",
+   "section": "Footer › Pages"
+  },
+  {
+   "id": "6e288959d3",
+   "original": "CONNECT",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5659a8dc1f",
+   "original": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "2bbf4263ed",
+   "original": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "6b6390a441",
+   "original": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "5721bbef40",
+   "original": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "ac6c93b74e",
+   "original": "© Fazleh Rabbi Robin 2026. All rights reserved.",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d9c883a905",
+   "original": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "8ab2df4dfd",
+   "original": "Create a free website with Framer, the website builder loved by startups, designers and agencies.",
+   "section": "Light"
+  }
+ ],
+ "images": [
+  {
+   "id": "PorZt79pwTQ4fZG5oTi6FzCw",
+   "original": "/_fr/framerusercontent.com/images/PorZt79pwTQ4fZG5oTi6FzCw.png",
+   "alt": "",
+   "section": "Projects section"
+  }
+ ],
+ "links": [
+  {
+   "id": "04160e4dda",
+   "original": "./",
+   "label": "ROBIN®",
+   "section": "Closed › Bar"
+  },
+  {
+   "id": "6393cdef1e",
+   "original": "./about",
+   "label": "About me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "ab432d2c0a",
+   "original": "./projects",
+   "label": "My work→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "665af6267b",
+   "original": "./templates",
+   "label": "Template→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "37c8a82f96",
+   "original": "./services",
+   "label": "My services→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "8155460fc2",
+   "original": "./contact",
+   "label": "Contact me→",
+   "section": "Closed › Links"
+  },
+  {
+   "id": "f5e402fc7b",
+   "original": "https://www.behance.net/robinrabbi1",
+   "label": "Behance",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "97e507d9ca",
+   "original": "https://dribbble.com/robinrabbi1",
+   "label": "Dribbble",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "1999c78146",
+   "original": "https://www.linkedin.com/in/robinrabbi1",
+   "label": "LinkedIn",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "4fd3f23f9c",
+   "original": "https://www.instagram.com/robinrabbi1",
+   "label": "Instagram",
+   "section": "Footer › Connect"
+  },
+  {
+   "id": "dd74f89180",
+   "original": "./templates#top",
+   "label": "Back to top",
+   "section": "Footer › Copyright"
+  },
+  {
+   "id": "d38cff1bec",
+   "original": "https://www.framer.com",
+   "label": "Create a free website with Framer, the w",
+   "section": ""
+  }
+ ]
+}
