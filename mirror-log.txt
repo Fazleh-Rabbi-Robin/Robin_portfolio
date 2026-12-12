@@ -3,4 +3,4 @@ page /about
 page /templates
 page /services
 page /contact
-pages: /, /about, /templates, /services, /contact | assets: 67
+pages: /, /about, /templates, /services, /contact | assets: 94
