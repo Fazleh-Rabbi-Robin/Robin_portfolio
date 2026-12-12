@@ -1,2 +1,5 @@
-import { defineCliConfig } from 'sanity/cli';
-export default defineCliConfig({ api: { projectId: 'hd9cc0x4', dataset: 'production' } });
+module.exports = {
+  api: { projectId: 'hd9cc0x4', dataset: 'production' },
+  project: { basePath: '/admin' },
+  vite: (config) => ({ ...config, base: '/admin/' }),
+};

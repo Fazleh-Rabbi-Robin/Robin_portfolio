@@ -1,7 +1,6 @@
 {
   "name": "robin-studio",
   "private": true,
-  "type": "module",
   "scripts": { "build": "sanity build ../dist/admin -y" },
   "dependencies": {
     "sanity": "^3.70.0",
