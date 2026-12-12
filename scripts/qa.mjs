@@ -15,8 +15,8 @@ const OUT = 'qa'; fs.rmSync(OUT, { recursive: true, force: true }); fs.mkdirSync
 const mime = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.mjs': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2' };
 const srv = http.createServer((q, r) => {
   let p = decodeURIComponent(q.url.split('?')[0]); let f = path.join(ROOT, p);
-  if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
-  if (!fs.existsSync(f) && fs.existsSync(f + '.html')) f += '.html';
+  if (fs.existsSync(f + '.html')) f += '.html';
+  else if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html');
   if (!fs.existsSync(f)) { r.statusCode = 404; return r.end('nf'); }
   r.setHeader('content-type', mime[path.extname(f)] || 'application/octet-stream'); r.end(fs.readFileSync(f));
 }).listen(8123);
