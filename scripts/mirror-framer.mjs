@@ -6,7 +6,7 @@ import path from 'node:path';
 
 const BASE = (process.env.FRAMER_URL || 'https://snow-ice-531919.framer.app').replace(/\/$/, '');
 const OUT = 'mirror';
-const SKIP = [/^\/projects(\/|$)/, /^\/work(\/|$)/];       // dynamic: Astro/Sanity banabe
+const SKIP = [];
 const KEEP_HOSTS = ['framerusercontent.com', 'fonts.gstatic.com', 'fonts.googleapis.com'];
 const bare = new Set();
 const assets = new Map(); // url -> {local, type}

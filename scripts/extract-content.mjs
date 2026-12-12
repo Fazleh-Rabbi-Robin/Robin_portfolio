@@ -5,6 +5,6 @@ const pages = fs.readFileSync('mirror/_pages.txt', 'utf8').split('\n').filter(Bo
 for (const p of pages) {
   const name = p === '/' ? 'index' : p.slice(1);
   const c = extract(`mirror/${name}.html`);
-  fs.writeFileSync(`data/content/${name}.json`, JSON.stringify(c, null, 1));
+  fs.writeFileSync(`data/content/${name.replace(/\//g, '--')}.json`, JSON.stringify(c, null, 1));
   console.log(name, 'texts', c.texts.length, 'images', c.images.length, 'links', c.links.length);
 }

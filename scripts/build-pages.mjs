@@ -11,7 +11,8 @@ cp('mirror/_fr', 'dist/_fr');
 fs.copyFileSync('scripts/site.js', 'dist/site.js');
 for (const p of pages) {
   const name = p === '/' ? 'index' : p.slice(1);
-  const key = name;
+  const key = name.replace(/\//g, '--');
+  fs.mkdirSync(path.dirname(`dist/${name}.html`), { recursive: true });
   fs.writeFileSync(`dist/${name}.html`, render(`mirror/${name}.html`, ov.pages[key] || {}));
 }
 console.log('pages built:', pages.join(' '));

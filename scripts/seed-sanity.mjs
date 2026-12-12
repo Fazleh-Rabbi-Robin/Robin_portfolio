@@ -9,13 +9,13 @@ const pages = fs.readFileSync('mirror/_pages.txt', 'utf8').split('\n').filter(Bo
 const ext = (p) => (p.match(/\.[a-z]+$/) || ['.png'])[0];
 
 for (const p of pages) {
-  const name = p === '/' ? 'index' : p.slice(1);
+  const name = (p === '/' ? 'index' : p.slice(1)).replace(/\//g, '--');
   const c = JSON.parse(fs.readFileSync(`data/content/${name}.json`, 'utf8'));
   const id = `page-${name}`;
   const texts = c.texts.map((t) => ({ _key: t.id, _type: 'textItem', section: t.section, original: t.original, value: t.original }));
   const images = c.images.map((i) => ({ _key: i.id, _type: 'imageItem', section: i.section || i.alt, originalUrl: `https://framerusercontent.com/images/${i.id}${ext(i.original)}` }));
   const links = c.links.map((l) => ({ _key: l.id, _type: 'linkItem', label: l.label, original: l.original, url: l.original }));
-  await client.createIfNotExists({ _id: id, _type: 'pageContent', name, label: LABELS[name] || name, title: c.title, description: c.description, texts, images, links });
+  await client.createIfNotExists({ _id: id, _type: 'pageContent', name, label: LABELS[name] || name.replace('projects--', 'Project: '), title: c.title, description: c.description, texts, images, links });
   // notun item thakle (page abar mirror korle) shudhu segulo add kore
   const cur = await client.getDocument(id);
   const add = (field, items) => {
