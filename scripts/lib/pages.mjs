@@ -81,8 +81,39 @@ export function extract(file) {
 }
 
 // ov = { texts:{id:value}, images:{key:url}, links:{id:url}, title, description }
+const SW_SLUGS = ['praxix-academy-mobile-app-design', 'ezipizy-digital-product-selling-website-ui-ux-design', 'tottho-samoyeki-mobile-app'];
+function selectedWorksHtml() {
+  if (!fs.existsSync('data/projects.json')) return '';
+  const raw = JSON.parse(fs.readFileSync('data/projects.json', 'utf8')); const list = Array.isArray(raw) ? raw : raw.projects;
+  const by = Object.fromEntries(list.map((x) => [x.slug, x]));
+  const cards = SW_SLUGS.map((sl, i) => by[sl]).filter(Boolean).map((x, i) => `<a class="sw-card" href="/projects/${x.slug}" style="opacity:0;transform:translateY(40px)"><span class="sw-num">(00${i + 1})</span><span class="sw-img"><img src="/_fr/framerusercontent.com/images/${x.img.cover}" alt="${esc(x.title)}" loading="lazy" decoding="async"></span><span class="sw-title">${esc(x.title)}</span><span class="sw-tag">${esc((x.service || '').split(',')[0])}</span></a>`).join('');
+  return `<style>
+.sw{width:100%;max-width:1296px;margin:0 auto;box-sizing:border-box;border-left:1px solid rgba(24,20,34,.13);border-right:1px solid rgba(24,20,34,.13);padding:96px 24px 72px;font-family:"Inter Display","Inter",sans-serif;color:rgb(24,20,34)}
+.sw-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:48px}
+.sw-label{display:block;font-size:14px;color:rgb(109,40,217);margin-bottom:12px}
+.sw h2{margin:0;font-weight:700;font-size:clamp(48px,8vw,104px);line-height:1;letter-spacing:-.06em}
+.sw h2 em{font-style:normal;color:rgb(109,40,217)}
+.sw-all{font-size:15px;color:rgb(24,20,34);text-decoration:none;border-bottom:1px solid rgb(24,20,34);padding-bottom:2px}
+.sw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sw-card{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit}
+.sw-num{font-size:14px;color:rgb(109,40,217)}
+.sw-img{display:block;aspect-ratio:4/3;overflow:hidden;background:rgb(24,20,34)}
+.sw-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.sw-card:hover .sw-img img{transform:scale(1.04)}
+.sw-title{font-size:22px;line-height:1.25;letter-spacing:-.02em}
+.sw-tag{font-size:14px;color:rgb(24,20,34);opacity:.6}
+@media(max-width:809px){.sw{padding:64px 20px 48px}.sw-grid{grid-template-columns:1fr}}
+@media(min-width:810px) and (max-width:1199px){.sw-grid{grid-template-columns:repeat(2,1fr)}.sw-grid .sw-card:nth-child(3){grid-column:span 2}}
+</style><section class="sw" data-sw="1"><div class="sw-top"><div><span class="sw-label">+ (Featured projects)</span><h2>Selected <em>/Works</em></h2></div><a class="sw-all" href="/projects">View all work</a></div><div class="sw-grid">${cards}</div></section>`;
+}
+
 export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
   const root = loadPage(file);
+  // About page: 2nd section hishebe "Selected Works"
+  if (/mirror\/about\.html$/.test(file)) {
+    const story = root.querySelectorAll('[data-framer-name="Column"]').find((c) => /My story/.test(c.text));
+    if (story) story.insertAdjacentHTML('beforebegin', selectedWorksHtml());
+  }
   const T = ov.texts || {}, I = ov.images || {}, L = ov.links || {};
   eachText(root, (node, t) => {
     const v = T[sid(t)];
@@ -142,6 +173,10 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
       node.remove();
     }
   }
+  // footer er boro ROBIN® -> shudhu ROBIN (® nai)
+  root.querySelectorAll('span').forEach((sp) => {
+    if (sp.text.trim() === 'ROBIN®' && /--framer-font-size:(330|200|92)px/.test(sp.getAttribute('style') || '')) { sp.setAttribute('data-wordmark', '1'); sp.set_content('ROBIN'); }
+  });
   // hover preview te 4 ta image chhilo (slow) -> shudhu 1st ta rakhi
   root.querySelectorAll('[data-framer-name="Preview 2"],[data-framer-name="Preview 3"],[data-framer-name="Preview 4"]').forEach((n) => n.remove());
   root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());

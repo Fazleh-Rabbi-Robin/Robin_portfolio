@@ -106,3 +106,38 @@ document.addEventListener('click', (e) => {
     cards.forEach((c) => { const m = all || norm(c.getAttribute('data-cat')).includes(label.replace(/ design$/, '').replace(/^web$/, 'web')); unit(c).style.display = m ? '' : 'none'; });
   }));
 })();
+
+// Footer wordmark "ROBIN": container-er full width, height adhek visible
+(() => {
+  const spans = [...document.querySelectorAll('span[data-wordmark]')];
+  const fit = () => {
+    spans.forEach((sp) => {
+      const box = sp.closest('[data-framer-component-type="RichTextContainer"]');
+      if (!box) return;
+      const col = box.closest('[data-framer-name="Column"]') || box.closest('[data-framer-name="Footer"]');
+      if (!col) return;
+      const cs = getComputedStyle(col);
+      const target = col.getBoundingClientRect().width - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0) - 0;
+      if (!(target > 50) || !box.getBoundingClientRect().width) return;
+      sp.style.display = 'inline-block'; sp.style.whiteSpace = 'nowrap';
+      // glyph er asol (ink) width mapi, jate left/right e kete na jay
+      const cv = document.createElement('canvas').getContext('2d');
+      cv.font = '700 100px "Inter Display", Inter, sans-serif'; cv.letterSpacing = '-6px';
+      const m = cv.measureText('ROBIN');
+      const ink = m.actualBoundingBoxRight + m.actualBoundingBoxLeft;
+      if (!ink) return;
+      const fs = 100 * target / ink;
+      sp.style.fontSize = fs + 'px';
+      sp.style.marginLeft = (m.actualBoundingBoxLeft * fs / 100) + 'px';
+      const p = sp.closest('p'); if (p) p.style.lineHeight = '0.8em';
+      box.style.width = target + 'px';
+      box.style.height = Math.round(fs * 0.5) + 'px';
+      box.style.overflow = 'hidden';
+    });
+  };
+  if (!spans.length) return;
+  const run = () => requestAnimationFrame(fit);
+  window.addEventListener('resize', run);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+  run(); window.addEventListener('load', run);
+})();
