@@ -9,14 +9,32 @@
     e.__orig = { t: e.style.transform, f: e.style.filter };
     e.style.transition = 'opacity .8s ease, transform .8s ease, filter .8s ease';
   });
-  const io = new IntersectionObserver((entries) => {
-    for (const en of entries) {
-      if (!en.isIntersecting) continue;
-      const e = en.target; io.unobserve(e);
-      e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none';
+  const show = (e) => { e.__shown = true; e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none'; };
+  // ek row-er card (3 column) gulo: scroll korle 1st, aro scroll korle 2nd, tarpor 3rd
+  const rowIndex = (e) => {
+    const r = e.getBoundingClientRect();
+    if (!r.width || !e.parentElement) return 0;
+    const sib = els.filter((x) => x !== e && x.parentElement === e.parentElement && x.getBoundingClientRect().width && Math.abs(x.getBoundingClientRect().top - r.top) < 40);
+    if (!sib.length) return 0;
+    return sib.filter((x) => x.getBoundingClientRect().left < r.left - 4).length;
+  };
+  const idx = new Map();
+  const check = () => {
+    const vh = window.innerHeight;
+    for (const e of els) {
+      if (e.__shown) continue;
+      const r = e.getBoundingClientRect();
+      if (!r.width) continue;
+      if (!idx.has(e)) idx.set(e, rowIndex(e));
+      const i = idx.get(e);
+      if (r.bottom < 0 || r.top < vh * (0.92 - 0.14 * i)) show(e);
     }
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.01 });
-  els.forEach((e) => io.observe(e));
+  };
+  let tick = false;
+  const onScroll = () => { if (tick) return; tick = true; requestAnimationFrame(() => { tick = false; check(); }); };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => { idx.clear(); onScroll(); });
+  check();
 })();
 
 // Live clock (Dhaka) jekhane "09:09 AM" moto text ache

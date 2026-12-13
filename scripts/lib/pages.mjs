@@ -142,6 +142,8 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
       node.remove();
     }
   }
+  // hover preview te 4 ta image chhilo (slow) -> shudhu 1st ta rakhi
+  root.querySelectorAll('[data-framer-name="Preview 2"],[data-framer-name="Preview 3"],[data-framer-name="Preview 4"]').forEach((n) => n.remove());
   root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());
   const tt = root.querySelector('title'); if (tt && ov.title) tt.set_content(esc(ov.title));
   if (ov.description) root.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => m.setAttribute('content', ov.description));
