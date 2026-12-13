@@ -192,23 +192,28 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
         items.push({ num: ld[0] || '', name: ld[1] || '', title: bd[0] || '', desc: bd[1] || '', meta: bd[2] || '', src: img ? img.getAttribute('src') : '' });
       }));
       if (items.length >= 3) {
-        const rows = items.map((x) => `<div class="ind-row" style="opacity:0;transform:translateY(30px)"><span class="ind-num">${esc(x.num)}</span><span class="ind-name">${esc(x.name)}</span><span class="ind-info"><b>${esc(x.title)}</b><i>${esc(x.desc)}</i><em>${esc(x.meta)}</em></span><span class="ind-img">${x.src ? `<img src="${x.src.replace(/&amp;/g, '&')}" alt="${esc(x.name)}" loading="lazy" decoding="async">` : ''}</span></div>`).join('');
+        const ARR = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+        const rows = items.map((x) => `<div class="ind-row" style="opacity:0;transform:translateY(30px)"><span class="ind-imgw">${x.src ? `<img src="${x.src.replace(/&amp;/g, '&')}" alt="${esc(x.name)}" loading="lazy" decoding="async">` : ''}</span><span class="ind-arrow">${ARR}</span><span class="ind-main"><b class="ind-name">${esc(x.name)}</b><span class="ind-ttl">${esc(x.title)}</span><i class="ind-desc">${esc(x.desc)}</i><em class="ind-meta">${esc(x.meta)}</em></span><span class="ind-num">${esc(x.num)}</span></div>`).join('');
         const html = `<style>
 .ind-list{width:100%;box-sizing:border-box;font-family:"Inter",sans-serif;color:rgb(24,20,34)}
-.ind-row{display:grid;grid-template-columns:70px minmax(180px,1.1fr) 2fr 150px;gap:24px;align-items:center;padding:28px 24px;border-top:1px solid rgba(24,20,34,.13);transition:background-color .4s ease,color .4s ease!important;cursor:default}
-.ind-row:hover{background:rgb(24,20,34);color:#fff}
-.ind-row:hover .ind-num,.ind-row:hover .ind-info em{color:rgb(167,139,250)}
-.ind-num{font-size:14px;color:rgb(109,40,217);transition:color .4s}
-.ind-name{font-family:"Inter Display","Inter",sans-serif;font-weight:700;font-size:clamp(26px,3.2vw,44px);letter-spacing:-.04em;line-height:1.05}
-.ind-info{display:flex;flex-direction:column;gap:6px}
-.ind-info b{font-weight:500;font-size:18px;letter-spacing:-.01em}
-.ind-info i{font-style:normal;font-size:14px;line-height:1.5;opacity:.7}
-.ind-info em{font-style:normal;font-size:13px;font-weight:500;color:rgb(109,40,217);transition:color .4s}
-.ind-img{display:block;width:150px;height:96px;overflow:hidden;background:rgba(24,20,34,.08)}
-.ind-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
-.ind-row:hover .ind-img img{transform:scale(1.08)}
-@media(max-width:809px){.ind-row{grid-template-columns:1fr 110px;gap:10px 16px;padding:22px 16px}.ind-num{grid-column:1/-1}.ind-name{grid-column:1}.ind-img{grid-column:2;grid-row:2;width:110px;height:72px}.ind-info{grid-column:1/-1}}
-@media(min-width:810px) and (max-width:1199px){.ind-row{grid-template-columns:50px 1fr 120px}.ind-info{grid-column:2/3}.ind-img{grid-column:3;grid-row:1/3;width:120px;height:80px}}
+.ind-row{position:relative;display:grid;grid-template-columns:31% 1fr 90px;align-items:center;min-height:230px;padding:40px 30px;border-top:1px solid rgba(24,20,34,.13);box-sizing:border-box;transition:background .5s ease,color .5s ease!important;cursor:default;background-size:100% 100%}
+.ind-row:hover{background:linear-gradient(180deg,#120d22 0%,#1d1040 55%,#6d28d9 150%);color:#fff;z-index:2}
+.ind-imgw{position:absolute;left:30px;top:50%;width:250px;height:250px;margin-top:-125px;overflow:hidden;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .5s ease,transform .5s ease;pointer-events:none;background:rgba(24,20,34,.1)}
+.ind-imgw img{width:100%;height:100%;object-fit:cover;display:block}
+.ind-row:hover .ind-imgw{opacity:1;transform:none}
+.ind-arrow{position:absolute;left:calc(31% + 0px);top:50%;margin-top:-30px;width:60px;height:60px;background:#6d28d9;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-20px);transition:opacity .5s ease,transform .5s ease}
+.ind-row:hover .ind-arrow{opacity:1;transform:none}
+.ind-main{grid-column:2;display:flex;flex-direction:column;gap:12px;max-width:620px;transition:transform .5s ease}
+.ind-row:hover .ind-main{transform:translateX(84px)}
+.ind-name{font-family:"Inter Display","Inter",sans-serif;font-weight:400;font-size:clamp(28px,3.2vw,46px);letter-spacing:-.03em;line-height:1.1;color:rgba(24,20,34,.45);transition:color .5s}
+.ind-row:hover .ind-name{color:#fff}
+.ind-ttl{font-size:15px;font-weight:500}
+.ind-desc{font-style:normal;font-size:15px;line-height:1.55;opacity:.8}
+.ind-meta{font-style:normal;font-size:13px;font-weight:500;color:rgb(109,40,217);transition:color .5s}
+.ind-row:hover .ind-meta{color:rgb(167,139,250)}
+.ind-num{grid-column:3;justify-self:end;font-size:15px;color:rgba(24,20,34,.5);align-self:start;margin-top:6px;transition:color .5s}
+.ind-row:hover .ind-num{color:#fff}
+@media(max-width:1199px){.ind-row{grid-template-columns:1fr 70px;min-height:0;padding:28px 20px}.ind-imgw{position:relative;left:auto;top:auto;margin:0 0 14px;width:100%;max-width:340px;height:200px;opacity:1;transform:none;grid-column:1/-1}.ind-arrow{display:none}.ind-main{grid-column:1}.ind-num{grid-column:2}.ind-row:hover .ind-main{transform:none}.ind-name{color:rgb(24,20,34)}}
 </style><div class="ind-list">${rows}</div>`;
         steps.slice(1).forEach((st) => st.remove());
         steps[0].insertAdjacentHTML('beforebegin', html); steps[0].remove();
