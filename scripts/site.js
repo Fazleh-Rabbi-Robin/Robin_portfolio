@@ -236,3 +236,77 @@ document.addEventListener('click', (e) => {
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
   run();
 })();
+
+// ===== Rozen-style interactions =====
+(() => {
+  const vh = () => window.innerHeight;
+  const visible = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; };
+  const textNodes = (root, re) => { const out = []; const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); while (w.nextNode()) { const n = w.currentNode; if (re.test(n.nodeValue.trim()) && !n.parentElement.closest('script,style,noscript')) out.push(n); } return out; };
+  const colByText = (re) => [...document.querySelectorAll('[data-framer-name="Column"]')].find((c) => re.test(c.textContent));
+
+  // 1) Marquee (ticker) -- infinite scroll
+  document.querySelectorAll('ul').forEach((ul) => {
+    const items = [...ul.children].filter((l) => l.classList.contains('ticker-item'));
+    if (items.length < 2 || ul.__tick) return; ul.__tick = 1;
+    const gap = parseFloat(getComputedStyle(ul).columnGap || getComputedStyle(ul).gap) || 0;
+    for (let k = 0; k < 2; k++) items.forEach((l) => { const c = l.cloneNode(true); c.setAttribute('aria-hidden', 'true'); ul.appendChild(c); });
+    ul.style.width = 'max-content'; ul.style.maxWidth = 'none';
+    const start = () => { const period = (ul.scrollWidth + gap) / 3; if (!period) return; ul.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-' + period + 'px)' }], { duration: period * 22, iterations: Infinity, easing: 'linear' }); };
+    requestAnimationFrame(start);
+  });
+
+  // 2) Stats count-up
+  const stats = colByText(/Years Experience/);
+  if (stats) {
+    const nodes = textNodes(stats, /^\d+[+%]?$/);
+    nodes.forEach((n) => { const m = n.nodeValue.trim().match(/^(\d+)([+%]?)$/); n.__t = +m[1]; n.__s = m[2]; n.nodeValue = '0' + m[2]; });
+    const run = () => nodes.forEach((n) => { const t0 = performance.now(), dur = 1700; const step = (t) => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3); n.nodeValue = Math.round(n.__t * e) + n.__s; if (p < 1) requestAnimationFrame(step); }; requestAnimationFrame(step); });
+    const io = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { io.disconnect(); run(); } }, { threshold: 0.35 });
+    io.observe(stats);
+  }
+
+  // 3) Intro paragraph: word by word gray -> dark on scroll
+  const intro = colByText(/\(Intro\)/);
+  if (intro) {
+    const p = [...intro.querySelectorAll('p.framer-text')].filter((x) => x.textContent.trim().length > 60 && visible(x))[0];
+    if (p) {
+      const words = [];
+      const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); const tn = []; while (w.nextNode()) if (w.currentNode.nodeValue.trim()) tn.push(w.currentNode);
+      tn.forEach((n) => { const frag = document.createDocumentFragment(); n.nodeValue.split(/(\s+)/).forEach((tok) => { if (!tok) return; if (/^\s+$/.test(tok)) frag.appendChild(document.createTextNode(tok)); else { const s = document.createElement('span'); s.textContent = tok; s.style.cssText = 'transition:opacity .35s ease;opacity:.22'; words.push(s); frag.appendChild(s); } }); n.parentNode.replaceChild(frag, n); });
+      const upd = () => { const r = p.getBoundingClientRect(); const a = vh() * 0.85, b = vh() * 0.35; const prog = Math.max(0, Math.min(1, (a - r.top) / (a - b + r.height * 0.6))); const k = prog * words.length; words.forEach((s, i) => { s.style.opacity = i < k ? '1' : '.22'; }); };
+      window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
+    }
+  }
+
+  // 4) Works: card stacking (sticky)
+  const wl = document.querySelector('[data-framer-name="Works list"]');
+  if (wl) {
+    const cards = [...wl.querySelectorAll('[data-framer-name^="Work "]')].filter((c) => visible(c));
+    cards.forEach((c, i) => { c.style.position = 'sticky'; c.style.top = '70px'; c.style.zIndex = String(i + 1); });
+  }
+
+  // 5) FAQ accordion
+  const qs = [...document.querySelectorAll('[data-framer-name^="Question "]')];
+  if (qs.length) {
+    qs.forEach((q, i) => {
+      const row = q.querySelector('[data-framer-name="Title row"]'); if (!row) return;
+      const ans = [...q.children].find((c) => c !== row); if (!ans) return;
+      const ico = document.createElement('span'); ico.className = 'faq-ico'; ico.style.cssText = 'margin-left:auto;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;background:#6d28d9;color:#fff;font:400 22px/1 Inter,sans-serif;flex:none;transition:background .3s'; row.style.cursor = 'pointer'; row.appendChild(ico);
+      ans.style.overflow = 'hidden'; ans.style.transition = 'max-height .5s ease, opacity .4s ease';
+      const set = (open) => { q.__open = open; ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px'; ans.style.opacity = open ? '1' : '0'; ico.textContent = open ? '–' : '+'; };
+      set(i === 0); row.addEventListener('click', () => { qs.forEach((o) => o !== q && o.__set && o.__set(false)); set(!q.__open); }); q.__set = set;
+    });
+    window.addEventListener('resize', () => qs.forEach((q) => q.__open && q.__set && q.__set(true)));
+  }
+
+  // 6) Headings: word by word reveal (hero on load, others on scroll)
+  const heads = [...document.querySelectorAll('h1.framer-text,h2.framer-text')].filter(visible);
+  heads.forEach((h) => {
+    const tn = []; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); while (w.nextNode()) if (w.currentNode.nodeValue.trim()) tn.push(w.currentNode);
+    const spans = [];
+    tn.forEach((n) => { const frag = document.createDocumentFragment(); n.nodeValue.split(/(\s+)/).forEach((tok) => { if (!tok) return; if (/^\s+$/.test(tok)) frag.appendChild(document.createTextNode(tok)); else { const s = document.createElement('span'); s.textContent = tok; s.style.cssText = 'display:inline-block;opacity:0;transform:translateY(55%);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)'; spans.push(s); frag.appendChild(s); } }); n.parentNode.replaceChild(frag, n); });
+    const go = () => spans.forEach((s, i) => { s.style.transitionDelay = i * 90 + 'ms'; s.style.opacity = '1'; s.style.transform = 'none'; });
+    const r = h.getBoundingClientRect();
+    if (r.top < vh()) setTimeout(go, 250); else { const io = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: '0px 0px -12% 0px' }); io.observe(h); }
+  });
+})();
