@@ -177,6 +177,44 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
   root.querySelectorAll('span').forEach((sp) => {
     if (sp.text.trim() === 'ROBIN®' && /--framer-font-size:(330|200|92)px/.test(sp.getAttribute('style') || '')) { sp.setAttribute('data-wordmark', '1'); sp.set_content('ROBIN'); }
   });
+  // Home: "Industries Worked" ke Process theke alada design (list row) -- 3-card grid er bodole
+  if (/mirror\/index\.html$/.test(file)) {
+    const col = root.querySelectorAll('[data-framer-name="Column"]').find((c) => /Industries I work in/.test(c.text));
+    if (col) {
+      const steps = col.childNodes.filter((k) => k.nodeType === 1 && k.getAttribute('data-framer-name') === 'Steps');
+      const items = [];
+      steps.forEach((st) => st.childNodes.filter((k) => k.nodeType === 1).forEach((it) => {
+        const lab = it.querySelector('[data-framer-name="Label"]'); const body = it.querySelector('[data-framer-name="Body"]');
+        if (!lab || !body) return;
+        const ld = lab.childNodes.filter((k) => k.nodeType === 1).map((k) => k.text.replace(/\s+/g, ' ').trim());
+        const bd = body.childNodes.filter((k) => k.nodeType === 1 && !/ssr-variant/.test(k.getAttribute('class') || '')).map((k) => k.text.replace(/\s+/g, ' ').trim());
+        const img = body.querySelector('img');
+        items.push({ num: ld[0] || '', name: ld[1] || '', title: bd[0] || '', desc: bd[1] || '', meta: bd[2] || '', src: img ? img.getAttribute('src') : '' });
+      }));
+      if (items.length >= 3) {
+        const rows = items.map((x) => `<div class="ind-row" style="opacity:0;transform:translateY(30px)"><span class="ind-num">${esc(x.num)}</span><span class="ind-name">${esc(x.name)}</span><span class="ind-info"><b>${esc(x.title)}</b><i>${esc(x.desc)}</i><em>${esc(x.meta)}</em></span><span class="ind-img">${x.src ? `<img src="${x.src.replace(/&amp;/g, '&')}" alt="${esc(x.name)}" loading="lazy" decoding="async">` : ''}</span></div>`).join('');
+        const html = `<style>
+.ind-list{width:100%;box-sizing:border-box;font-family:"Inter",sans-serif;color:rgb(24,20,34)}
+.ind-row{display:grid;grid-template-columns:70px minmax(180px,1.1fr) 2fr 150px;gap:24px;align-items:center;padding:28px 24px;border-top:1px solid rgba(24,20,34,.13);transition:background-color .4s ease,color .4s ease!important;cursor:default}
+.ind-row:hover{background:rgb(24,20,34);color:#fff}
+.ind-row:hover .ind-num,.ind-row:hover .ind-info em{color:rgb(167,139,250)}
+.ind-num{font-size:14px;color:rgb(109,40,217);transition:color .4s}
+.ind-name{font-family:"Inter Display","Inter",sans-serif;font-weight:700;font-size:clamp(26px,3.2vw,44px);letter-spacing:-.04em;line-height:1.05}
+.ind-info{display:flex;flex-direction:column;gap:6px}
+.ind-info b{font-weight:500;font-size:18px;letter-spacing:-.01em}
+.ind-info i{font-style:normal;font-size:14px;line-height:1.5;opacity:.7}
+.ind-info em{font-style:normal;font-size:13px;font-weight:500;color:rgb(109,40,217);transition:color .4s}
+.ind-img{display:block;width:150px;height:96px;overflow:hidden;background:rgba(24,20,34,.08)}
+.ind-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.ind-row:hover .ind-img img{transform:scale(1.08)}
+@media(max-width:809px){.ind-row{grid-template-columns:1fr 110px;gap:10px 16px;padding:22px 16px}.ind-num{grid-column:1/-1}.ind-name{grid-column:1}.ind-img{grid-column:2;grid-row:2;width:110px;height:72px}.ind-info{grid-column:1/-1}}
+@media(min-width:810px) and (max-width:1199px){.ind-row{grid-template-columns:50px 1fr 120px}.ind-info{grid-column:2/3}.ind-img{grid-column:3;grid-row:1/3;width:120px;height:80px}}
+</style><div class="ind-list">${rows}</div>`;
+        steps.slice(1).forEach((st) => st.remove());
+        steps[0].insertAdjacentHTML('beforebegin', html); steps[0].remove();
+      }
+    }
+  }
   // Services page: Selected works (Process section er age)
   if (/mirror\/services\.html$/.test(file)) {
     const how = root.querySelectorAll('[data-framer-name="Column"]').find((c) => /How I work/.test(c.text));
@@ -205,7 +243,7 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
       .replace('>Name*<', '>Subject*<').replace('>Email Address*<', '>Budget*<');
     nameRow.insertAdjacentHTML('afterend', row);
   }
-  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.sel-field{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;padding:0 14px;outline:none;cursor:pointer}.sel-field:invalid{opacity:.6}[data-framer-name="Footer"] a,[data-framer-name="Footer"] a span{color:rgb(255,255,255)!important}</style>');
+  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.sel-field{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;padding:0 14px;outline:none;cursor:pointer}.sel-field:invalid{opacity:.6}[data-framer-name="Footer"] a,[data-framer-name="Footer"] a span{color:rgb(255,255,255)!important}[data-framer-name="Preview 1"]{height:auto!important;aspect-ratio:1/1!important}[data-framer-name="Preview 1"] img{object-fit:cover!important;object-position:center top!important}</style>');
   // (©23-26) -> (©22-26)
   root.querySelectorAll('span').forEach((sp) => { if (sp.text.includes('©23-26')) sp.set_content(sp.text.replace('©23-26', '©22-26')); });
   // hover preview te 4 ta image chhilo (slow) -> shudhu 1st ta rakhi

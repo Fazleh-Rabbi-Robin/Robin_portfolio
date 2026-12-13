@@ -7,7 +7,7 @@
   const els = [...document.querySelectorAll('[style*="opacity:0"],[style*="opacity: 0"]')].filter(hidden);
   els.forEach((e) => {
     e.__orig = { t: e.style.transform, f: e.style.filter };
-    e.style.transition = 'opacity .8s ease, transform .8s ease, filter .8s ease';
+    e.style.transition = 'opacity 1.2s cubic-bezier(.22,.61,.36,1), transform 1.2s cubic-bezier(.22,.61,.36,1), filter 1.2s ease';
   });
   const show = (e) => { e.__shown = true; e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none'; };
   // ek row-er card (3 column) gulo: scroll korle 1st, aro scroll korle 2nd, tarpor 3rd
@@ -27,7 +27,7 @@
       if (!r.width) continue;
       if (!idx.has(e)) idx.set(e, rowIndex(e));
       const i = idx.get(e);
-      if (r.bottom < 0 || r.top < vh * (0.92 - 0.14 * i)) show(e);
+      if (r.bottom < 0 || r.top < vh * (0.9 - 0.2 * i)) show(e);
     }
   };
   let tick = false;
