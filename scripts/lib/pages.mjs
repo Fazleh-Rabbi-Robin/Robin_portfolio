@@ -398,7 +398,7 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
     if (!im.getAttribute('alt')) { const a = im.closest && im.closest('a[href^="/projects/"]'); im.setAttribute('alt', a ? a.text.replace(/\s+/g, ' ').trim().slice(0, 90) : ''); }
   });
   root.querySelector('head').insertAdjacentHTML('beforeend', '<style>a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #6d28d9!important;outline-offset:3px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>');
-  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>[data-framer-name="Hero image"],img[src*="zCw"]{filter:grayscale(1)!important}</style>');
+  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>img[src*="zCw"]{filter:grayscale(1)!important}</style>');
   const body = root.querySelector('body');
   body.insertAdjacentHTML('beforeend', `<noscript><style>[style*="opacity:0"]{opacity:1!important;transform:none!important;filter:none!important}</style></noscript><script src="${siteJs}" defer></script>`);
   let out = '<!DOCTYPE html>' + root.toString();
