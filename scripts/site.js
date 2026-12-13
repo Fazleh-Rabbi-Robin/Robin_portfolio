@@ -310,3 +310,19 @@ document.addEventListener('click', (e) => {
     if (r.top < vh()) setTimeout(go, 250); else { const io = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: '0px 0px -12% 0px' }); io.observe(h); }
   });
 })();
+
+// CTA / nav link: letter-by-letter roll on hover
+(() => {
+  const css = 'html{scroll-behavior:smooth}.rl{display:inline-flex;overflow:hidden;height:1.4em;line-height:1.4em;vertical-align:top}.rl>b{position:relative;display:inline-block;font:inherit;white-space:pre;transition:transform .5s cubic-bezier(.7,0,.2,1);transition-delay:calc(var(--i)*16ms)}.rl>b::after{content:attr(data-c);position:absolute;left:0;top:100%}.rl-h:hover .rl>b{transform:translateY(-100%)}';
+  const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  const targets = [...document.querySelectorAll('a.inv-p,a.inv-w,[data-framer-name="Contact CTA"],[data-framer-name="Links"] a,[data-framer-name="Navigation"] a')];
+  targets.forEach((a) => {
+    if (a.__rl || a.matches('[data-framer-name="Logo"]')) return;
+    const ps = [...a.querySelectorAll('p.framer-text,span.framer-text')].filter((x) => x.children.length === 0 && x.textContent.trim() && x.getBoundingClientRect().width > 0);
+    const lab = ps[ps.length - 1]; if (!lab) return;
+    a.__rl = 1; const txt = lab.textContent; lab.textContent = '';
+    const wrap = document.createElement('span'); wrap.className = 'rl'; wrap.setAttribute('aria-label', txt);
+    [...txt].forEach((ch, i) => { const b = document.createElement('b'); b.textContent = ch; b.setAttribute('data-c', ch); b.style.setProperty('--i', i); b.setAttribute('aria-hidden', 'true'); wrap.appendChild(b); });
+    lab.appendChild(wrap); a.classList.add('rl-h');
+  });
+})();
