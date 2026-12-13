@@ -301,31 +301,6 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
       ft.insertAdjacentHTML('beforebegin', html); ft.remove();
     }
   }
-  // Pricing: Rozen er moto dark glass card, + bullet, header left / card right
-  {
-    const ps = root.querySelector('[data-framer-name="Pricing section"]');
-    if (ps) {
-      ps.querySelectorAll('[data-framer-name="Feature"]').forEach((f) => { const ic = f.childNodes.filter((k) => k.nodeType === 1)[0]; if (ic && ic.text.trim() === '✓') ic.set_content('<p class="framer-text" style="margin:0">+</p>'); });
-      root.querySelector('head').insertAdjacentHTML('beforeend', `<style>
-[data-framer-name="Pricing section"]{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)!important;gap:0 56px!important;align-items:start!important;padding:110px 24px 110px!important;background:#0e0a1d!important;box-shadow:0 0 0 100vmax #0e0a1d!important;clip-path:inset(0 -100vmax)!important}
-[data-framer-name="Pricing section"]>[data-framer-name="Header"]{position:sticky!important;top:110px!important;display:flex!important;flex-direction:column!important;gap:28px!important;width:auto!important;padding:0!important;border:0!important}
-[data-framer-name="Pricing section"]>[data-framer-name="Header"]>[data-framer-name="Heading"]{width:auto!important}
-[data-framer-name="Pricing section"]>[data-framer-name="Plans"]{display:flex!important;flex-direction:column!important;gap:22px!important;width:auto!important;border:0!important}
-[data-framer-name="Pricing section"] [data-framer-name="Basic Package"],[data-framer-name="Pricing section"] [data-framer-name="Premium Package"]{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;backdrop-filter:blur(14px);padding:30px!important;width:100%!important;box-sizing:border-box}
-[data-framer-name="Pricing section"] [data-framer-name="Premium Package"]{background:linear-gradient(135deg,rgba(109,40,217,.38),rgba(255,255,255,.05))!important;border-color:rgba(167,139,250,.5)!important}
-[data-framer-name="Pricing section"] .framer-text,[data-framer-name="Pricing section"] p,[data-framer-name="Pricing section"] h2,[data-framer-name="Pricing section"] span{color:#fff!important}
-[data-framer-name="Pricing section"] [data-framer-name="Price"] *{color:#fff!important}
-[data-framer-name="Pricing section"] h2 span:nth-child(2){color:#a78bfa!important}[data-framer-name="Pricing section"]>[data-framer-name="Header"]>div:last-child{width:auto!important;padding:0!important;margin:0!important;max-width:420px}
-[data-framer-name="Pricing section"] [data-framer-name="Info"]>div:nth-child(2) *,[data-framer-name="Pricing section"] [data-framer-name="Delivery"]>div:first-child *{opacity:.65}
-[data-framer-name="Pricing section"] [data-framer-name="Features"]{border-top:1px solid rgba(255,255,255,.14);padding-top:22px}
-[data-framer-name="Pricing section"] [data-framer-name="Feature"]>div:first-child *{color:#a78bfa!important;font-weight:400;font-size:20px}
-[data-framer-name="Pricing section"] [data-framer-name="Button"]{margin-left:auto!important}
-[data-framer-name="Pricing section"] [data-framer-name="Basic Package"] [data-framer-name="Button"]{background:#fff!important}
-[data-framer-name="Pricing section"] [data-framer-name="Basic Package"] [data-framer-name="Button"] *:not([data-framer-name="Icon box"]):not([data-framer-name="Icon box"] *){color:#14101f!important}
-@media(max-width:1199px){[data-framer-name="Pricing section"]{grid-template-columns:1fr!important;padding:70px 20px!important}[data-framer-name="Pricing section"]>[data-framer-name="Header"]{position:static!important}}
-</style>`);
-    }
-  }
   // Contact form: Rozen er moto gradient frame + corner bracket + underline field
   root.querySelector('head').insertAdjacentHTML('beforeend', `<style>
 [data-framer-name="Form wrap"]{background:linear-gradient(160deg,#c4b5fd 0%,#7c3aed 45%,#3b0f8c 100%)!important;padding:28px!important;border:0!important;box-sizing:border-box}
