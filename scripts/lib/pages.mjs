@@ -368,7 +368,7 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
       .replace('>Name*<', '>Subject*<').replace('>Email Address*<', '>Budget*<');
     nameRow.insertAdjacentHTML('afterend', row);
   }
-  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.sel-field{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;padding:0 14px;outline:none;cursor:pointer}.sel-field:invalid{opacity:.6}[data-framer-name="Footer"] a,[data-framer-name="Footer"] a span{color:rgb(255,255,255)!important}[data-framer-name="Preview 1"]{height:auto!important;aspect-ratio:1/1!important}[data-framer-name="Preview 1"] img{object-fit:cover!important;object-position:center top!important}</style>');
+  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.sel-field{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0;background:transparent;font:400 16px/1.4 "Inter",sans-serif;color:rgb(24,20,34);padding:0;outline:none;cursor:pointer}.sel-field:invalid{color:rgba(24,20,34,.5)}.sel-field option{color:rgb(24,20,34)}[data-framer-name="Footer"] a,[data-framer-name="Footer"] a span{color:rgb(255,255,255)!important}[data-framer-name="Preview 1"]{height:auto!important;aspect-ratio:1/1!important}[data-framer-name="Preview 1"] img{object-fit:cover!important;object-position:center top!important}</style>');
   // (©23-26) -> (©22-26)
   root.querySelectorAll('span').forEach((sp) => { if (sp.text.includes('©23-26')) sp.set_content(sp.text.replace('©23-26', '©22-26')); });
   // hover preview te 4 ta image chhilo (slow) -> shudhu 1st ta rakhi
