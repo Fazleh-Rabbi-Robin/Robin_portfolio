@@ -177,6 +177,37 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
   root.querySelectorAll('span').forEach((sp) => {
     if (sp.text.trim() === 'ROBIN®' && /--framer-font-size:(330|200|92)px/.test(sp.getAttribute('style') || '')) { sp.setAttribute('data-wordmark', '1'); sp.set_content('ROBIN'); }
   });
+  // Services page: Selected works (Process section er age)
+  if (/mirror\/services\.html$/.test(file)) {
+    const how = root.querySelectorAll('[data-framer-name="Column"]').find((c) => /How I work/.test(c.text));
+    if (how) how.insertAdjacentHTML('beforebegin', selectedWorksHtml());
+  }
+  // Footer: CONNECT -> SOCIAL, Instagram remove, link gulo shada (dekha jabe)
+  root.querySelectorAll('span').forEach((sp) => { if (sp.text.trim() === 'CONNECT') sp.set_content('SOCIAL'); });
+  root.querySelectorAll('a[href*="instagram.com"]').forEach((a) => {
+    let n = a; while (n.parentNode && !(n.getAttribute && n.getAttribute('data-framer-component-type') === 'RichTextContainer')) n = n.parentNode;
+    if (n.parentNode) n.remove(); else a.remove();
+  });
+  // Contact: WhatsApp number + Subject / Budget field
+  const info = root.querySelector('[data-framer-name="Contact info"]');
+  const emailBlk = info && info.querySelector('[data-framer-name="Email"]');
+  if (emailBlk) {
+    const wa = emailBlk.outerHTML.replace('data-framer-name="Email"', 'data-framer-name="WhatsApp"').replace(/>Email</, '>WhatsApp<')
+      .replace(/<a class="framer-text" href="mailto:[^"]*"[^>]*>/, '<a class="framer-text" href="https://wa.me/8801705553642" target="_blank" rel="noopener">').replace(/>fazlehrabbirobin@gmail\.com</, '>+880 17055-53642<');
+    emailBlk.insertAdjacentHTML('afterend', wa);
+  }
+  const nameRow = root.querySelector('[data-framer-name="Name row"]');
+  if (nameRow) {
+    const sel = (name, ph, opts) => `<select name="${name}" class="framer-form-input sel-field" required><option value="" disabled selected>${ph}</option>${opts.map((o) => `<option>${o}</option>`).join('')}</select>`;
+    const row = nameRow.outerHTML.replace('data-framer-name="Name row"', 'data-framer-name="Subject row"')
+      .replace(/<input type="text" name="Name"[^>]*>/, sel('Subject', 'Select a service', ['Website', 'Mobile App', 'Dashboard', 'Landing Page', 'Logo / Branding', 'Other']))
+      .replace(/<input type="email" name="Email"[^>]*>/, sel('Budget', 'Select budget', ['$100', '$500', '$1000', '$1500+']))
+      .replace('>Name*<', '>Subject*<').replace('>Email Address*<', '>Budget*<');
+    nameRow.insertAdjacentHTML('afterend', row);
+  }
+  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.sel-field{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0;background:transparent;font:inherit;color:inherit;padding:0 14px;outline:none;cursor:pointer}.sel-field:invalid{opacity:.6}[data-framer-name="Footer"] a,[data-framer-name="Footer"] a span{color:rgb(255,255,255)!important}</style>');
+  // (©23-26) -> (©22-26)
+  root.querySelectorAll('span').forEach((sp) => { if (sp.text.includes('©23-26')) sp.set_content(sp.text.replace('©23-26', '©22-26')); });
   // hover preview te 4 ta image chhilo (slow) -> shudhu 1st ta rakhi
   root.querySelectorAll('[data-framer-name="Preview 2"],[data-framer-name="Preview 3"],[data-framer-name="Preview 4"]').forEach((n) => n.remove());
   root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());

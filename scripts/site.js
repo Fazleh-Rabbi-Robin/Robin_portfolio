@@ -37,17 +37,18 @@
   check();
 })();
 
-// Live clock (Dhaka) jekhane "09:09 AM" moto text ache
+// Live clock (Dhaka) - ghonta:minute:second, protit second e cholbe
 (() => {
-  const re = /^\d{1,2}:\d{2}\s?[AP]M$/;
+  const re = /\d{1,2}:\d{2}(:\d{2})?\s?[AP]M/;
   const nodes = [];
   const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-  while (w.nextNode()) if (re.test(w.currentNode.nodeValue.trim())) nodes.push(w.currentNode);
+  while (w.nextNode()) if (re.test(w.currentNode.nodeValue) && !w.currentNode.parentElement.closest('script,style,noscript')) nodes.push(w.currentNode);
+  if (!nodes.length) return;
   const tick = () => {
-    const t = new Date().toLocaleTimeString('en-US', { timeZone: 'Asia/Dhaka', hour: '2-digit', minute: '2-digit' });
-    nodes.forEach((n) => (n.nodeValue = t));
+    const t = new Date().toLocaleTimeString('en-US', { timeZone: 'Asia/Dhaka', hour: '2-digit', minute: '2-digit', second: '2-digit' });
+    nodes.forEach((n) => { n.nodeValue = n.nodeValue.replace(re, t); });
   };
-  tick(); setInterval(tick, 30000);
+  tick(); setInterval(tick, 1000);
 })();
 
 // Mobile menu: Framer er "closed" <-> "open" variant toggle
@@ -140,4 +141,14 @@ document.addEventListener('click', (e) => {
   window.addEventListener('resize', run);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
   run(); window.addEventListener('load', run);
+})();
+
+// Home "Selected works": poora item (preview image shoho) clickable -> case study page
+(() => {
+  document.querySelectorAll('[data-framer-name^="Work "]').forEach((w) => {
+    const a = w.querySelector('a[href^="/projects/"]');
+    if (!a) return;
+    w.style.cursor = 'pointer';
+    w.addEventListener('click', (e) => { if (e.target.closest('a[href]')) return; location.href = a.getAttribute('href'); });
+  });
 })();
