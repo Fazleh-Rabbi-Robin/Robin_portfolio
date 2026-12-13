@@ -220,6 +220,32 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
       }
     }
   }
+  // My Services list: reference (Rozen) er moto hover -- gradient row, left e image, arrow box, title shift
+  {
+    const rows = root.querySelectorAll('[data-framer-name^="Service "]').filter((r) => /^Service \d$/.test(r.getAttribute('data-framer-name')));
+    if (rows.length) {
+      const IMGS = ['rQBdDsxpvqs5vMLnHJN1wA79Hb0.png', 'VxvL52XQoNkzSyPOYk1Y9e3xj08.png', 'uK7yGeT1oxAPSLeF36GePbeQKHk.jpg', 'PorZt79pwTQ4fZG5oTi6FzCw.png'];
+      const ARR = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+      rows.forEach((r, i) => {
+        r.setAttribute('class', (r.getAttribute('class') || '') + ' svc-row');
+        r.insertAdjacentHTML('afterbegin', `<span class="svc-img"><img src="/_fr/framerusercontent.com/images/${IMGS[i % IMGS.length]}" alt="" loading="lazy" decoding="async"></span><span class="svc-arrow">${ARR}</span>`);
+      });
+      root.querySelector('head').insertAdjacentHTML('beforeend', `<style>
+.svc-row{position:relative;transition:background .5s ease!important}
+.svc-row:hover{background:linear-gradient(180deg,#120d22 0%,#1d1040 55%,#6d28d9 150%)!important;z-index:2}
+.svc-img{position:absolute;left:30px;top:50%;width:240px;height:240px;margin-top:-120px;overflow:hidden;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .5s ease,transform .5s ease;pointer-events:none;background:rgba(255,255,255,.06);z-index:3}
+.svc-img img{width:100%;height:100%;object-fit:cover;display:block}
+.svc-row:hover .svc-img{opacity:1;transform:none}
+.svc-arrow{position:absolute;left:32%;top:50%;margin-top:-30px;width:60px;height:60px;background:#6d28d9;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-20px);transition:opacity .5s ease,transform .5s ease;pointer-events:none;z-index:3}
+.svc-row:hover .svc-arrow{opacity:1;transform:none}
+.svc-row [data-framer-name="Text"]{transition:transform .5s ease!important}
+.svc-row:hover [data-framer-name="Text"]{transform:translateX(84px)}
+.svc-row [data-framer-name="Text"] .framer-text,.svc-row [data-framer-name="Text"] p{transition:color .5s ease,opacity .5s ease!important}
+.svc-row:hover [data-framer-name="Text"] .framer-text,.svc-row:hover [data-framer-name="Text"] p{color:#fff!important;opacity:1!important}
+@media(max-width:1199px){.svc-img,.svc-arrow{display:none}.svc-row:hover [data-framer-name="Text"]{transform:none}}
+</style>`);
+    }
+  }
   // Services page: Selected works (Process section er age)
   if (/mirror\/services\.html$/.test(file)) {
     const how = root.querySelectorAll('[data-framer-name="Column"]').find((c) => /How I work/.test(c.text));
