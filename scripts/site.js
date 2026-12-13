@@ -192,7 +192,7 @@ document.addEventListener('click', (e) => {
     if (!form) return;
     e.preventDefault(); e.stopImmediatePropagation();
     const btn = form.querySelector('button[type="submit"],button');
-    const label = btn && btn.querySelector('span');
+    const label = btn && !btn.hasAttribute('data-nolabel') ? btn.querySelector('span') : null;
     const orig = label ? label.textContent : '';
     const fields = {};
     let trap = false;
@@ -216,4 +216,23 @@ document.addEventListener('click', (e) => {
     } catch (err) { note(form, 'Sorry, could not send. Please email fazlehrabbirobin@gmail.com', false); }
     if (btn) btn.disabled = false; if (label) label.textContent = orig;
   }, true);
+})();
+
+// Footer wordmark "ROBIN": poora width, ink-fit
+(() => {
+  const marks = [...document.querySelectorAll('.rf-mark')];
+  if (!marks.length) return;
+  const fit = () => marks.forEach((box) => {
+    const sp = box.querySelector('span'); const target = box.clientWidth; if (!target) return;
+    const cv = document.createElement('canvas').getContext('2d');
+    cv.font = '700 100px "Inter Display", Inter, sans-serif'; cv.letterSpacing = '-6px';
+    const m = cv.measureText('ROBIN'); const ink = m.actualBoundingBoxRight + m.actualBoundingBoxLeft; if (!ink) return;
+    const fs = 100 * target / ink;
+    sp.style.fontSize = fs + 'px'; sp.style.marginLeft = (m.actualBoundingBoxLeft * fs / 100) + 'px';
+    box.style.height = Math.round(fs * 0.62) + 'px';
+  });
+  const run = () => requestAnimationFrame(fit);
+  window.addEventListener('resize', run); window.addEventListener('load', run);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+  run();
 })();

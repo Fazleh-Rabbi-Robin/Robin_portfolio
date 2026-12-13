@@ -246,6 +246,61 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
 </style>`);
     }
   }
+  // Footer: Rozen reference er moto (3 column, newsletter, social icon, nav, bottom bar, boro ROBIN wordmark)
+  {
+    const ft = root.querySelector('[data-framer-name="Footer"]');
+    if (ft) {
+      const A = (h, t, ext) => `<a href="${h}"${ext ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`;
+      const arr = '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+      const soc = (href, ic, name) => `<a class="rf-s" href="${href}" target="_blank" rel="noopener"><i>${ic}</i><u>${name}</u>${arr}</a>`;
+      const html = `<footer class="rf" data-framer-name="Footer"><div class="rf-in"><div class="rf-grid">
+<div class="rf-col rf-news"><h3>Let’s build something clean.</h3><p>Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.</p><span class="rf-lbl">Email or WhatsApp</span>
+<form data-framer-form data-framer-name="Footer form" method="post" class="rf-form"><input type="text" required name="Email or WhatsApp" placeholder="you@example.com or +880…"><button type="submit" data-nolabel aria-label="Send"><span>→</span></button></form>
+<div class="rf-soc">${soc('https://www.behance.net/robinrabbi1', '<b>Bē</b>', 'Behance')}${soc('https://dribbble.com/robinrabbi1', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M5.5 7.5c4 1 9 .5 13-1.5M3.5 11c6 .5 11-1 16 3M8.5 20.5c1-5 4-9 8-12.5"/></svg>', 'Dribbble')}${soc('https://www.linkedin.com/in/robinrabbi1', '<b>in</b>', 'LinkedIn')}</div></div>
+<div class="rf-col"><span class="rf-plus">+</span><h4>NAVIGATION</h4>${A('/', 'Home')}${A('/about', 'About me')}${A('/projects', 'My work')}${A('/templates', 'Template')}${A('/services', 'My services')}${A('/contact', 'Contact me')}</div>
+<div class="rf-col"><span class="rf-plus">+</span><h4>CONTACT</h4>${A('mailto:fazlehrabbirobin@gmail.com', 'Email me')}${A('https://wa.me/8801705553642', 'WhatsApp', 1)}<span class="rf-txt">Dhaka, Bangladesh</span></div>
+</div>
+<div class="rf-bar"><span>© Fazleh Rabbi Robin 2026. All rights reserved.</span><span class="rf-mid">Product &amp; Brand Identity Designer</span><a class="rf-top" href="#top"><i>↑</i>Back to Top</a></div></div>
+<div class="rf-mark" aria-hidden="true"><span>ROBIN</span></div></footer>
+<style>
+.rf{position:relative;width:100%;background:#0f0b1c;color:#fff;font-family:"Inter",sans-serif;overflow:hidden}
+.rf-in{max-width:1296px;margin:0 auto;border-left:1px solid rgba(255,255,255,.12);border-right:1px solid rgba(255,255,255,.12)}
+.rf-grid{display:grid;grid-template-columns:1.7fr 1fr 1fr}
+.rf-col{position:relative;padding:110px 30px 70px;border-left:1px solid rgba(255,255,255,.12)}
+.rf-col:first-child{border-left:0}
+.rf-news h3{margin:0 0 20px;font:600 40px/1.1 "Inter Display","Inter",sans-serif;letter-spacing:-.03em}
+.rf-news p{margin:0 0 36px;font-size:16px;line-height:1.55;color:rgba(255,255,255,.8);max-width:520px}
+.rf-lbl{display:block;font-size:14px;margin-bottom:6px}
+.rf-form{display:flex;align-items:flex-end;max-width:560px;margin:0 0 40px;border-bottom:1px solid rgba(255,255,255,.4)}
+.rf-form input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;font:400 16px "Inter",sans-serif;padding:16px 0}
+.rf-form input::placeholder{color:rgba(255,255,255,.45)}
+.rf-form button{width:60px;height:60px;border:0;background:#6d28d9;color:#fff;font-size:22px;cursor:pointer;transition:background .35s ease,color .35s ease}
+.rf-form button:hover{background:#fff;color:#6d28d9}
+.rf-soc{display:flex;flex-wrap:wrap;gap:16px 24px}
+.rf-s{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:16px}
+.rf-s i{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;border:1px solid rgba(255,255,255,.25);font-style:normal;transition:background .35s,border-color .35s}
+.rf-s i b{font:700 18px "Inter Display","Inter",sans-serif;letter-spacing:-.03em}
+.rf-s u{text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.7)}
+.rf-s:hover i{background:#6d28d9;border-color:#6d28d9}
+.rf-plus{position:absolute;left:-13px;top:134px;font:300 34px/1 "Inter",sans-serif;color:#a78bfa;background:#0f0b1c;width:26px;text-align:center}
+.rf-col h4{margin:0 0 22px;font:400 14px "Inter",sans-serif;color:rgba(255,255,255,.55);letter-spacing:.01em}
+.rf-col>a,.rf-txt{display:block;color:#fff;text-decoration:none;font:300 28px/1.5 "Inter Display","Inter",sans-serif;letter-spacing:-.02em;opacity:.82;transition:opacity .3s ease,transform .3s ease}
+.rf-col>a:hover{opacity:1;transform:translateX(6px)}
+.rf-txt{opacity:.82}
+.rf-bar{display:grid;grid-template-columns:1.7fr 1fr 1fr;align-items:center;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);font-size:14px}
+.rf-bar>*{padding:30px}
+.rf-mid{color:rgba(255,255,255,.7)}
+.rf-top{display:inline-flex;align-items:center;gap:14px;color:#fff;text-decoration:none;font-size:18px}
+.rf-top i{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border:1px solid rgba(255,255,255,.3);font-style:normal;transition:background .3s}
+.rf-top:hover i{background:#6d28d9}
+.rf-mark{position:relative;max-width:1296px;margin:0 auto;overflow:hidden;padding:0 0 0;background:linear-gradient(180deg,rgba(109,40,217,0) 0%,rgba(109,40,217,.35) 55%,rgba(124,58,237,.9) 100%)}
+.rf-mark span{display:block;white-space:nowrap;font:700 300px/.8 "Inter Display","Inter",sans-serif;letter-spacing:-.06em;color:rgba(196,181,253,.62);-webkit-mask-image:linear-gradient(180deg,#000 30%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(180deg,#000 30%,rgba(0,0,0,.35) 100%)}
+@media(max-width:809px){.rf-grid{grid-template-columns:1fr}.rf-col{padding:48px 20px 24px;border-left:0;border-top:1px solid rgba(255,255,255,.12)}.rf-col:first-child{border-top:0}.rf-plus{display:none}.rf-news h3{font-size:30px}.rf-col>a,.rf-txt{font-size:22px}.rf-bar{grid-template-columns:1fr}.rf-bar>*{padding:14px 20px}.rf-mid{display:none}}
+@media(min-width:810px) and (max-width:1199px){.rf-grid{grid-template-columns:1fr 1fr}.rf-news{grid-column:1/-1;border-bottom:1px solid rgba(255,255,255,.12)}}
+</style>`;
+      ft.insertAdjacentHTML('beforebegin', html); ft.remove();
+    }
+  }
   // Services page: Selected works (Process section er age)
   if (/mirror\/services\.html$/.test(file)) {
     const how = root.querySelectorAll('[data-framer-name="Column"]').find((c) => /How I work/.test(c.text));
