@@ -9,6 +9,7 @@
     e.__orig = { t: e.style.transform, f: e.style.filter };
     e.style.transition = 'opacity 1.7s cubic-bezier(.22,.61,.36,1), transform 1.7s cubic-bezier(.22,.61,.36,1), filter 1.7s ease';
   });
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { els.forEach((e) => { e.style.transition = 'none'; e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none'; }); return; }
   const show = (e) => { e.__shown = true; e.style.transitionDelay = (e.__delay || 0) + 'ms'; e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none'; };
   // ek row-er card (3 column) gulo: scroll korle 1st, aro scroll korle 2nd, tarpor 3rd
   const rowIndex = (e) => {
@@ -204,8 +205,8 @@ document.addEventListener('click', (e) => {
     });
     if (trap) { note(form, 'Thank you!', true); return; }
     const kind = form.getAttribute('data-framer-name') || 'Form';
-    const payload = { access_key: KEY, from_name: 'Robin Portfolio', subject: 'New inquiry (' + kind + ')' + (fields.Subject ? ': ' + fields.Subject : ''), ...fields };
-    if (payload.Subject) { payload['Service Needed'] = payload.Subject; delete payload.Subject; }
+    const payload = { access_key: KEY, from_name: 'Robin Portfolio', subject: 'New inquiry (' + kind + ')', ...fields };
+    if (payload['Project Type']) { payload.subject = 'New inquiry (' + kind + '): ' + payload['Project Type']; }
     if (fields.Email) payload.replyto = fields.Email;
     if (btn) btn.disabled = true; if (label) label.textContent = 'Sending...';
     try {

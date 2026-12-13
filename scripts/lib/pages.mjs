@@ -81,6 +81,8 @@ export function extract(file) {
 }
 
 // ov = { texts:{id:value}, images:{key:url}, links:{id:url}, title, description }
+const SITE_URL = 'https://robin-portfolio.fazlehrabbirobin.workers.dev';
+const WEBP = fs.existsSync('mirror/_fr/framerusercontent.com/images') ? new Set(fs.readdirSync('mirror/_fr/framerusercontent.com/images').filter((f) => f.endsWith('.webp')).map((f) => f.slice(0, -5))) : new Set();
 const SW_SLUGS = ['praxix-academy-mobile-app-design', 'ezipizy-digital-product-selling-website-ui-ux-design', 'tottho-samoyeki-mobile-app'];
 function selectedWorksHtml() {
   if (!fs.existsSync('data/projects.json')) return '';
@@ -257,7 +259,7 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
 <div class="rf-col rf-news"><h3>Let’s build something clean.</h3><p>Product design, brand identity and Framer websites for startups, edtech teams and agencies. Replies within 24 hours.</p><span class="rf-lbl">Email or WhatsApp</span>
 <form data-framer-form data-framer-name="Footer form" method="post" class="rf-form"><input type="text" required name="Email or WhatsApp" placeholder="you@example.com or +880…"><button type="submit" data-nolabel aria-label="Send"><span>→</span></button></form>
 <div class="rf-soc">${soc('https://www.behance.net/robinrabbi1', '<b>Bē</b>', 'Behance')}${soc('https://dribbble.com/robinrabbi1', '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M5.5 7.5c4 1 9 .5 13-1.5M3.5 11c6 .5 11-1 16 3M8.5 20.5c1-5 4-9 8-12.5"/></svg>', 'Dribbble')}${soc('https://www.linkedin.com/in/robinrabbi1', '<b>in</b>', 'LinkedIn')}</div></div>
-<div class="rf-col"><span class="rf-plus">+</span><h4>NAVIGATION</h4>${A('/', 'Home')}${A('/about', 'About me')}${A('/projects', 'My work')}${A('/templates', 'Template')}${A('/services', 'My services')}${A('/contact', 'Contact me')}</div>
+<div class="rf-col"><span class="rf-plus">+</span><h4>NAVIGATION</h4>${A('/', 'Home')}${A('/about', 'About')}${A('/projects', 'Work')}${A('/templates', 'Templates')}${A('/services', 'Services')}${A('/contact', 'Contact')}</div>
 <div class="rf-col"><span class="rf-plus">+</span><h4>CONTACT</h4>${A('mailto:fazlehrabbirobin@gmail.com', 'Email me')}${A('https://wa.me/8801705553642', 'WhatsApp', 1)}<span class="rf-txt">Dhaka, Bangladesh</span></div>
 </div>
 <div class="rf-bar"><span>© Fazleh Rabbi Robin 2026. All rights reserved.</span><span class="rf-mid">Product &amp; Brand Identity Designer</span><a class="rf-top" href="#top"><i>↑</i>Back to Top</a></div></div>
@@ -338,10 +340,17 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
   if (nameRow) {
     const sel = (name, ph, opts) => `<select name="${name}" class="framer-form-input sel-field" required><option value="" disabled selected>${ph}</option>${opts.map((o) => `<option>${o}</option>`).join('')}</select>`;
     const row = nameRow.outerHTML.replace('data-framer-name="Name row"', 'data-framer-name="Subject row"')
-      .replace(/<input type="text" name="Name"[^>]*>/, sel('Subject', 'Select a service', ['Website', 'Mobile App', 'Dashboard', 'Landing Page', 'Logo / Branding', 'Other']))
+      .replace(/<input type="text" name="Name"[^>]*>/, sel('Project Type', 'Select project type', ['Website', 'Mobile App', 'Dashboard', 'Landing Page', 'Logo / Branding', 'Other']))
       .replace(/<input type="email" name="Email"[^>]*>/, sel('Budget', 'Select budget', ['$100', '$500', '$1000', '$1500+']))
-      .replace('>Name*<', '>Subject*<').replace('>Email Address*<', '>Budget*<');
+      .replace('>Name*<', '>Project Type*<').replace('>Email Address*<', '>Budget*<');
     nameRow.insertAdjacentHTML('afterend', row);
+    const selOpt = (name, ph, opts) => `<select name="${name}" class="framer-form-input sel-field"><option value="" selected>${ph}</option>${opts.map((o) => `<option>${o}</option>`).join('')}</select>`;
+    const row2 = nameRow.outerHTML.replace('data-framer-name="Name row"', 'data-framer-name="Timeline row"')
+      .replace(/<input type="text" name="Name"[^>]*>/, selOpt('Timeline', 'Select timeline', ['Less than 2 weeks', '2–4 weeks', '1–2 months', 'Flexible']))
+      .replace(/<input type="email" name="Email"[^>]*>/, '<input type="text" name="WhatsApp" placeholder="Optional" class="framer-form-input framer-form-input-empty" value>')
+      .replace('>Name*<', '>Project Timeline<').replace('>Email Address*<', '>WhatsApp (optional)<');
+    root.querySelector('[data-framer-name="Subject row"]').insertAdjacentHTML('afterend', row2);
+    root.querySelectorAll('[data-framer-name="Submit"] span, [data-framer-name="Submit"] p').forEach((n) => { if (n.text.trim() === 'Get in touch') n.set_content("Let’s Start a Project"); });
   }
   root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.sel-field{appearance:none;-webkit-appearance:none;width:100%;height:100%;border:0;background:transparent;font:400 16px/1.4 "Inter",sans-serif;color:rgb(24,20,34);padding:0;outline:none;cursor:pointer}.sel-field:invalid{color:rgba(24,20,34,.5)}.sel-field option{color:rgb(24,20,34)}[data-framer-name="Footer"] a,[data-framer-name="Footer"] a span{color:rgb(255,255,255)!important}[data-framer-name="Preview 1"]{height:auto!important;aspect-ratio:1/1!important}[data-framer-name="Preview 1"] img{object-fit:cover!important;object-position:center top!important}</style>');
   // (©23-26) -> (©22-26)
@@ -351,7 +360,49 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
   root.querySelectorAll('link[href*="framer.com/edit"]').forEach((n) => n.remove());
   const tt = root.querySelector('title'); if (tt && ov.title) tt.set_content(esc(ov.title));
   if (ov.description) root.querySelectorAll('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]').forEach((m) => m.setAttribute('content', ov.description));
+  // nav label chhoto
+  const NAVMAP = { 'About me': 'About', 'My work': 'Work', 'Template': 'Templates', 'My services': 'Services', 'Contact me': 'Contact' };
+  root.querySelectorAll('[data-framer-name="Navigation"] span, [data-framer-name="Navigation"] p, [data-framer-name="Links"] span').forEach((n) => { const t = n.text.trim(); if (n.childNodes.length === 1 && NAVMAP[t]) n.set_content(NAVMAP[t]); });
+  // services copy
+  const COPY = {
+    'App, web and SaaS interfaces designed around real user journeys and clear, conversion-focused flows.': 'Web apps, mobile apps and SaaS platforms designed around real user needs, intuitive workflows and scalable design systems.',
+    'Logos, color systems and visual language that make a young brand look established from day one.': 'Distinctive visual identities, logo systems and brand guidelines that help businesses build a recognizable presence.',
+    'Pixel-accurate Framer builds with motion and responsive layouts, ready to publish.': 'Responsive, modern websites built in Framer with CMS integration, smooth interactions and clean layouts.',
+    'Premium Framer templates and custom websites for agencies, startups and personal brands.': 'Custom websites and premium Framer templates designed for startups, agencies and personal brands.',
+    'Front-end UI Development': 'Framer Development',
+  };
+  root.querySelectorAll('span,p').forEach((n) => { const t = n.text.trim(); if (COPY[t] && n.childNodes.length === 1 && n.childNodes[0].nodeType === 3) n.set_content(esc(COPY[t])); });
+  // hero CTA
+  if (/mirror\/index\.html$/.test(file)) {
+    const seen = new Set();
+    root.querySelectorAll('span,p').forEach((n) => {
+      if (n.text.trim().startsWith('30+ clients and 50+ projects') && n.childNodes.length === 1) {
+        let c = n; while (c.parentNode && !(c.getAttribute && c.getAttribute('data-framer-component-type') === 'RichTextContainer')) c = c.parentNode;
+        if (seen.has(c)) return; seen.add(c);
+        c.insertAdjacentHTML('afterend', '<div class="hero-cta"><a class="hc-p" href="/projects">View My Work</a><a class="hc-w" href="/contact">Let’s Talk</a></div>');
+      }
+    });
+    root.querySelector('head').insertAdjacentHTML('beforeend', '<style>.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.hero-cta a{display:inline-flex;align-items:center;height:50px;padding:0 24px;font:500 15px "Inter",sans-serif;text-decoration:none;letter-spacing:.01em}.hc-p{background:#6d28d9;color:#fff}.hc-w{background:#fff;color:#181422;box-shadow:inset 0 0 0 1px rgba(24,20,34,.3)}</style>');
+  }
+  // SEO: canonical, og, twitter
+  {
+    const rel = file.replace(/^mirror\//, '').replace(/\.html$/, ''); const path = rel === 'index' ? '/' : '/' + rel;
+    const url = SITE_URL + path; const head = root.querySelector('head');
+    root.querySelectorAll('link[rel="canonical"],meta[property="og:url"],meta[property="og:image"],meta[name="twitter:image"],meta[name="twitter:card"]').forEach((m) => m.remove());
+    head.insertAdjacentHTML('beforeend', `<link rel="canonical" href="${url}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE_URL}/_fr/framerusercontent.com/assets/uFnva9A184swQAnwDE5gPPB9Lg.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${SITE_URL}/_fr/framerusercontent.com/assets/uFnva9A184swQAnwDE5gPPB9Lg.jpg">`);
+  }
+  // a11y + performance: lazy images, alt, focus, reduced motion
+  root.querySelectorAll('img').forEach((im, i) => {
+    if (i >= 4 && !im.getAttribute('loading')) im.setAttribute('loading', 'lazy');
+    im.setAttribute('decoding', 'async');
+    if (!im.getAttribute('alt')) { const a = im.closest && im.closest('a[href^="/projects/"]'); im.setAttribute('alt', a ? a.text.replace(/\s+/g, ' ').trim().slice(0, 90) : ''); }
+  });
+  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #6d28d9!important;outline-offset:3px}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>');
+  root.querySelector('head').insertAdjacentHTML('beforeend', '<style>[data-framer-name="Hero image"],img[src*="zCw"]{filter:grayscale(1)!important}</style>');
   const body = root.querySelector('body');
   body.insertAdjacentHTML('beforeend', `<noscript><style>[style*="opacity:0"]{opacity:1!important;transform:none!important;filter:none!important}</style></noscript><script src="${siteJs}" defer></script>`);
-  return '<!DOCTYPE html>' + root.toString();
+  let out = '<!DOCTYPE html>' + root.toString();
+  out = out.replace(/rgba?\(236, ?233, ?241/gi, (m) => (m.startsWith('rgba') ? 'rgba(255, 255, 255' : 'rgb(255, 255, 255')).replace(/#ece9f1/gi, '#ffffff');
+  out = out.replace(/(\/_fr\/framerusercontent\.com\/images\/)([A-Za-z0-9]+)\.(png|jpe?g)/g, (m, d, n) => (WEBP.has(n) ? d + n + '.webp' : m));
+  return out;
 }
