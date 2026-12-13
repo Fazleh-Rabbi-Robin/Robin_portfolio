@@ -7,9 +7,9 @@
   const els = [...document.querySelectorAll('[style*="opacity:0"],[style*="opacity: 0"]')].filter(hidden);
   els.forEach((e) => {
     e.__orig = { t: e.style.transform, f: e.style.filter };
-    e.style.transition = 'opacity 1.2s cubic-bezier(.22,.61,.36,1), transform 1.2s cubic-bezier(.22,.61,.36,1), filter 1.2s ease';
+    e.style.transition = 'opacity 1.7s cubic-bezier(.22,.61,.36,1), transform 1.7s cubic-bezier(.22,.61,.36,1), filter 1.7s ease';
   });
-  const show = (e) => { e.__shown = true; e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none'; };
+  const show = (e) => { e.__shown = true; e.style.transitionDelay = (e.__delay || 0) + 'ms'; e.style.opacity = '1'; e.style.transform = 'none'; e.style.filter = 'none'; };
   // ek row-er card (3 column) gulo: scroll korle 1st, aro scroll korle 2nd, tarpor 3rd
   const rowIndex = (e) => {
     const r = e.getBoundingClientRect();
@@ -20,14 +20,14 @@
   };
   const idx = new Map();
   const check = () => {
-    const vh = window.innerHeight;
+    const vh = window.innerHeight; let k = 0;
     for (const e of els) {
       if (e.__shown) continue;
       const r = e.getBoundingClientRect();
       if (!r.width) continue;
       if (!idx.has(e)) idx.set(e, rowIndex(e));
       const i = idx.get(e);
-      if (r.bottom < 0 || r.top < vh * (0.9 - 0.2 * i)) show(e);
+      if (r.bottom < 0 || r.top < vh * (0.9 - 0.2 * i)) { e.__delay = k++ * 260; show(e); }
     }
   };
   let tick = false;
@@ -304,8 +304,8 @@ document.addEventListener('click', (e) => {
   heads.forEach((h) => {
     const tn = []; const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); while (w.nextNode()) if (w.currentNode.nodeValue.trim()) tn.push(w.currentNode);
     const spans = [];
-    tn.forEach((n) => { const frag = document.createDocumentFragment(); n.nodeValue.split(/(\s+)/).forEach((tok) => { if (!tok) return; if (/^\s+$/.test(tok)) frag.appendChild(document.createTextNode(tok)); else { const s = document.createElement('span'); s.textContent = tok; s.style.cssText = 'display:inline-block;opacity:0;transform:translateY(55%);transition:opacity .8s cubic-bezier(.22,.61,.36,1),transform .8s cubic-bezier(.22,.61,.36,1)'; spans.push(s); frag.appendChild(s); } }); n.parentNode.replaceChild(frag, n); });
-    const go = () => spans.forEach((s, i) => { s.style.transitionDelay = i * 90 + 'ms'; s.style.opacity = '1'; s.style.transform = 'none'; });
+    tn.forEach((n) => { const frag = document.createDocumentFragment(); n.nodeValue.split(/(\s+)/).forEach((tok) => { if (!tok) return; if (/^\s+$/.test(tok)) frag.appendChild(document.createTextNode(tok)); else { const s = document.createElement('span'); s.textContent = tok; s.style.cssText = 'display:inline-block;opacity:0;transform:translateY(55%);transition:opacity 1.3s cubic-bezier(.22,.61,.36,1),transform 1.3s cubic-bezier(.22,.61,.36,1)'; spans.push(s); frag.appendChild(s); } }); n.parentNode.replaceChild(frag, n); });
+    const go = () => spans.forEach((s, i) => { s.style.transitionDelay = i * 160 + 'ms'; s.style.opacity = '1'; s.style.transform = 'none'; });
     const r = h.getBoundingClientRect();
     if (r.top < vh()) setTimeout(go, 250); else { const io = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { io.disconnect(); go(); } }, { rootMargin: '0px 0px -12% 0px' }); io.observe(h); }
   });

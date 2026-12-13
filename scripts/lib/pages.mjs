@@ -196,14 +196,14 @@ export function render(file, ov = {}, siteJs = '/site.js', dyn = null) {
         const rows = items.map((x) => `<div class="ind-row" style="opacity:0;transform:translateY(30px)"><span class="ind-imgw">${x.src ? `<img src="${x.src.replace(/&amp;/g, '&')}" alt="${esc(x.name)}" loading="lazy" decoding="async">` : ''}</span><span class="ind-arrow">${ARR}</span><span class="ind-main"><b class="ind-name">${esc(x.name)}</b><span class="ind-ttl">${esc(x.title)}</span><i class="ind-desc">${esc(x.desc)}</i><em class="ind-meta">${esc(x.meta)}</em></span><span class="ind-num">${esc(x.num)}</span></div>`).join('');
         const html = `<style>
 .ind-list{width:100%;box-sizing:border-box;font-family:"Inter",sans-serif;color:rgb(24,20,34)}
-.ind-row{position:relative;display:grid;grid-template-columns:31% 1fr 90px;align-items:center;min-height:230px;padding:40px 30px;border-top:1px solid rgba(24,20,34,.13);box-sizing:border-box;transition:background .5s ease,color .5s ease!important;cursor:default;background-size:100% 100%}
+.ind-row{position:relative;display:grid;grid-template-columns:31% 1fr 90px;align-items:center;min-height:230px;padding:40px 30px;border-top:1px solid rgba(24,20,34,.13);box-sizing:border-box;transition:background .8s ease,color .8s ease!important;cursor:default;background-size:100% 100%}
 .ind-row:hover{background:linear-gradient(180deg,#120d22 0%,#1d1040 55%,#6d28d9 150%);color:#fff;z-index:2}
-.ind-imgw{position:absolute;left:30px;top:50%;width:250px;height:250px;margin-top:-125px;overflow:hidden;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .5s ease,transform .5s ease;pointer-events:none;background:rgba(24,20,34,.1)}
+.ind-imgw{position:absolute;left:30px;top:50%;width:250px;height:250px;margin-top:-125px;overflow:hidden;opacity:0;transform:translateY(20px) scale(.96);transition:opacity .8s ease,transform .8s ease;pointer-events:none;background:rgba(24,20,34,.1)}
 .ind-imgw img{width:100%;height:100%;object-fit:cover;display:block}
 .ind-row:hover .ind-imgw{opacity:1;transform:none}
-.ind-arrow{position:absolute;left:calc(31% + 0px);top:50%;margin-top:-30px;width:60px;height:60px;background:#6d28d9;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-20px);transition:opacity .5s ease,transform .5s ease}
+.ind-arrow{position:absolute;left:calc(31% + 0px);top:50%;margin-top:-30px;width:60px;height:60px;background:#6d28d9;display:flex;align-items:center;justify-content:center;opacity:0;transform:translateX(-20px);transition:opacity .8s ease,transform .8s ease}
 .ind-row:hover .ind-arrow{opacity:1;transform:none}
-.ind-main{grid-column:2;display:flex;flex-direction:column;gap:12px;max-width:620px;transition:transform .5s ease}
+.ind-main{grid-column:2;display:flex;flex-direction:column;gap:12px;max-width:620px;transition:transform .8s ease}
 .ind-row:hover .ind-main{transform:translateX(84px)}
 .ind-name{font-family:"Inter Display","Inter",sans-serif;font-weight:400;font-size:clamp(28px,3.2vw,46px);letter-spacing:-.03em;line-height:1.1;color:rgba(24,20,34,.45);transition:color .5s}
 .ind-row:hover .ind-name{color:#fff}
