@@ -152,3 +152,29 @@ document.addEventListener('click', (e) => {
     w.addEventListener('click', (e) => { if (e.target.closest('a[href]')) return; location.href = a.getAttribute('href'); });
   });
 })();
+
+// Hover: purple <-> white color ulte jabe (fade)
+(() => {
+  const css = `
+.inv-p,.inv-w,.inv-p .ib-p{transition:background-color .35s ease,color .35s ease,box-shadow .35s ease!important}
+.inv-p *,.inv-w *{transition:color .35s ease,fill .35s ease!important}
+.inv-p:hover{background-color:#fff!important;box-shadow:inset 0 0 0 1px #6d28d9!important}
+.inv-p:hover,.inv-p:hover .framer-text,.inv-p:hover span,.inv-p:hover p{color:#6d28d9!important}
+.inv-p:hover svg,.inv-p:hover svg *{fill:#6d28d9!important}
+.inv-p:hover .ib-p{background-color:#6d28d9!important}
+.inv-p:hover .ib-p,.inv-p:hover .ib-p *{color:#fff!important}
+.inv-p:hover .ib-p svg,.inv-p:hover .ib-p svg *{fill:#fff!important;stroke:#fff!important;color:#fff!important}
+.inv-w:hover{background-color:#6d28d9!important;box-shadow:inset 0 0 0 1px #6d28d9!important}
+.inv-w:hover,.inv-w:hover .framer-text,.inv-w:hover span,.inv-w:hover p{color:#fff!important}`;
+  const st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
+  const PURPLE = /^rgb\(109, 40, 217\)$/, WHITE = /^rgb\((255, 255, 255|247, 247, 249|250, 250, 252)\)$/;
+  document.querySelectorAll('a,button,[data-framer-name$=" Filter"]').forEach((e) => {
+    const r = e.getBoundingClientRect(); if (!r.width && !e.offsetWidth) return;
+    if (e.closest('[data-framer-name="Navigation"]') && !e.matches('[data-framer-name="Contact CTA"]')) return;
+    const bg = getComputedStyle(e).backgroundColor;
+    if (PURPLE.test(bg) && !e.matches('[data-framer-name="Variant"]') && (e.textContent.trim() || e.matches('[data-framer-name="Open button"]'))) e.classList.add('inv-p');
+    else if (PURPLE.test(bg)) e.classList.add('inv-p');
+    if (e.classList.contains('inv-p')) e.querySelectorAll('[data-framer-name="Icon box"]').forEach((ib) => { if (!WHITE.test(getComputedStyle(ib).backgroundColor)) ib.classList.add('ib-p'); });
+    else if (WHITE.test(bg) && e.textContent.trim() && r.width < 420 && r.height < 80) e.classList.add('inv-w');
+  });
+})();
