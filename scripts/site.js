@@ -178,3 +178,42 @@ document.addEventListener('click', (e) => {
     else if (WHITE.test(bg) && e.textContent.trim() && r.width < 420 && r.height < 80) e.classList.add('inv-w');
   });
 })();
+
+// Forms -> Web3Forms (email: fazlehrabbirobin@gmail.com). Access key public hoy.
+(() => {
+  const KEY = '069d08eb-bb83-4552-9eb1-b17edc7a34be';
+  const note = (form, msg, ok) => {
+    let n = form.querySelector('.f-note');
+    if (!n) { n = document.createElement('div'); n.className = 'f-note'; n.style.cssText = 'margin-top:12px;font:500 14px Inter,sans-serif'; form.appendChild(n); }
+    n.textContent = msg; n.style.color = ok ? '#16a34a' : '#dc2626';
+  };
+  document.addEventListener('submit', async (e) => {
+    const form = e.target.closest && e.target.closest('form[data-framer-form]');
+    if (!form) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    const btn = form.querySelector('button[type="submit"],button');
+    const label = btn && btn.querySelector('span');
+    const orig = label ? label.textContent : '';
+    const fields = {};
+    let trap = false;
+    form.querySelectorAll('input,select,textarea').forEach((el) => {
+      if (!el.name) return;
+      const hidden = el.tabIndex === -1 || el.getAttribute('aria-hidden') === 'true';
+      if (hidden) { if (el.value) trap = true; return; }
+      fields[el.name] = el.value;
+    });
+    if (trap) { note(form, 'Thank you!', true); return; }
+    const kind = form.getAttribute('data-framer-name') || 'Form';
+    const payload = { access_key: KEY, from_name: 'Robin Portfolio', subject: 'New inquiry (' + kind + ')' + (fields.Subject ? ': ' + fields.Subject : ''), ...fields };
+    if (payload.Subject) { payload['Service Needed'] = payload.Subject; delete payload.Subject; }
+    if (fields.Email) payload.replyto = fields.Email;
+    if (btn) btn.disabled = true; if (label) label.textContent = 'Sending...';
+    try {
+      const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) });
+      const j = await r.json();
+      if (!j.success) throw new Error(j.message || 'failed');
+      form.reset(); note(form, 'Thank you! Your message has been sent. I will reply within 24 hours.', true);
+    } catch (err) { note(form, 'Sorry, could not send. Please email fazlehrabbirobin@gmail.com', false); }
+    if (btn) btn.disabled = false; if (label) label.textContent = orig;
+  }, true);
+})();
